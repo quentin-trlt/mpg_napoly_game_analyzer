@@ -6,7 +6,8 @@ MPG (`score_sheets`) retrouve exactement les buts MPG de toutes les journées jo
 Un match se joue en trois temps :
 1. remplacements (`_substitute`) : tactiques d'abord, puis automatiques (même poste, sinon poste inférieur avec
    −1 par poste sauté), sinon Rotaldo à 2,5 ;
-2. bonus de note (`_sheet`) : défense à 4 ou 5, capitaine, McDo+, Zahia, Suarez et Cheat Code subis ;
+2. bonus de note (`_sheet`) : défense à 4 ou 5, capitaine, McDo+, Zahia (déjà comptés pour le seuil tactique),
+   puis Suarez et Cheat Code subis ;
 3. score (`score_sheets`) : buts réels, arrêt MPG du gardien noté ≥ 8, buts MPG, CSC réels, CSC de Rotaldo,
    Valise à Nanard.
 """
@@ -91,6 +92,8 @@ class Lineup:
             raise ValueError("le capitaine doit être un titulaire de champ")
         if self.bonus == MCDO and (self.mcdo_target not in self.starters or lines[self.mcdo_target] == "G"):
             raise ValueError("McDo+ doit cibler un titulaire de champ")
+        if self.bonus == MCDO and self.mcdo_target == self.captain:
+            raise ValueError("le capitaine ne peut pas être la cible du McDo+")
 
 
 @dataclass
@@ -142,7 +145,45 @@ class _Pitch:
     original: np.ndarray
 
 
-def _substitute(lineup: Lineup, draws: Draws, cancel_tactics: bool) -> _Pitch:
+@dataclass(frozen=True)
+class Effects:
+    """Bonus effectivement actifs pour une équipe, après résolution du Miroir."""
+
+    own: str | None = None
+    mirrored: bool = False
+    defence_bonus_lost: bool = False
+    extra_defence_bonus: float = 0.0
+    mcdo_slot: int | None = None
+
+
+def _own_bonus(lineup: Lineup, original: np.ndarray, mine: Effects) -> np.ndarray:
+    """Bonus de note donnés par l'équipe à ses titulaires qui ont joué (`original`) : défense, McDo+, capitaine,
+    Zahia. Un McDo+ renvoyé par un Miroir va au joueur de l'équipe au Miroir qui porte le même numéro (même place
+    sur la feuille) que la cible choisie par l'adversaire."""
+    slots = slots_of(lineup.formation)
+    is_def = np.array([s == "D" for s in slots])
+    defence = 0.0 if mine.defence_bonus_lost else DEFENCE_BONUS.get(int(is_def.sum()), 0.0)
+    bonus = (defence + mine.extra_defence_bonus) * (is_def[:, None] & original)
+    mcdo_slot = None
+    if mine.own == MCDO:
+        if mine.mirrored:
+            bonus[mine.mcdo_slot] += 1.0 * original[mine.mcdo_slot]
+        else:
+            mcdo_slot = lineup.starters.index(lineup.mcdo_target)
+            bonus[mcdo_slot] += 1.0 * original[mcdo_slot]
+    if lineup.captain is not None:
+        c = lineup.starters.index(lineup.captain)
+        if c != mcdo_slot:
+            bonus[c] += CAPTAIN_BONUS * original[c]
+    if mine.own == ZAHIA:
+        bonus += 0.5 * original
+    return bonus
+
+
+def _substitute(lineup: Lineup, draws: Draws, mine: Effects, cancel_tactics: bool) -> _Pitch:
+    """Remplacements tactiques, puis automatiques, puis Rotaldos. Le seuil tactique se compare à la note du titulaire
+    avec les bonus de son équipe, sans les malus adverses : cette lecture explique les 392 remplacements tactiques
+    observés sur trois saisons."""
     slots = slots_of(lineup.formation)
     starters = np.array(lineup.starters)
     n = draws.n
@@ -156,9 +197,10 @@ def _substitute(lineup: Lineup, draws: Draws, cancel_tactics: bool) -> _Pitch:
     bench_of = {p: i for i, p in enumerate(bench)}
 
     if not cancel_tactics:
+        with_bonus = note + _own_bonus(lineup, on, mine)
         for t in lineup.tactics:
             s, b = slot_of[t.out], bench_of[t.inp]
-            low = ~on[s] | (np.nan_to_num(note[s], nan=0.0) < t.threshold)
+            low = ~on[s] | (np.nan_to_num(with_bonus[s], nan=0.0) < t.threshold)
             fire = draws.plays[t.inp] & ~used[b] & (occ[s] == t.out) & low
             occ[s] = np.where(fire, t.inp, occ[s])
             note[s] = np.where(fire, draws.note[t.inp], note[s])
@@ -189,16 +231,6 @@ def _substitute(lineup: Lineup, draws: Draws, cancel_tactics: bool) -> _Pitch:
     return _Pitch(occ=occ, note=note, original=original)
 
 
-@dataclass(frozen=True)
-class Effects:
-    """Bonus effectivement actifs pour une équipe, après résolution du Miroir."""
-
-    own: str | None = None
-    mirrored: bool = False
-    defence_bonus_lost: bool = False
-    extra_defence_bonus: float = 0.0
-
-
 def resolve_bonuses(home: str | None, away: str | None) -> tuple[Effects, Effects]:
     """Le Miroir renvoie le bonus adverse au profit de celui qui l'a posé ; contre un 424, il récupère le bonus
     défensif de +0,5 de l'adversaire. Deux Miroirs, ou un Miroir face à aucun bonus, n'ont aucun effet."""
@@ -219,31 +251,10 @@ def resolve_bonuses(home: str | None, away: str | None) -> tuple[Effects, Effect
 
 def _sheet(lineup: Lineup, draws: Draws, mine: Effects, theirs: Effects) -> Sheet:
     slots = slots_of(lineup.formation)
-    pitch = _substitute(lineup, draws, cancel_tactics=theirs.own == TONTON)
-    note = pitch.note.copy()
+    pitch = _substitute(lineup, draws, mine, cancel_tactics=theirs.own == TONTON)
     occ, original = pitch.occ, pitch.original
-    is_def = np.array([s == "D" for s in slots])
     is_field = np.array([s != "G" for s in slots])
-
-    n_def = int(is_def.sum())
-    defence = 0.0 if mine.defence_bonus_lost else DEFENCE_BONUS.get(n_def, 0.0)
-    note += (defence + mine.extra_defence_bonus) * (is_def[:, None] & original)
-
-    mcdo_slot = None
-    if mine.own == MCDO:
-        if mine.mirrored:
-            field_notes = np.where(is_field[:, None] & original, note, -np.inf)
-            best = field_notes.argmax(axis=0)
-            note[best, np.arange(draws.n)] += np.where(np.isfinite(field_notes.max(axis=0)), 1.0, 0.0)
-        else:
-            mcdo_slot = lineup.starters.index(lineup.mcdo_target)
-            note[mcdo_slot] += 1.0 * original[mcdo_slot]
-    if lineup.captain is not None:
-        c = lineup.starters.index(lineup.captain)
-        if c != mcdo_slot:
-            note[c] += CAPTAIN_BONUS * original[c]
-    if mine.own == ZAHIA:
-        note += 0.5 * original
+    note = pitch.note + _own_bonus(lineup, original, mine)
     if theirs.own == SUAREZ:
         note[0] -= 1.0
     if theirs.own == CHEAT:
@@ -292,13 +303,17 @@ def rotaldo_own_goals(sheet: Sheet) -> np.ndarray:
 def score_sheets(
     home: Sheet, away: Sheet, valise_home: bool = False, valise_away: bool = False
 ) -> tuple[np.ndarray, np.ndarray]:
-    """Score final. La Valise posée par une équipe annule un but adverse réel ou MPG, jamais un CSC."""
-    scored_home = _real_goals(home, away) + mpg_goals(home, away, att_home=True)
-    scored_away = _real_goals(away, home) + mpg_goals(away, home, att_home=False)
-    scored_home = scored_home - (valise_away & (scored_home > 0))
-    scored_away = scored_away - (valise_home & (scored_away > 0))
-    home_goals = scored_home + away.own_goals + rotaldo_own_goals(away)
-    away_goals = scored_away + home.own_goals + rotaldo_own_goals(home)
+    """Score final. La Valise posée par une équipe annule un but adverse : un but MPG s'il y en a, sinon un but réel,
+    jamais un CSC."""
+
+    def scored(att: Sheet, dfn: Sheet, att_home: bool, valise: bool) -> np.ndarray:
+        real, mpg = _real_goals(att, dfn), mpg_goals(att, dfn, att_home)
+        cancel_mpg = valise & (mpg > 0)
+        cancel_real = valise & ~cancel_mpg & (real > 0)
+        return (real - cancel_real) + (mpg - cancel_mpg)
+
+    home_goals = scored(home, away, True, valise_away) + away.own_goals + rotaldo_own_goals(away)
+    away_goals = scored(away, home, False, valise_home) + home.own_goals + rotaldo_own_goals(home)
     return home_goals, away_goals
 
 
@@ -330,6 +345,10 @@ class MatchResult:
 
 def simulate(home: Lineup, away: Lineup, draws: Draws) -> MatchResult:
     home_fx, away_fx = resolve_bonuses(home.bonus, away.bonus)
+    if home_fx.mirrored and home_fx.own == MCDO:
+        home_fx = replace(home_fx, mcdo_slot=away.starters.index(away.mcdo_target))
+    if away_fx.mirrored and away_fx.own == MCDO:
+        away_fx = replace(away_fx, mcdo_slot=home.starters.index(home.mcdo_target))
     h = _sheet(home, draws, home_fx, away_fx)
     a = _sheet(away, draws, away_fx, home_fx)
     hg, ag = score_sheets(h, a, valise_home=home_fx.own == VALISE, valise_away=away_fx.own == VALISE)

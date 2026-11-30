@@ -129,6 +129,16 @@ def test_tactical_sub_fires_below_threshold_and_cancels_real_goal():
     assert play(d, base.with_(tactics=(tactic,)), away.with_(bonus=TONTON)) == (1, 0)
 
 
+def test_tactical_threshold_counts_own_bonuses_not_opponent_maluses():
+    d = make_draws({"h_a1": 4.5}, goals={"h_a1": 1})
+    tactic = Tactic(out=d.row("h_a1"), inp=d.row("h_a4"), threshold=5.0)
+    home = lineup(d, "h", formation="3-4-3", tactics=(tactic,), captain=d.row("h_a1"))
+    away = lineup(d, "o", formation="3-4-3")
+    assert play(d, home, away) == (1, 0)
+    assert play(d, home, away.with_(bonus=CHEAT)) == (1, 0)
+    assert play(d, home.with_(captain=d.row("h_a2")), away) == (0, 0)
+
+
 def test_tactical_sub_does_nothing_if_replacement_did_not_play():
     d = make_draws({"h_a1": 4.5}, absent={"h_a4"}, goals={"h_a1": 1})
     tactic = Tactic(out=d.row("h_a1"), inp=d.row("h_a4"), threshold=5.0)
@@ -142,10 +152,9 @@ def test_captain_bonus_only_if_captain_plays_and_not_with_mcdo():
     away = lineup(d, "o", formation="3-4-3")
     assert play(d, home, away) == (0, 0)
     assert play(d, home, away.with_(captain=d.row("o_a1"))) == (0, 1)
-    d = make_draws({"o_a1": 5.5, "h_g1": 5.5})
-    away = lineup(d, "o", formation="3-4-3")
     both = away.with_(captain=d.row("o_a1"), bonus=MCDO, mcdo_target=d.row("o_a1"))
-    assert play(d, home, both) == (0, 0)
+    with pytest.raises(ValueError, match="capitaine"):
+        both.validate(d.line)
     d = make_draws({"o_a1": 6.5, "h_g1": 5.5}, absent={"o_a1"})
     away = lineup(d, "o", formation="3-4-3", captain=d.row("o_a1"))
     assert play(d, home, away) == (0, 0)
@@ -183,6 +192,10 @@ def test_mirror_reflects_bonus():
     assert play(d, home, away) == (0, 0)
     assert play(d, home.with_(bonus=SUAREZ), away) == (1, 0)
     assert play(d, home.with_(bonus=SUAREZ), away.with_(bonus=MIROIR)) == (0, 1)
+    d = make_draws({"o_a1": 6.5, "o_a2": 5.5, "h_g1": 5.5})
+    home, away = lineup(d, "h", formation="3-4-3"), lineup(d, "o", formation="3-4-3", bonus=MIROIR)
+    assert play(d, home.with_(bonus=MCDO, mcdo_target=d.row("h_a1")), away) == (0, 1)
+    assert play(d, home.with_(bonus=MCDO, mcdo_target=d.row("h_a2")), away) == (0, 0)
     home_fx, away_fx = resolve_bonuses(F424, MIROIR)
     assert home_fx.defence_bonus_lost and away_fx.extra_defence_bonus == 0.5
     assert resolve_bonuses(MIROIR, None) == resolve_bonuses(None, None)

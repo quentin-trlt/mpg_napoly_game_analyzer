@@ -13,23 +13,25 @@ from mpg.premier_league import pl_gw_for
 
 logger = logging.getLogger(__name__)
 
-FIELD_LINE = {0: "G", 1: "D", 2: "M", 3: "M", 4: "A"}
 REAL_GOALS = ("reel", "bloque")
 POINTS = {1: 3, 0: 1, -1: 0}
 
 
-def slot_lines(rows: pd.DataFrame) -> pd.Series:
-    """Poste de chaque place du terrain. `ligne_terrain` est la rangée à l'écran : la plus haute est l'attaque
-    (rangée 3 en 4-2-4, 4 sinon)."""
-    level = rows["ligne_terrain"].astype(int)
-    top = level.max()
-    return level.map(lambda r: "A" if r == top and r >= 3 else FIELD_LINE[r])
+def slot_lines(rows: pd.DataFrame, formation: str) -> pd.Series:
+    """Poste de chaque place du terrain, distribué de la rangée la plus basse à la plus haute selon la formation.
+
+    `ligne_terrain` (rangée à l'écran) ne suffit pas : MPG met les deux latéraux d'un 5-3-2 en rangée 2, comme les
+    milieux d'un 3-5-2.
+    """
+    d, m, a = (int(n) for n in formation.split("-"))
+    order = rows.sort_values("ligne_terrain", kind="stable").index
+    return pd.Series(["G"] + ["D"] * d + ["M"] * m + ["A"] * a, index=order).reindex(rows.index)
 
 
-def sheet_from_rows(rows: pd.DataFrame, goals: dict[str, int], own_goals: int) -> Sheet:
-    rows = rows.sort_values("ligne_terrain")
+def sheet_from_rows(rows: pd.DataFrame, formation: str, goals: dict[str, int], own_goals: int) -> Sheet:
+    rows = rows.sort_values("ligne_terrain", kind="stable")
     return Sheet(
-        line=tuple(slot_lines(rows)),
+        line=tuple(slot_lines(rows, formation)),
         note=rows["note_avec_bonus"].to_numpy(float)[:, None],
         goals=np.array([goals.get(k, 0) if isinstance(k, str) else 0 for k in rows["player_key"]])[:, None],
         rotaldo=(rows["statut"] == "rotaldo").to_numpy()[:, None],
@@ -47,11 +49,14 @@ def play_match(fx, rows: dict[int, pd.DataFrame], goals: pd.DataFrame, bonus: pd
     csc = goals[goals["type_but"] == "csc"]
     real = goals[goals["type_but"].isin(REAL_GOALS)]
     sheets = {}
-    for team, opp in ((fx.home_team_id, fx.away_team_id), (fx.away_team_id, fx.home_team_id)):
+    for team, opp, formation in (
+        (fx.home_team_id, fx.away_team_id, fx.home_formation),
+        (fx.away_team_id, fx.home_team_id, fx.away_formation),
+    ):
         mine = real.loc[real["team_id"] == team, "player_key"].value_counts().to_dict()
         if "buts_banc" in rows[team]:
             mine.update(rows[team].set_index("player_key")["buts_banc"].loc[lambda b: b > 0].to_dict())
-        sheets[team] = sheet_from_rows(rows[team], mine, int((csc["team_id"] == opp).sum()))
+        sheets[team] = sheet_from_rows(rows[team], formation, mine, int((csc["team_id"] == opp).sum()))
     posed = bonus[
         (bonus["match_id"] == fx.match_id) & bonus["bonus"].str.contains("valise", case=False) & bonus["effet"].notna()
     ]["team_id"]
@@ -97,7 +102,7 @@ def with_best_eleven(
     """
     match_id, team_id = sheet["match_id"].iloc[0], sheet["team_id"].iloc[0]
     pitch = sheet[sheet["sur_terrain"]].copy()
-    pitch["ligne"] = slot_lines(pitch)
+    pitch["ligne"] = slot_lines(pitch, formation)
     pitch["buts_banc"] = 0
     unknown = 0
     in_match = bonus[bonus["match_id"] == match_id]

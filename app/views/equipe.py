@@ -252,7 +252,7 @@ def profil(a: Analysis, team_id: int) -> None:
     profile, skipped = _profile(a, team_id, card["rang_attendu"])
     caption = "Rang de l'équipe dans chaque dimension, 1 = meilleur de la ligue. Vert : top 3, rouge : 3 derniers."
     if skipped:
-        caption += f" {len(profile)} dimensions sur 9 affichées, non calculée(s) : {', '.join(skipped)}."
+        caption += f" {len(profile)} dimensions sur {len(profile) + len(skipped)} affichées, non calculée(s) : {', '.join(skipped)}."
     section("Profil", caption)
     st.html(_profile_panel(profile, len(a.league.teams)))
 

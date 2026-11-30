@@ -55,9 +55,9 @@ GLOSSARY: dict[str, str] = {
     ),
     "all_play": (
         "**Classement « contre toutes les équipes de la journée » (all-play).** Chaque journée, on compare la note moyenne de l'équipe "
-        "à celle des 9 autres, pas seulement à celle de son adversaire. Victoire si l'écart dépasse {bande_nul:.2f} "
+        "à celle de toutes les autres, pas seulement à celle de son adversaire. Victoire si l'écart dépasse {bande_nul:.2f} "
         "point, nul sinon. Ce seuil est calibré pour reproduire le taux de nuls observé dans la ligue. "
-        "Les points mérités (xPts) sont la moyenne des points de ces 9 matchs fictifs.\n\n"
+        "Les points mérités (xPts) sont la moyenne des points de ces matchs fictifs.\n\n"
         "La règle « à la note » prédit le bon résultat dans {concordance_regle_note:.0%} des matchs réels. MPG décide "
         "en réalité ligne par ligne (attaque contre défense, gardien), d'où l'écart."
     ),
@@ -163,7 +163,7 @@ GLOSSARY: dict[str, str] = {
         "L'écart est la somme des écarts absolus : 0 = répartition identique à la médiane."
     ),
     "score_mercato": (
-        "**Score mercato.** Six composantes, toutes converties en z-score robuste entre les 10 équipes (signe choisi pour "
+        "**Score mercato.** Six composantes, toutes converties en z-score robuste entre les équipes de la ligue (signe choisi pour "
         "que plus haut = mieux) : rendement vs prix (moyenne sans les extrêmes, c'est-à-dire tronquée à 10 %, des "
         "résidus, 30 %), prix payé vs cote "
         "(surpaiement médian, 20 %), fiabilité (temps de jeu PL pondéré par le prix, 15 %), profondeur de banc "

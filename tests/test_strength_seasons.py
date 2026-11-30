@@ -1,3 +1,4 @@
+import pandas as pd
 import pytest
 
 from mpg import strength
@@ -18,17 +19,17 @@ EMPTY_ON_PAST_SEASONS = [
 ]
 KEPT_ON_PAST_SEASONS = ["11 titulaire seul", "profondeur d'abord", "production offensive"]
 
-INDICE_FORCE_EN_COURS = {
-    "Fc ratpi": 0.686156480159,
-    "Nouvelle Energie": 0.415653162994,
-    "Tractou'pelle": -0.560732307485,
-    "Pictor FC": -0.43813618831,
-    "FC CP": 0.396988009902,
-    "ЦСКА": -0.545460818591,
-    "FC 69latrik": -0.393735748378,
-    "équipe de football": 0.10513288882,
-    "ThoFessé": -0.373373763186,
-    "USPionvillePusitanos": 1.123373551082,
+INDICE_FORCE_2025_2026 = {
+    "Colo Colo": -0.400395503593,
+    "Vinvin FC": 0.266386790061,
+    "Гунърс": 0.138307665625,
+    "Fc ratpi": 0.326572119369,
+    "FC ABG": 0.206201460754,
+    "FC 69latrik": 0.134423784768,
+    "ЦСКА": 0.084555940485,
+    "Gdzie Jest Biały Węg": -0.044086494916,
+    "AS Ba": -2.007136260475,
+    "Biranda Team": 0.385304699348,
 }
 
 
@@ -129,13 +130,13 @@ def test_incomplete_team_keeps_its_expected_rank(features):
     assert as_ba["indice_force"] == pytest.approx(-2.007136260475, abs=1e-9)
 
 
-def test_strength_index_unchanged_on_current_season(features):
-    idx = strength.strength_index(features[CURRENT])
+def test_strength_index_unchanged_on_finished_season(features):
+    idx = strength.strength_index(features[PAST[1]])
     got = dict(zip(idx["team_name"], idx["indice_force"], strict=True))
-    assert got == pytest.approx(INDICE_FORCE_EN_COURS, abs=1e-9)
+    assert got == pytest.approx(INDICE_FORCE_2025_2026, abs=1e-9)
 
 
-def test_strength_index_unchanged_with_default_loader():
-    idx = strength.strength_index(strength.squad_features(load_league()))
-    got = dict(zip(idx["team_name"], idx["indice_force"], strict=True))
-    assert got == pytest.approx(INDICE_FORCE_EN_COURS, abs=1e-9)
+def test_strength_index_same_with_default_loader(features):
+    by_dir = strength.strength_index(features[CURRENT])
+    by_default = strength.strength_index(strength.squad_features(load_league()))
+    pd.testing.assert_frame_equal(by_default, by_dir)

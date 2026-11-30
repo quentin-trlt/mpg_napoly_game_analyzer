@@ -578,7 +578,9 @@ def sim_distribution(
         )
     )
     fig.update_layout(
-        title="Points selon 10 000 calendriers tirés au hasard", height=460, xaxis_title="Points (règle de note)"
+        title=f"Points selon {len(totals):,} calendriers tirés au hasard".replace(",", " "),
+        height=460,
+        xaxis_title="Points (règle de note)",
     )
     fig.update_xaxes(nticks=6)
     fig.update_yaxes(gridcolor="rgba(0,0,0,0)")

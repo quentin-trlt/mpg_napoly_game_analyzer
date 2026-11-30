@@ -114,7 +114,9 @@ def test_gameweek_offset_is_unique_and_covers_the_bench(data_dir):
 def test_entrant_goals_raise_the_replayed_score():
     bonus = pd.DataFrame(columns=["match_id", "team_id", "bonus", "effet", "effet_pts", "cible_affiche"])
     goals = pd.DataFrame(columns=["match_id", "team_id", "type_but", "player_key"])
-    fx = namedtuple("fx", "match_id home_team_id away_team_id")("m", 1, 2)
+    fx = namedtuple("fx", "match_id home_team_id away_team_id home_formation away_formation")(
+        "m", 1, 2, "4-4-2", "4-4-2"
+    )
     sheet = synthetic_sheet("m3")
     other = sheet[sheet["statut"] == "titulaire"].assign(team_id=2)
 

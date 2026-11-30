@@ -209,10 +209,11 @@ def test_known_mirror_cases(seasons, season, team, name):
     assert mirrored_bonuses(league.bonus)[league.bonus["team_id"] == team].sum() == 1
 
 
-def test_current_season_unchanged(seasons):
+def test_current_season_unchanged_without_mirror(seasons):
     league = seasons["en cours"]
     teams = sorted(league.teams["team_id"])
-    assert not mirrored_bonuses(league.bonus).any()
+    mirrored = set(league.bonus.loc[mirrored_bonuses(league.bonus), "team_id"])
     new = remaining_bonuses(league.bonus, league.bonus_stock, teams)
     old = remaining_bonuses(league.bonus, league.bonus_stock, teams, ignore_mirrored=False)
-    pd.testing.assert_frame_equal(new, old)
+    keep = ~new["team_id"].isin(mirrored)
+    pd.testing.assert_frame_equal(new[keep], old[keep])

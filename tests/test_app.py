@@ -1,3 +1,4 @@
+from functools import cache
 from pathlib import Path
 from unittest import mock
 
@@ -6,6 +7,7 @@ from streamlit.testing.v1 import AppTest
 
 from mpg import analysis as analysis_module
 from mpg.forecast.evaluation import season_dirs
+from mpg.loader import load_league
 
 ENTRYPOINT = Path(__file__).resolve().parent.parent / "streamlit_app.py"
 PAGES = {
@@ -82,6 +84,14 @@ def _entrypoint(**query: str) -> AppTest:
     return at.run()
 
 
+@cache
+def _current_leader() -> str:
+    from mpg.seasons import coach_by_team
+
+    a = analysis_module.run("data", n_sim=20)
+    return coach_by_team(a.league)[int(a.standings.iloc[0]["team_id"])]
+
+
 def _sidebar(at: AppTest) -> dict[str, object]:
     return {s.label: s for s in at.sidebar.selectbox}
 
@@ -93,7 +103,7 @@ def test_entrypoint_renders():
     assert list(selectors) == ["Saison", "Mon équipe"]
     assert selectors["Saison"].value == "2026-2027"
     assert selectors["Saison"].options == ["2026-2027", "2025-2026", "2024-2025"]
-    assert selectors["Mon équipe"].value == "Emilinho_"
+    assert selectors["Mon équipe"].value == _current_leader()
     assert any(c.value.startswith("Données jusqu'à la J") for c in at.sidebar.caption)
 
 
@@ -123,7 +133,7 @@ def test_entrypoint_unknown_address_falls_back_to_default():
     assert not at.exception
     selectors = _sidebar(at)
     assert selectors["Saison"].value == "2026-2027"
-    assert selectors["Mon équipe"].value == "Emilinho_"
+    assert selectors["Mon équipe"].value == _current_leader()
 
 
 def test_entrypoint_alias_coach_is_the_same_person():
@@ -169,7 +179,7 @@ def test_entrypoint_invalid_coach_follows_the_leader_and_is_removed_from_the_add
     at = _entrypoint(coach="inconnu")
     assert not at.exception
     assert not at.warning
-    assert _sidebar(at)["Mon équipe"].value == "Emilinho_"
+    assert _sidebar(at)["Mon équipe"].value == _current_leader()
     assert "coach" not in at.query_params
 
 
@@ -312,8 +322,10 @@ def test_palmares_follows_the_chosen_coach():
 
 
 def test_palmares_for_a_coach_with_a_single_short_season():
-    page = _open_page(_entrypoint(coach="Jiboti"), "palmares").run()
+    played = load_league().last_gw
+    with mock.patch("app.views.palmares.MIN_MATCHES", played + 1):
+        page = _open_page(_entrypoint(coach="Jiboti"), "palmares").run()
     assert not page.exception
     assert any("Tu ne jouais pas cette saison" in m for m in _html(page, 'class="champs"'))
-    assert any("n'a joué que 5 matchs" in c.value for c in page.caption)
+    assert any(f"n'a joué que {played} matchs" in c.value for c in page.caption)
     assert page.main.selectbox[-1].label == "Voir les matchs contre"

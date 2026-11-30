@@ -239,7 +239,7 @@ def render(a: Analysis) -> None:
         )
         if st.button("Rafraîchir les données FPL", icon=":material/refresh:", width="stretch"):
             try:
-                with st.spinner("Téléchargement des données FPL (environ 200 joueurs)…"):
+                with st.spinner(f"Téléchargement des données FPL ({len(a.league.players)} joueurs)…"):
                     build_fpl.refresh(DEFAULT_DATA_DIR, STATE_DIR / FPL_OVERRIDES)
             except fpl.FplError as exc:
                 st.warning(f"Rafraîchissement impossible, instantané conservé. {exc}")

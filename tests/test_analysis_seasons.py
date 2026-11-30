@@ -7,6 +7,7 @@ from mpg.forecast.evaluation import season_dirs
 
 SEASONS = list(season_dirs())
 CURRENT = "en cours"
+FINISHED = "2025-2026_SRMEG7VW"
 MISSING_IN_PAST = ("valeur_actuelle", "valeur_effectif", "ratio_valeur_prix")
 MISSING_PL_STATS = ("note_reelle_mediane", "disponibilite", "indisponibles", "ga_saison")
 
@@ -59,31 +60,44 @@ def test_team_card_incomplete_squad_hides_expected_rank(analyses):
     assert team_card(a, 6)["rang_attendu"] is not None
 
 
-def test_current_season_key_figures_unchanged(analyses):
-    kf = key_figures(analyses[CURRENT])
-    assert kf["leader"] == {"equipe": "Nouvelle Energie", "coach": "Emilinho_", "pts": 13, "ecart_2e": 1}
-    assert kf["buteur_pl"] == {"joueurs": ["Erling Haaland"], "buts": 9, "equipes": ["FC CP"]}
-    assert kf["buteur_mpg"] == {"joueurs": ["Nicolas Jackson"], "buts": 5}
-    assert kf["roi_rotaldos"] == {"equipes": ["ЦСКА"], "rotaldos": 10}
+def test_finished_season_key_figures_unchanged(analyses):
+    kf = key_figures(analyses[FINISHED])
+    assert kf["leader"] == {"equipe": "ЦСКА", "coach": "stan#3ZZGV", "pts": 38, "ecart_2e": 0}
+    assert kf["buteur_pl"] is None
+    assert kf["buteur_mpg"] == {"joueurs": ["Erling Haaland"], "buts": 18}
+    assert kf["roi_rotaldos"] == {"equipes": ["AS Ba"], "rotaldos": 51}
 
 
-def test_current_season_team_card_unchanged(analyses):
-    card = team_card(analyses[CURRENT], 6)
+def test_finished_season_team_card_unchanged(analyses):
+    card = team_card(analyses[FINISHED], 6)
     assert card["serie"] == "1D"
     for key, expected in {
-        "rang": 5,
-        "pts": 8,
-        "budget_paye": 500.0,
-        "valeur_actuelle": 252.0,
-        "valeur_effectif": 252.0,
-        "ratio_valeur_prix": 0.504,
-        "part_top3": 0.306,
-        "note_reelle_mediane": 5.1,
-        "note_mpg_moy": 5.254545454545455,
-        "disponibilite": 0.8893,
-        "indisponibles": 1,
-        "ga_saison": 26.0,
+        "rang": 1,
+        "pts": 38,
+        "budget_paye": 477.0,
+        "part_top3": 0.39622641509433965,
+        "note_mpg_moy": 5.1818181818181825,
         "rang_attendu": 7,
-        "rang_mercato": 3,
+        "rang_mercato": 8,
     }.items():
         assert card[key] == pytest.approx(expected), key
+
+
+def test_current_season_leader_heads_the_standings(analyses):
+    a = analyses[CURRENT]
+    first, second = a.standings.iloc[0], a.standings.iloc[1]
+    leader = key_figures(a)["leader"]
+    assert (leader["equipe"], leader["coach"], leader["pts"]) == (first["team_name"], first["coach"], first["pts"])
+    assert leader["ecart_2e"] == first["pts"] - second["pts"] >= 0
+
+
+def test_current_season_team_cards_are_consistent(analyses):
+    a = analyses[CURRENT]
+    for row in a.standings.itertuples():
+        card = team_card(a, int(row.team_id))
+        assert (card["rang"], card["pts"]) == (row.rang, row.pts)
+        assert card["ratio_valeur_prix"] == pytest.approx(card["valeur_actuelle"] / card["budget_paye"])
+        assert 0 <= card["part_top3"] <= 1 and 0 <= card["disponibilite"] <= 1
+        assert 0 < card["note_reelle_mediane"] < 10 and 0 < card["note_mpg_moy"] < 10
+        assert card["indisponibles"] >= 0 and card["ga_saison"] >= 0
+        assert 1 <= card["rang_mercato"] <= len(a.standings)

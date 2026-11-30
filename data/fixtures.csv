@@ -29,11 +29,11 @@ gw,date,home_team_id,away_team_id,home_goals,away_goals,heure,statut,match_id,ho
 6,2026-11-21,4,2,4,2,13:30,joue,mpg_division_match_UNRUAZCC_1_1_6_3_4_2,4-2-4,4-4-2,FC CP,Tractou'pelle,V
 6,2026-11-21,6,8,3,2,13:30,joue,mpg_division_match_UNRUAZCC_1_1_6_2_6_8,5-3-2,4-3-3,FC 69latrik,ThoFessé,V
 6,2026-11-21,7,3,3,2,13:30,joue,mpg_division_match_UNRUAZCC_1_1_6_1_7_3,3-4-3,3-4-3,équipe de football,Pictor FC,V
-7,2026-11-27,0,4,,,21:00,a_venir,,,,Fc ratpi,FC CP,
-7,2026-11-27,3,1,,,21:00,a_venir,,,,Pictor FC,Nouvelle Energie,
-7,2026-11-27,5,6,,,21:00,a_venir,,,,ЦСКА,FC 69latrik,
-7,2026-11-27,8,7,,,21:00,a_venir,,,,ThoFessé,équipe de football,
-7,2026-11-27,9,2,,,21:00,a_venir,,,,USPionvillePusitanos,Tractou'pelle,
+7,2026-11-27,0,4,2,4,21:00,joue,mpg_division_match_UNRUAZCC_1_1_7_5_0_4,3-4-3,4-4-2,Fc ratpi,FC CP,D
+7,2026-11-27,3,1,2,3,21:00,joue,mpg_division_match_UNRUAZCC_1_1_7_3_3_1,4-4-2,3-5-2,Pictor FC,Nouvelle Energie,D
+7,2026-11-27,5,6,1,1,21:00,joue,mpg_division_match_UNRUAZCC_1_1_7_2_5_6,4-5-1,5-3-2,ЦСКА,FC 69latrik,N
+7,2026-11-27,8,7,1,2,21:00,joue,mpg_division_match_UNRUAZCC_1_1_7_4_8_7,4-3-3,3-4-3,ThoFessé,équipe de football,D
+7,2026-11-27,9,2,3,1,21:00,joue,mpg_division_match_UNRUAZCC_1_1_7_1_9_2,3-4-3,4-4-2,USPionvillePusitanos,Tractou'pelle,V
 8,2026-12-01,1,8,,,21:00,a_venir,,,,Nouvelle Energie,ThoFessé,
 8,2026-12-01,2,3,,,21:00,a_venir,,,,Tractou'pelle,Pictor FC,
 8,2026-12-01,6,0,,,21:00,a_venir,,,,FC 69latrik,Fc ratpi,

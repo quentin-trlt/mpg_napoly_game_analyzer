@@ -49,7 +49,7 @@ Les tests qui portent sur plusieurs saisons sont paramétrés sur `season_dirs()
 
 ## Les données
 
-Premier League, 10 équipes, 18 journées. L'export courant s'arrête après la J6 : 6 journées jouées, soit 30 matchs. Côté Premier League, 11 des 38 journées sont jouées.
+Premier League, 10 équipes, 18 journées. L'export courant s'arrête après la J7 : 7 journées jouées, soit 35 matchs. Côté Premier League, 12 des 38 journées sont jouées.
 
 Les fichiers par match grossissent à chaque journée et contiennent toujours tout l'historique. Le code ne fige aucun nombre de journées : la dernière journée MPG jouée est `fixtures.loc[fixtures.statut == "joue", "gw"].max()` (`League.last_gw`), la dernière journée PL jouée `club_results.loc[club_results.statut == "joue", "pl_gw"].max()` (`League.pl_last_gw`).
 
@@ -93,7 +93,7 @@ players.club ──< club_results (home_club / away_club) ──< pl_goals (pl_m
 | `pl_goals.csv` | 1 ligne par but de PL | Match, journée, club bénéficiaire, côté (`dom`/`ext`), type (`but`, `penalty`, `csc`, `annule_var`), minute, buteur et passeur (id MPG, nom, `player_key` vide si le joueur n'est dans aucune équipe de la ligue) |
 | `fpl_players.csv` | 1 ligne par joueur de la ligue (196) | Instantané Fantasy Premier League écrit par `build_fpl.py` : `element_id` FPL apparié au `player_key`, statut (`a`, `d`, `i`, `s`, `u`), `chance_next` (chance de jouer la prochaine journée, %), news, minutes, titularisations, buts, xG et xG/90 de la saison, prochaine journée PL, date de récupération |
 | `fpl_history.csv` | 1 ligne par joueur et par match FPL | Minutes, titularisation, buts, CSC et xG de chaque match de PL joué (`round` = journée PL) |
-| `player_match_notes.csv` | 1 ligne par joueur de la ligue et par journée de PL jouée (196 × 11) | Fiche joueur MPG : `pl_gw`, `pl_match_id` (vide si `pas_encore_au_club`), club à cette date, note MPG du match (vide s'il n'a pas joué), `a_joue`, `titulaire`, minutes, buts, passes, csc, `statut` (vide s'il a joué, `non_entre`, `blesse`, `suspendu`, `non_convoque`, `pas_encore_au_club`). Cartons toujours vides |
+| `player_match_notes.csv` | 1 ligne par joueur de la ligue et par journée de PL jouée (196 × 12) | Fiche joueur MPG : `pl_gw`, `pl_match_id` (vide si `pas_encore_au_club`), club à cette date, note MPG du match (vide s'il n'a pas joué), `a_joue`, `titulaire`, minutes, buts, passes, csc, `statut` (vide s'il a joué, `non_entre`, `blesse`, `suspendu`, `non_convoque`, `pas_encore_au_club`). Cartons toujours vides |
 
 Les deux fichiers FPL sont la source commune de l'app et du coach. Ils se régénèrent après chaque export MPG avec `uv run python build_fpl.py`, ou avec le bouton de rafraîchissement du coach, qui relance le même script (appariement forcé par `.coach/fpl_overrides.csv` s'il existe). Le script archive aussi `fpl_players.csv` dans `fpl_snapshots/fpl_players_PL<journée>.csv` : `chance_next` n'est plus consultable une fois la journée passée, et ces copies permettront de mesurer ce qu'elle apporte.
 

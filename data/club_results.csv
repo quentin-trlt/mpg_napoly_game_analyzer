@@ -109,16 +109,16 @@ mpg_championship_match_2645303,11,2026-11-21T17:30:00.000Z,Newcastle,Arsenal,NEW
 mpg_championship_match_2645300,11,2026-11-22T14:00:00.000Z,Hull City,Brighton,HUL,BHA,2,0,joue
 mpg_championship_match_2645301,11,2026-11-22T16:30:00.000Z,Liverpool,Man. United,LIV,MUN,4,0,joue
 mpg_championship_match_2645297,11,2026-11-23T20:00:00.000Z,Brentford,Everton,BRE,EVE,4,0,joue
-mpg_championship_match_2645313,12,2026-11-27T20:00:00.000Z,Nottingham Forest,Chelsea,NFO,CHE,,,a_venir
-mpg_championship_match_2645311,12,2026-11-28T15:00:00.000Z,Leeds,Coventry City,LEE,COV,,,a_venir
-mpg_championship_match_2645312,12,2026-11-28T15:00:00.000Z,Man. United,Brentford,MUN,BRE,,,a_venir
-mpg_championship_match_2645310,12,2026-11-28T17:30:00.000Z,Ipswich Town,Aston Villa,IPS,AVL,,,a_venir
-mpg_championship_match_2645308,12,2026-11-29T12:00:00.000Z,Everton,Liverpool,EVE,LIV,,,a_venir
-mpg_championship_match_2645306,12,2026-11-29T14:05:00.000Z,Brighton,Newcastle,BHA,NEW,,,a_venir
-mpg_championship_match_2645307,12,2026-11-29T14:05:00.000Z,Crystal Palace,Hull City,CRY,HUL,,,a_venir
-mpg_championship_match_2645309,12,2026-11-29T14:05:00.000Z,Fulham,Bournemouth,FUL,BOU,,,a_venir
-mpg_championship_match_2645314,12,2026-11-29T14:05:00.000Z,Sunderland,Tottenham,SUN,TOT,,,a_venir
-mpg_championship_match_2645305,12,2026-11-29T16:30:00.000Z,Arsenal,Man. City,ARS,MCI,,,a_venir
+mpg_championship_match_2645313,12,2026-11-27T20:00:00.000Z,Nottingham Forest,Chelsea,NFO,CHE,3,2,joue
+mpg_championship_match_2645311,12,2026-11-28T15:00:00.000Z,Leeds,Coventry City,LEE,COV,3,0,joue
+mpg_championship_match_2645312,12,2026-11-28T15:00:00.000Z,Man. United,Brentford,MUN,BRE,0,4,joue
+mpg_championship_match_2645310,12,2026-11-28T17:30:00.000Z,Ipswich Town,Aston Villa,IPS,AVL,2,2,joue
+mpg_championship_match_2645308,12,2026-11-29T12:00:00.000Z,Everton,Liverpool,EVE,LIV,1,1,joue
+mpg_championship_match_2645306,12,2026-11-29T14:05:00.000Z,Brighton,Newcastle,BHA,NEW,0,1,joue
+mpg_championship_match_2645307,12,2026-11-29T14:05:00.000Z,Crystal Palace,Hull City,CRY,HUL,2,3,joue
+mpg_championship_match_2645309,12,2026-11-29T14:05:00.000Z,Fulham,Bournemouth,FUL,BOU,1,2,joue
+mpg_championship_match_2645314,12,2026-11-29T14:05:00.000Z,Sunderland,Tottenham,SUN,TOT,0,2,joue
+mpg_championship_match_2645305,12,2026-11-29T16:30:00.000Z,Arsenal,Man. City,ARS,MCI,2,2,joue
 mpg_championship_match_2645319,13,2026-12-01T20:00:00.000Z,Coventry City,Ipswich Town,COV,IPS,,,a_venir
 mpg_championship_match_2645318,13,2026-12-02T19:30:00.000Z,Chelsea,Crystal Palace,CHE,CRY,,,a_venir
 mpg_championship_match_2645320,13,2026-12-02T19:30:00.000Z,Hull City,Nottingham Forest,HUL,NFO,,,a_venir

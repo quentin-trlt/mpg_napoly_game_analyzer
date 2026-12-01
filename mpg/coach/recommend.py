@@ -5,7 +5,8 @@ bonus, probabilités) sont recalculées sur un second jeu indépendant, pour ne 
 retenus parmi beaucoup de candidats.
 
 L'adversaire aligne par défaut sa compo type (`mpg.coach.typical`), sinon la compo que le moteur juge optimale contre
-mon 11 naïf.
+mon 11 naïf. `opponent_bonus` lui fait poser un bonus donné à ce match : ma compo et mon plan sont alors optimisés
+contre ce bonus, posé à coup sûr.
 """
 
 from dataclasses import dataclass
@@ -60,6 +61,7 @@ class Recommendation:
     lineups: list[Lineup]
     opponent: Lineup
     typical_opponent: bool
+    opponent_bonus: str | None
     ev: op.Evaluator
     ev_holdout: op.Evaluator
     opp_probs: dict[str, float]
@@ -79,11 +81,7 @@ class Recommendation:
     @property
     def best(self) -> Lineup:
         """Compo à poser : la meilleure sans bonus, ou sa variante avec le bonus que le plan affecte à ce match."""
-        key = self.bonus
-        if key is None:
-            return self.lineups[0]
-        row = self.gains_now[self.gains_now["bonus"] == key]
-        return row["lineup"].iloc[0] if not row.empty else self.lineups[0]
+        return self.with_bonus(self.bonus)
 
     def summary(self, lu: Lineup, opponent: Lineup | None = None) -> dict[str, float]:
         """Valeurs de `lu` contre `opponent` (par défaut `self.opponent`) sur les tirages indépendants. `opponent` doit
@@ -99,6 +97,25 @@ class Recommendation:
             "p_d": p[2],
             "e_pts_bonus_adverses": op.expected_vs_opponent_bonus(lu, ev, self.opp_probs),
         }
+
+    def with_bonus(self, key: str | None) -> Lineup:
+        """Compo à poser si je pose `key` (None : aucun bonus) à ce match au lieu du bonus prévu."""
+        row = self.gains_now[self.gains_now["bonus"] == key]
+        return row["lineup"].iloc[0] if not row.empty else self.lineups[0]
+
+    def choice_cost(self, key: str | None) -> float:
+        """Écart de gain du plan entier (ce match puis les suivants, bonus restants replacés au mieux) si je pose `key`
+        à ce match au lieu du bonus prévu. Nul pour le bonus prévu, négatif sinon."""
+        cols = [k for k in self.stock if k in self.plan.columns]
+        later = self.plan[self.plan["gw"] > self.gw].melt(id_vars="gw", value_vars=cols, var_name="bonus")
+        later = later.rename(columns={"value": "gain"}).dropna()
+        stock = dict(self.stock)
+        now = 0.0
+        if key is not None:
+            stock[key] -= 1
+            now = float(self.gains_now.loc[self.gains_now["bonus"] == key, "gain"].iloc[0])
+        rest = assign(later, {k: q for k, q in stock.items() if q > 0})["gain"].sum() if not later.empty else 0.0
+        return now + rest - float(self.plan["gain"].sum())
 
     def name(self, row: int) -> str:
         return str(self.proj.at[row, "joueur"])
@@ -152,6 +169,7 @@ def recommend(
     future_draws: int = FUTURE_DRAWS,
     with_plan: bool = True,
     typical_opponent: bool = True,
+    opponent_bonus: str | None = None,
 ) -> Recommendation:
     league = a.league
     gw, opp, home = next_match(a, team_id)
@@ -179,6 +197,8 @@ def recommend(
         )
         opp_lu = op.optimise(theirs, op.Evaluator(draws, naive, home=not home))[0]
         opp_lu = op.prune_tactics(opp_lu, op.Evaluator(holdout, naive, home=not home))
+    if opponent_bonus is not None:
+        opp_lu = op.opponent_variant(opp_lu, opponent_bonus, draws)
 
     ev = op.Evaluator(draws, opp_lu, home=home)
     ev_h = op.Evaluator(holdout, opp_lu, home=home)
@@ -190,6 +210,8 @@ def recommend(
     fx = league.fixtures
     opp_left = int(((fx["statut"] == "a_venir") & ((fx["home_team_id"] == opp) | (fx["away_team_id"] == opp))).sum())
     probs = op.opponent_bonus_probs(a.bonus_remaining, opp, opp_left)
+    if opponent_bonus is not None:
+        probs = {opponent_bonus: 1.0}
     raw = op.bonus_gains(best, mine, ev, stock, probs, full=True)
     rows = []
     for key, (_, trial) in raw.items():
@@ -236,6 +258,7 @@ def recommend(
         lineups=lineups,
         opponent=opp_lu,
         typical_opponent=typical_opponent,
+        opponent_bonus=opponent_bonus,
         ev=ev,
         ev_holdout=ev_h,
         opp_probs=probs,

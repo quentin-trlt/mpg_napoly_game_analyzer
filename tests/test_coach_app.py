@@ -53,6 +53,20 @@ def test_coach_reads_snapshot_without_network(tmp_path):
     assert len(at.dataframe) >= 2
 
 
+def test_opponent_bonus_selector_updates_page(tmp_path):
+    at = _run(str(tmp_path), True, False)
+    picker = [s for s in at.main.selectbox if s.label.startswith("Bonus posé par")]
+    if not picker or len(picker[0].options) < 2:
+        return
+    picker[0].select_index(1).run()
+    assert not at.exception, at.exception[0].message if at.exception else ""
+    assert any("par rapport à sa compo type sans bonus" in h.proto.body for h in at.get("html"))
+    mine = next(s for s in at.main.selectbox if s.label == "Mon bonus")
+    mine.select_index(len(mine.options) - 1).run()
+    assert not at.exception, at.exception[0].message if at.exception else ""
+    assert any("au lieu de" in h.proto.body for h in at.get("html"))
+
+
 def test_refresh_button_calls_build_fpl(tmp_path):
     at = AppTest.from_function(_page, args=(str(tmp_path), True, True), default_timeout=300)
     at.run()

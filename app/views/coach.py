@@ -13,6 +13,7 @@ from app.components import callout, hero, kpi_row, prob_bar, section, table_heig
 from app.state import data_signature, get_analysis
 from mpg import fpl
 from mpg.analysis import Analysis
+from mpg.coach.bonus_plan import team_stock
 from mpg.coach.projection import OVERRIDE_LEVELS
 from mpg.coach.recommend import Recommendation, naive_lineup, recommend
 from mpg.coach.rules import Lineup, slots_of
@@ -25,6 +26,7 @@ SETTINGS = "settings.json"
 OVERRIDES = "overrides.json"
 FPL_OVERRIDES = "fpl_overrides.csv"
 AUTO = "auto"
+ADVISED = "conseille"
 OPPONENT_CHOICES = {True: "Compo type", False: "Compo optimale"}
 LINE_ORDER = ("A", "M", "D", "G")
 
@@ -58,10 +60,18 @@ def _load_fpl(signature: tuple) -> dict:
     }
 
 
-@st.cache_resource(show_spinner="Optimisation de la compo et du plan de bonus…", max_entries=6)
-def _recommend(signature: tuple, team_id: int, overrides: str, typical: bool, _fpl: dict) -> Recommendation:
+@st.cache_resource(show_spinner="Optimisation de la compo et du plan de bonus…", max_entries=10)
+def _recommend(
+    signature: tuple, team_id: int, overrides: str, typical: bool, _fpl: dict, opp_bonus: str | None = None
+) -> Recommendation:
     return recommend(
-        get_analysis(), team_id, _fpl["players"], _fpl["history"], json.loads(overrides), typical_opponent=typical
+        get_analysis(),
+        team_id,
+        _fpl["players"],
+        _fpl["history"],
+        json.loads(overrides),
+        typical_opponent=typical,
+        opponent_bonus=opp_bonus,
     )
 
 
@@ -141,6 +151,11 @@ def _changes(rec: Recommendation, lu: Lineup, ref: Lineup) -> str:
     return f"+ {', '.join(in_)} / − {', '.join(out_)}"
 
 
+def _lineup_change(rec: Recommendation, lu: Lineup, ref: Lineup) -> str:
+    formation = "" if lu.formation == ref.formation else f" ({ref.formation} → {lu.formation})"
+    return escape(_changes(rec, lu, ref)) + formation
+
+
 def _bonus_label(rec: Recommendation, key: str | None) -> str:
     return "Aucun" if key is None else rec.bonus_names.get(key, key)
 
@@ -201,8 +216,7 @@ def _player_editor(rec: Recommendation, team_id: int, overrides: dict[str, float
     return new
 
 
-def _freeze(rec: Recommendation, a: Analysis, opponent: Lineup) -> Path:
-    lu = rec.best
+def _freeze(rec: Recommendation, a: Analysis, lu: Lineup, opponent: Lineup) -> Path:
     s = rec.summary(lu, opponent)
     payload = {
         "gele_le": datetime.now().isoformat(timespec="seconds"),
@@ -216,6 +230,7 @@ def _freeze(rec: Recommendation, a: Analysis, opponent: Lineup) -> Path:
         "capitaine": rec.name(lu.captain) if lu.captain is not None else None,
         "bonus": _bonus_label(rec, lu.bonus),
         "compo_adverse": OPPONENT_CHOICES[rec.typical_opponent],
+        "bonus_adverse": team_stock(a.bonus_remaining, rec.opp_id)[1].get(rec.opponent_bonus, rec.opponent_bonus),
         "cible_mcdo": rec.name(lu.mcdo_target) if lu.mcdo_target is not None else None,
         "points_esperes": round(s["e_pts"], 3),
         "p_victoire": round(float(s["p_v"]), 3),
@@ -281,19 +296,48 @@ def render(a: Analysis) -> None:
         f"Match {where}. Les remplacements tactiques sont figés au coup d'envoi du premier match de la journée "
         f"{rec.pl_gw} de Premier League, le {rec.deadline:%d/%m à %H:%M}.",
     )
+    opp_stock, opp_bonus_names = team_stock(a.bonus_remaining, rec.opp_id)
+    no_bonus = rec
+    my_bonus = ADVISED
+    if typical:
+        col_me, col_opp = st.columns(2)
+        with col_opp:
+            opp_bonus = st.selectbox(
+                f"Bonus posé par {opp_name}",
+                options=[None, *(k for k in opp_stock if k != F424)],
+                format_func=lambda k: "Aucun" if k is None else opp_bonus_names.get(k, k),
+                help="Fais poser à sa compo type un bonus de son stock : ta compo, ton bonus et le pronostic sont "
+                "recalculés contre ce bonus.",
+            )
+        if opp_bonus is not None:
+            rec = _recommend(signature, team_id, overrides_key, typical, fpl_data, opp_bonus)
+        with col_me:
+            my_bonus = st.selectbox(
+                "Mon bonus",
+                options=[ADVISED, None, *rec.gains_now["bonus"]],
+                format_func=lambda k: (
+                    f"Conseillé : {_bonus_label(rec, rec.bonus)}" if k == ADVISED else _bonus_label(rec, k)
+                ),
+                help="Pose un autre bonus que celui du plan pour voir ce match et ce que le plan y perd sur la saison.",
+            )
+    opp_bonus_label = opp_bonus_names.get(rec.opponent_bonus, rec.opponent_bonus)
+    forced = my_bonus != ADVISED and my_bonus != rec.bonus
     with_bonus = opp_rec is None or st.toggle(
         "Bonus prévus des deux équipes",
         value=True,
         help="Désactivé : les deux compos optimales s'affrontent sans aucun bonus.",
     )
     if opp_rec is None:
-        lu, opp_lu = rec.best, rec.opponent
+        lu, opp_lu = (rec.with_bonus(my_bonus) if forced else rec.best), rec.opponent
     elif with_bonus:
         lu, opp_lu = rec.best, opp_rec.best
     else:
         lu, opp_lu = rec.lineups[0], opp_rec.lineups[0]
     s = rec.summary(lu, opp_lu)
-    if opp_rec is None:
+    adv = rec.summary(rec.best, opp_lu) if forced else s
+    if rec.opponent_bonus is not None:
+        risk = f"{opp_name} pose : {opp_bonus_label}"
+    elif opp_rec is None:
         risk = f"{_fmt(s['e_pts_bonus_adverses'])} si l'adversaire pose ses bonus au rythme attendu"
     elif with_bonus:
         risk = f"{opp_name} pose : {_bonus_label(opp_rec, opp_rec.bonus)}"
@@ -301,10 +345,12 @@ def render(a: Analysis) -> None:
         risk = "sans bonus des deux côtés"
     base = rec.summary(rec.lineups[0], opp_lu)
     naive = rec.summary(naive_lineup(rec), opp_lu)
-    if not rec.bonus:
+    if forced:
+        bonus_sub = f"Tu poses : {_bonus_label(rec, my_bonus)}"
+    elif not rec.bonus:
         bonus_sub = "Mieux vaut le garder"
     elif with_bonus:
-        bonus_sub = f"+{_fmt(s['e_pts'] - base['e_pts'])} pt espéré"
+        bonus_sub = f"+{_fmt(adv['e_pts'] - base['e_pts'])} pt espéré"
     else:
         bonus_sub = "Non compté dans cet affichage"
     kpi_row(
@@ -330,6 +376,23 @@ def render(a: Analysis) -> None:
         ]
     )
     st.html(prob_bar(s["p_v"], s["p_n"], s["p_d"], labels=("Toi", "Nul", "Adversaire")))
+    if rec is not no_bonus:
+        b = no_bonus.summary(no_bonus.best)
+        callout(
+            f"Si {escape(opp_name)} pose {escape(opp_bonus_label)}, par rapport à sa compo type sans bonus : points "
+            f"espérés {_fmt(b['e_pts'])} → {_fmt(adv['e_pts'])}, P(victoire) {b['p_v']:.0%} → {adv['p_v']:.0%}. "
+            f"Ta compo conseillée : {_lineup_change(rec, rec.best, no_bonus.best)}. Ton bonus conseillé : "
+            f"{escape(_bonus_label(no_bonus, no_bonus.bonus))} → {escape(_bonus_label(rec, rec.bonus))}."
+        )
+    if forced:
+        callout(
+            f"{escape(_bonus_label(rec, my_bonus))} au lieu de {escape(_bonus_label(rec, rec.bonus))} : points "
+            f"espérés {_fmt(adv['e_pts'])} → {_fmt(s['e_pts'])}, P(victoire) {adv['p_v']:.0%} → {s['p_v']:.0%}. "
+            f"Ta compo : {_lineup_change(rec, lu, rec.best)}. Sur la saison, le plan de bonus perd "
+            f"{_fmt(-rec.choice_cost(my_bonus))} pt espéré (ce match et les bonus restants replacés au mieux sur "
+            "les suivants).",
+            warn=True,
+        )
 
     section("Feuille de match", "Note attendue si le joueur joue · probabilité qu'il joue (au moins une minute en PL).")
     left, right = st.columns([3, 2], gap="medium")
@@ -375,9 +438,9 @@ def render(a: Analysis) -> None:
             else "Tonton Pat ne vaut que ce que rapportent les remplacements tactiques adverses : la compo adverse "
             "projetée n'en prévoit qu'au prochain match, son gain est donc nul ou presque sur les suivants."
         )
-    if MIROIR in rec.stock and rec.opp_probs:
+    if MIROIR in rec.stock and rec.opp_probs and rec.opponent_bonus is None:
         probs = ", ".join(
-            f"{_bonus_label(rec, k)} {p:.0%}" for k, p in sorted(rec.opp_probs.items(), key=lambda x: -x[1])
+            f"{opp_bonus_names.get(k, k)} {p:.0%}" for k, p in sorted(rec.opp_probs.items(), key=lambda x: -x[1])
         )
         st.caption(f"Bonus possibles de {opp_name} à ce match (stock restant / matchs restants) : {probs}.")
 
@@ -409,9 +472,10 @@ def render(a: Analysis) -> None:
     )
 
     if rec.typical_opponent:
-        opp_caption = (
-            "Sa dernière compo, corrigée des absences prévues par ses remplaçants habituels, sans remplacements "
-            "tactiques ni bonus."
+        opp_caption = "Sa dernière compo, corrigée des absences prévues par ses remplaçants habituels, " + (
+            "sans remplacements tactiques ni bonus."
+            if rec.opponent_bonus is None
+            else f"sans remplacements tactiques, avec le bonus {opp_bonus_label}."
         )
     elif opp_rec is None:
         opp_caption = "Supposée optimale contre ma compo de référence, sans bonus."
@@ -448,7 +512,7 @@ def render(a: Analysis) -> None:
     col_a, col_b = st.columns([1, 3])
     with col_a:
         if st.button("Geler la recommandation", icon=":material/lock:", width="stretch"):
-            path = _freeze(rec, a, opp_rec.best if opp_rec is not None else rec.opponent)
+            path = _freeze(rec, a, lu, opp_lu)
             st.toast(f"Recommandation enregistrée : {path.name}")
     with col_b:
         frozen = sorted(STATE_DIR.glob("reco_J*.json")) if STATE_DIR.exists() else []

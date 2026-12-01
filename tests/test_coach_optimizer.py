@@ -143,6 +143,30 @@ def test_opponent_modes(analysis, rec):
         assert [r.draws.line[x] for x in lu.starters] == list(slots_of(lu.formation))
 
 
+def test_typical_opponent_with_bonus(analysis, rec):
+    if not rec.opp_probs:
+        pytest.skip("l'adversaire n'a plus de bonus")
+    key = next(iter(rec.opp_probs))
+    hit = recommend(analysis, rec.team_id, n_draws=600, seed=3, with_plan=False, opponent_bonus=key)
+    assert hit.opponent_bonus == key and hit.opponent.bonus == key and hit.opp_probs == {key: 1.0}
+    assert hit.opponent.starters == rec.opponent.starters
+    s = hit.summary(hit.best)
+    assert np.isclose(s["e_pts_bonus_adverses"], s["e_pts"])
+
+
+def test_opponent_mirror_deters_my_bonus(analysis, rec):
+    hit = recommend(analysis, rec.team_id, n_draws=600, seed=3, with_plan=False, opponent_bonus=MIROIR)
+    assert hit.opponent.bonus == MIROIR
+    assert hit.bonus in (None, MIROIR)
+
+
+def test_choice_cost_against_plan(rec):
+    assert np.isclose(rec.choice_cost(rec.bonus), 0)
+    for key in [None, *rec.gains_now["bonus"]]:
+        assert rec.choice_cost(key) <= 1e-9
+    assert rec.with_bonus(None) == rec.lineups[0]
+
+
 def test_optimal_views_are_mirrored(analysis, rec):
     kw = dict(n_draws=600, seed=3, with_plan=False, typical_opponent=False)
     mine = recommend(analysis, rec.team_id, **kw)

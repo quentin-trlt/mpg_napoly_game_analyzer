@@ -1,111 +1,111 @@
 team_id,slot,poste,note_moy,joueur_affiche,prochain_adversaire_club,player_key
-0,1,G,6.0,Kelleher,ARS,caoimhin_kelleher__brentford
-0,2,DL,6.0,De Cuyper,BOU,maxim_de_cuyper__brighton
-0,3,DC,5.3,Guéhi,LEE,marc_guehi__man_city
-0,4,DL,5.0,Giles,NFO,ryan_giles__hull_city
-0,5,MO,5.7,Bruno Fernandes,NEW,bruno_fernandes__man_united
-0,6,MO,5.9,Groß,BOU,pascal_gro__brighton
-0,7,MO,6.3,Tavernier,BHA,marcus_tavernier__bournemouth
-0,8,MO,5.5,McGinn,EVE,john_mcginn__aston_villa
-0,9,A,5.3,Mbeumo,NEW,bryan_mbeumo__man_united
-0,10,A,5.5,Schade,ARS,kevin_schade__brentford
-0,11,A,5.3,Elanga,MUN,anthony_elanga__newcastle
-1,1,G,5.0,Sels,HUL,matz_sels__nottingham_forest
-1,2,DC,5.5,Tarkowski,AVL,james_tarkowski__everton
-1,3,DL,5.3,Calafiori,BRE,riccardo_calafiori__arsenal
-1,4,DC,5.7,Konsa,BRE,ezri_konsa__arsenal
-1,5,MO,5.6,Ødegaard,BRE,martin_degaard__arsenal
-1,6,MO,5.7,Iwobi,TOT,alex_iwobi__fulham
-1,7,MO,5.8,Gibbs-White,HUL,morgan_gibbs_white__nottingham_forest
-1,8,MO,5.3,Rayan,BHA,rayan__bournemouth
-1,9,A,6.3,João Pedro,CRY,joao_pedro__chelsea
-1,10,A,5.7,Jackson,EVE,nicolas_jackson__aston_villa
-1,11,A,5.1,Havertz,BRE,kai_havertz__arsenal
-2,1,G,5.1,Donnarumma,LEE,gianluigi_donnarumma__man_city
-2,2,DL,5.4,Robertson,FUL,andy_robertson__tottenham
-2,3,DL,4.8,O'Reilly,LEE,nico_o_reilly__man_city
-2,4,DL,5.2,Hume,LIV,trai_hume__sunderland
-2,5,MO,5.7,Ouattara,ARS,dango_ouattara__brentford
-2,6,MO,5.4,Pedro Neto,CRY,pedro_neto__chelsea
-2,7,MO,5.7,Palmer,CRY,cole_palmer__chelsea
-2,8,MD,5.0,Gravenberch,SUN,ryan_gravenberch__liverpool
-2,9,A,5.7,Isak,SUN,alexander_isak__liverpool
-2,10,A,4.7,Gyökeres,BRE,viktor_gyokeres__arsenal
-2,11,A,5.0,Solanke,FUL,dominic_solanke__tottenham
-3,1,G,5.5,Suzuki,EVE,zion_suzuki__aston_villa
-3,2,DC,5.4,van de Ven,FUL,micky_van_de_ven__tottenham
-3,3,DC,5.0,Thiaw,MUN,malick_thiaw__newcastle
-3,4,DC,5.1,Gvardiol,LEE,josko_gvardiol__man_city
-3,5,MO,5.7,Le Fée,LIV,enzo_le_fee__sunderland
-3,6,MO,5.6,Doku,LEE,jeremy_doku__man_city
-3,7,MO,6.1,Szoboszlai,SUN,dominik_szoboszlai__liverpool
-3,8,MO,5.5,Bobb,TOT,oscar_bobb__fulham
-3,9,A,6.2,Evanilson,BHA,evanilson__bournemouth
-3,10,A,5.5,Pino,CHE,yeremy_pino__crystal_palace
-3,11,A,4.5,García,TOT,gonzalo_garcia__fulham
-4,1,G,4.8,Lammens,NEW,senne_lammens__man_united
-4,2,DL,5.7,Lewis-Potter,ARS,keane_lewis_potter__brentford
-4,3,DC,5.8,Ajer,ARS,kristoffer_ajer__brentford
-4,4,DC,5.5,Vuskovic,BOU,luka_vuskovic__brighton
-4,5,MO,5.7,Barnes,MUN,harvey_barnes__newcastle
-4,6,MD,5.2,Tielemans,NEW,youri_tielemans__man_united
-4,7,MO,5.4,Matheus Cunha,NEW,matheus_cunha__man_united
-4,8,MD,5.4,Mainoo,NEW,kobbie_mainoo__man_united
-4,9,A,6.1,Haaland,LEE,erling_haaland__man_city
-4,10,A,5.2,Calvert-Lewin,MCI,dominic_calvert_lewin__leeds
-4,11,A,5.3,Kostoulas,BOU,charalampos_kostoulas__brighton
-5,1,G,5.4,Pickford,AVL,jordan_pickford__everton
-5,2,DC,5.7,van Dijk,SUN,virgil_van_dijk__liverpool
-5,3,DC,5.7,Muharemovic,MCI,tarik_muharemovic__leeds
-5,4,DC,5.3,Dunk,BOU,lewis_dunk__brighton
-5,5,MO,5.4,Foden,LEE,phil_foden__man_city
-5,6,MO,5.6,Ndiaye,LEE,iliman_ndiaye__man_city
-5,7,MD,5.7,Rice,BRE,declan_rice__arsenal
-5,8,MO,4.8,Wilson,MCI,harry_wilson__leeds
-5,9,A,5.1,Rashford,NEW,marcus_rashford__man_united
-5,10,A,4.4,Fofana,LIV,malick_fofana__sunderland
-5,11,A,4.9,Sesko,NEW,benjamin_sesko__man_united
-6,1,G,5.6,Raya,BRE,david_raya__arsenal
-6,2,DL,5.7,Justin,MCI,james_justin__leeds
-6,3,DL,4.9,Truffert,BHA,adrien_truffert__bournemouth
-6,4,DC,5.3,Egan,NFO,john_egan__hull_city
-6,5,MD,5.3,Garner,AVL,james_garner__everton
-6,6,MO,5.6,King,TOT,josh_king__fulham
-6,7,MO,6.0,Ayari,BOU,yasin_ayari__brighton
-6,8,MD,5.4,Xhaka,LIV,granit_xhaka__sunderland
-6,9,A,4.9,Igor Thiago,ARS,igor_thiago__brentford
-6,10,A,5.4,Okafor,MCI,noah_okafor__leeds
-6,11,A,5.0,Brobbey,LIV,brian_brobbey__sunderland
-7,1,G,6.0,Trafford,MCI,james_trafford__leeds
-7,2,DC,5.5,van Hecke,FUL,jan_paul_van_hecke__tottenham
-7,3,DL,5.1,Bogle,MCI,jayden_bogle__leeds
-7,4,DL,4.9,Davis,COV,leif_davis__ipswich_town
-7,5,MD,5.1,Fernández,LEE,enzo_fernandez__man_city
-7,6,MO,5.9,Semenyo,LEE,antoine_semenyo__man_city
-7,7,MO,5.8,Rogers,CRY,morgan_rogers__chelsea
-7,8,MO,5.5,Mac Allister,SUN,alexis_mac_allister__liverpool
-7,9,A,4.8,Delap,HUL,liam_delap__nottingham_forest
-7,10,A,5.1,Strand Larsen,CHE,j_rgen_strand_larsen__crystal_palace
-7,11,A,4.7,Kroupi,BHA,junior_kroupi__bournemouth
-8,1,G,5.8,Verbruggen,BOU,bart_verbruggen__brighton
-8,2,DC,5.4,Gabriel Magalhães,BRE,gabriel_magalhaes__arsenal
-8,3,DC,5.2,Ajayi,NFO,semi_ajayi__hull_city
-8,4,DL,5.2,Kadıoğlu,BOU,ferdi_kadioglu__brighton
-8,5,MD,5.4,Bruno Guimarães,BRE,bruno_guimaraes__arsenal
-8,6,MO,6.0,Wirtz,SUN,florian_wirtz__liverpool
-8,7,MO,5.8,Dewsbury-Hall,AVL,kiernan_dewsbury_hall__everton
-8,8,MO,5.5,Hinshelwood,BOU,jack_hinshelwood__brighton
-8,9,A,5.4,Barcola,SUN,bradley_barcola__liverpool
-8,10,A,4.9,Osula,MUN,william_osula__newcastle
-8,11,A,3.8,Mateta,CHE,jean_philippe_mateta__crystal_palace
-9,1,G,6.1,Tzolakis,NFO,konstantinos_tzolakis__hull_city
-9,2,DC,4.8,Rúben Dias,LEE,ruben_dias__man_city
-9,3,DL,4.9,Williams,HUL,neco_williams__nottingham_forest
-9,4,DC,5.3,Jacquet,SUN,jeremy_jacquet__liverpool
-9,5,MO,6.1,Gómez,BOU,diego_gomez__brighton
-9,6,MO,6.1,Saka,BRE,bukayo_saka__arsenal
-9,7,MO,6.1,Cherki,LEE,rayan_cherki__man_city
-9,8,MO,6.1,Belloumi,NFO,mohamed_belloumi__hull_city
-9,9,A,5.3,Barry,AVL,thierno_barry__everton
-9,10,A,5.8,Gakpo,SUN,cody_gakpo__liverpool
-9,11,A,5.5,McBurnie,NFO,oliver_mcburnie__hull_city
+0,1,G,6.0,Kelleher,MCI,caoimhin_kelleher__brentford
+0,2,DL,5.9,De Cuyper,NFO,maxim_de_cuyper__brighton
+0,3,DC,5.3,Guéhi,BRE,marc_guehi__man_city
+0,4,DL,5.0,Giles,BOU,ryan_giles__hull_city
+0,5,MO,5.6,Bruno Fernandes,COV,bruno_fernandes__man_united
+0,6,MO,5.8,Groß,NFO,pascal_gro__brighton
+0,7,MO,6.2,Tavernier,HUL,marcus_tavernier__bournemouth
+0,8,MO,5.6,McGinn,CRY,john_mcginn__aston_villa
+0,9,A,5.3,Mbeumo,COV,bryan_mbeumo__man_united
+0,10,A,5.4,Schade,MCI,kevin_schade__brentford
+0,11,A,5.4,Elanga,SUN,anthony_elanga__newcastle
+1,1,G,5.0,Sels,BHA,matz_sels__nottingham_forest
+1,2,DC,5.5,Tarkowski,FUL,james_tarkowski__everton
+1,3,DL,5.3,Calafiori,TOT,riccardo_calafiori__arsenal
+1,4,DC,5.7,Konsa,TOT,ezri_konsa__arsenal
+1,5,MO,5.7,Ødegaard,TOT,martin_degaard__arsenal
+1,6,MO,5.7,Iwobi,EVE,alex_iwobi__fulham
+1,7,MO,5.8,Gibbs-White,BHA,morgan_gibbs_white__nottingham_forest
+1,8,MO,5.3,Rayan,HUL,rayan__bournemouth
+1,9,A,6.3,João Pedro,LIV,joao_pedro__chelsea
+1,10,A,5.6,Jackson,CRY,nicolas_jackson__aston_villa
+1,11,A,5.0,Havertz,TOT,kai_havertz__arsenal
+2,1,G,5.2,Donnarumma,BRE,gianluigi_donnarumma__man_city
+2,2,DL,5.3,Robertson,ARS,andy_robertson__tottenham
+2,3,DL,4.7,O'Reilly,BRE,nico_o_reilly__man_city
+2,4,DL,5.3,Hume,NEW,trai_hume__sunderland
+2,5,MO,5.8,Ouattara,MCI,dango_ouattara__brentford
+2,6,MO,5.5,Pedro Neto,LIV,pedro_neto__chelsea
+2,7,MO,5.8,Palmer,LIV,cole_palmer__chelsea
+2,8,MD,5.0,Gravenberch,CHE,ryan_gravenberch__liverpool
+2,9,A,5.5,Isak,CHE,alexander_isak__liverpool
+2,10,A,4.8,Gyökeres,TOT,viktor_gyokeres__arsenal
+2,11,A,5.0,Solanke,ARS,dominic_solanke__tottenham
+3,1,G,5.6,Suzuki,CRY,zion_suzuki__aston_villa
+3,2,DC,5.4,van de Ven,ARS,micky_van_de_ven__tottenham
+3,3,DC,5.1,Thiaw,SUN,malick_thiaw__newcastle
+3,4,DC,5.1,Gvardiol,BRE,josko_gvardiol__man_city
+3,5,MO,5.7,Le Fée,NEW,enzo_le_fee__sunderland
+3,6,MO,5.6,Doku,BRE,jeremy_doku__man_city
+3,7,MO,5.9,Szoboszlai,CHE,dominik_szoboszlai__liverpool
+3,8,MO,5.5,Bobb,EVE,oscar_bobb__fulham
+3,9,A,6.0,Evanilson,HUL,evanilson__bournemouth
+3,10,A,5.5,Pino,AVL,yeremy_pino__crystal_palace
+3,11,A,4.5,García,EVE,gonzalo_garcia__fulham
+4,1,G,4.8,Lammens,COV,senne_lammens__man_united
+4,2,DL,5.7,Lewis-Potter,MCI,keane_lewis_potter__brentford
+4,3,DC,5.7,Ajer,MCI,kristoffer_ajer__brentford
+4,4,DC,5.4,Vuskovic,NFO,luka_vuskovic__brighton
+4,5,MO,5.8,Barnes,SUN,harvey_barnes__newcastle
+4,6,MD,5.2,Tielemans,COV,youri_tielemans__man_united
+4,7,MO,5.2,Matheus Cunha,COV,matheus_cunha__man_united
+4,8,MD,5.4,Mainoo,COV,kobbie_mainoo__man_united
+4,9,A,6.1,Haaland,BRE,erling_haaland__man_city
+4,10,A,5.1,Calvert-Lewin,IPS,dominic_calvert_lewin__leeds
+4,11,A,5.3,Kostoulas,NFO,charalampos_kostoulas__brighton
+5,1,G,5.3,Pickford,FUL,jordan_pickford__everton
+5,2,DC,5.7,van Dijk,CHE,virgil_van_dijk__liverpool
+5,3,DC,5.6,Muharemovic,IPS,tarik_muharemovic__leeds
+5,4,DC,5.3,Dunk,NFO,lewis_dunk__brighton
+5,5,MO,5.4,Foden,BRE,phil_foden__man_city
+5,6,MO,5.6,Ndiaye,BRE,iliman_ndiaye__man_city
+5,7,MD,5.6,Rice,TOT,declan_rice__arsenal
+5,8,MO,4.7,Wilson,IPS,harry_wilson__leeds
+5,9,A,5.1,Rashford,COV,marcus_rashford__man_united
+5,10,A,4.4,Fofana,NEW,malick_fofana__sunderland
+5,11,A,4.9,Sesko,COV,benjamin_sesko__man_united
+6,1,G,5.6,Raya,TOT,david_raya__arsenal
+6,2,DL,5.6,Justin,IPS,james_justin__leeds
+6,3,DL,4.9,Truffert,HUL,adrien_truffert__bournemouth
+6,4,DC,5.3,Egan,BOU,john_egan__hull_city
+6,5,MD,5.3,Garner,FUL,james_garner__everton
+6,6,MO,5.5,King,EVE,josh_king__fulham
+6,7,MO,5.9,Ayari,NFO,yasin_ayari__brighton
+6,8,MD,5.4,Xhaka,NEW,granit_xhaka__sunderland
+6,9,A,4.9,Igor Thiago,MCI,igor_thiago__brentford
+6,10,A,5.3,Okafor,IPS,noah_okafor__leeds
+6,11,A,5.0,Brobbey,NEW,brian_brobbey__sunderland
+7,1,G,5.8,Trafford,IPS,james_trafford__leeds
+7,2,DC,5.5,van Hecke,ARS,jan_paul_van_hecke__tottenham
+7,3,DL,5.1,Bogle,IPS,jayden_bogle__leeds
+7,4,DL,4.8,Davis,LEE,leif_davis__ipswich_town
+7,5,MD,5.3,Fernández,BRE,enzo_fernandez__man_city
+7,6,MO,5.8,Semenyo,BRE,antoine_semenyo__man_city
+7,7,MO,5.7,Rogers,LIV,morgan_rogers__chelsea
+7,8,MO,5.4,Mac Allister,CHE,alexis_mac_allister__liverpool
+7,9,A,4.6,Delap,BHA,liam_delap__nottingham_forest
+7,10,A,5.0,Strand Larsen,AVL,j_rgen_strand_larsen__crystal_palace
+7,11,A,4.7,Kroupi,HUL,junior_kroupi__bournemouth
+8,1,G,5.9,Verbruggen,NFO,bart_verbruggen__brighton
+8,2,DC,5.5,Gabriel Magalhães,TOT,gabriel_magalhaes__arsenal
+8,3,DC,5.2,Ajayi,BOU,semi_ajayi__hull_city
+8,4,DL,5.3,Kadıoğlu,NFO,ferdi_kadioglu__brighton
+8,5,MD,5.4,Bruno Guimarães,TOT,bruno_guimaraes__arsenal
+8,6,MO,6.1,Wirtz,CHE,florian_wirtz__liverpool
+8,7,MO,5.8,Dewsbury-Hall,FUL,kiernan_dewsbury_hall__everton
+8,8,MO,5.5,Hinshelwood,NFO,jack_hinshelwood__brighton
+8,9,A,5.5,Barcola,CHE,bradley_barcola__liverpool
+8,10,A,4.8,Osula,SUN,william_osula__newcastle
+8,11,A,4.2,Mateta,AVL,jean_philippe_mateta__crystal_palace
+9,1,G,6.0,Tzolakis,BOU,konstantinos_tzolakis__hull_city
+9,2,DC,4.8,Rúben Dias,BRE,ruben_dias__man_city
+9,3,DL,4.9,Williams,BHA,neco_williams__nottingham_forest
+9,4,DC,5.4,Jacquet,CHE,jeremy_jacquet__liverpool
+9,5,MO,6.1,Gómez,NFO,diego_gomez__brighton
+9,6,MO,6.1,Saka,TOT,bukayo_saka__arsenal
+9,7,MO,6.1,Cherki,BRE,rayan_cherki__man_city
+9,8,MO,6.0,Belloumi,BOU,mohamed_belloumi__hull_city
+9,9,A,5.3,Barry,FUL,thierno_barry__everton
+9,10,A,5.8,Gakpo,CHE,cody_gakpo__liverpool
+9,11,A,5.5,McBurnie,BOU,oliver_mcburnie__hull_city

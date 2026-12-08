@@ -12,6 +12,7 @@ caoimhin_kelleher__brentford,82,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 caoimhin_kelleher__brentford,82,11,90,1,0,0,0.0,2026-11-23T20:00:00Z
 caoimhin_kelleher__brentford,82,12,90,1,0,0,0.0,2026-11-28T15:00:00Z
 caoimhin_kelleher__brentford,82,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+caoimhin_kelleher__brentford,82,14,90,1,0,0,0.0,2026-12-05T20:00:00Z
 alex_cairns__leeds,625,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 alex_cairns__leeds,625,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
 alex_cairns__leeds,625,4,0,0,0,0,0.0,2026-09-14T19:00:00Z
@@ -24,6 +25,7 @@ alex_cairns__leeds,625,10,0,0,0,0,0.0,2026-11-07T12:30:00Z
 alex_cairns__leeds,625,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 alex_cairns__leeds,625,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 alex_cairns__leeds,625,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+alex_cairns__leeds,625,14,0,0,0,0,0.0,2026-12-05T15:00:00Z
 maxim_de_cuyper__brighton,115,1,77,1,1,0,1.47,2026-08-23T13:00:00Z
 maxim_de_cuyper__brighton,115,2,90,1,0,0,0.03,2026-08-30T13:00:00Z
 maxim_de_cuyper__brighton,115,3,76,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -37,6 +39,7 @@ maxim_de_cuyper__brighton,115,10,81,1,0,0,0.35,2026-11-08T14:00:00Z
 maxim_de_cuyper__brighton,115,11,90,1,0,0,0.0,2026-11-22T14:00:00Z
 maxim_de_cuyper__brighton,115,12,90,1,0,0,0.18,2026-11-29T14:05:00Z
 maxim_de_cuyper__brighton,115,13,69,1,0,0,0.02,2026-12-02T20:15:00Z
+maxim_de_cuyper__brighton,115,14,67,1,0,0,0.62,2026-12-05T17:30:00Z
 lewis_hall__newcastle,449,1,90,1,0,0,0.0,2026-08-23T15:30:00Z
 lewis_hall__newcastle,449,2,90,1,0,0,0.03,2026-08-29T16:30:00Z
 lewis_hall__newcastle,449,3,89,1,0,0,0.01,2026-09-05T11:30:00Z
@@ -50,6 +53,7 @@ lewis_hall__newcastle,449,10,90,1,0,0,0.24,2026-11-07T15:00:00Z
 lewis_hall__newcastle,449,11,90,1,0,0,0.0,2026-11-21T17:30:00Z
 lewis_hall__newcastle,449,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 lewis_hall__newcastle,449,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+lewis_hall__newcastle,449,14,90,1,0,0,0.15,2026-12-06T14:00:00Z
 marc_guehi__man_city,388,1,90,1,1,0,0.89,2026-08-23T13:00:00Z
 marc_guehi__man_city,388,2,90,1,0,0,0.0,2026-08-28T19:00:00Z
 marc_guehi__man_city,388,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -63,6 +67,7 @@ marc_guehi__man_city,388,10,45,1,0,0,0.0,2026-11-07T17:30:00Z
 marc_guehi__man_city,388,11,90,1,0,0,0.0,2026-11-21T12:30:00Z
 marc_guehi__man_city,388,12,90,1,0,0,0.0,2026-11-29T16:30:00Z
 marc_guehi__man_city,388,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+marc_guehi__man_city,388,14,90,1,0,0,0.0,2026-12-05T20:00:00Z
 ryan_giles__hull_city,282,1,84,1,0,0,0.02,2026-08-22T11:30:00Z
 ryan_giles__hull_city,282,2,90,1,0,0,0.0,2026-08-29T14:00:00Z
 ryan_giles__hull_city,282,3,90,1,0,0,0.0,2026-09-05T16:30:00Z
@@ -76,6 +81,7 @@ ryan_giles__hull_city,282,10,15,0,0,0,0.0,2026-11-07T15:00:00Z
 ryan_giles__hull_city,282,11,23,0,0,0,0.0,2026-11-22T14:00:00Z
 ryan_giles__hull_city,282,12,13,0,0,0,0.0,2026-11-29T14:05:00Z
 ryan_giles__hull_city,282,13,45,0,0,0,0.0,2026-12-02T19:30:00Z
+ryan_giles__hull_city,282,14,88,1,0,0,0.0,2026-12-05T15:00:00Z
 jannik_schuster__brentford,93,1,0,0,0,0,0.0,2026-08-22T16:30:00Z
 jannik_schuster__brentford,93,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 jannik_schuster__brentford,93,3,73,0,0,0,0.1,2026-09-05T14:00:00Z
@@ -89,6 +95,7 @@ jannik_schuster__brentford,93,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 jannik_schuster__brentford,93,11,0,0,0,0,0.0,2026-11-23T20:00:00Z
 jannik_schuster__brentford,93,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 jannik_schuster__brentford,93,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+jannik_schuster__brentford,93,14,0,0,0,0,0.0,2026-12-05T20:00:00Z
 conor_bradley__liverpool,360,1,0,0,0,0,0.0,2026-08-23T15:30:00Z
 conor_bradley__liverpool,360,2,0,0,0,0,0.0,2026-08-29T11:30:00Z
 conor_bradley__liverpool,360,3,0,0,0,0,0.0,2026-09-04T19:00:00Z
@@ -102,6 +109,7 @@ conor_bradley__liverpool,360,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 conor_bradley__liverpool,360,11,0,0,0,0,0.0,2026-11-22T16:30:00Z
 conor_bradley__liverpool,360,12,0,0,0,0,0.0,2026-11-29T12:00:00Z
 conor_bradley__liverpool,360,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+conor_bradley__liverpool,360,14,0,0,0,0,0.0,2026-12-05T12:30:00Z
 bruno_fernandes__man_united,426,1,90,1,0,0,0.08,2026-08-22T11:30:00Z
 bruno_fernandes__man_united,426,2,90,1,3,0,2.02,2026-08-30T15:30:00Z
 bruno_fernandes__man_united,426,3,90,1,0,0,0.15,2026-09-06T13:00:00Z
@@ -115,6 +123,7 @@ bruno_fernandes__man_united,426,10,90,1,1,0,0.99,2026-11-08T16:30:00Z
 bruno_fernandes__man_united,426,11,90,1,0,0,0.41,2026-11-22T16:30:00Z
 bruno_fernandes__man_united,426,12,90,1,0,0,0.19,2026-11-28T15:00:00Z
 bruno_fernandes__man_united,426,13,90,1,0,0,0.07,2026-12-02T20:15:00Z
+bruno_fernandes__man_united,426,14,90,1,1,0,0.32,2026-12-05T16:35:00Z
 pascal_gro__brighton,124,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 pascal_gro__brighton,124,2,90,1,1,0,0.05,2026-08-30T13:00:00Z
 pascal_gro__brighton,124,3,90,1,0,0,0.79,2026-09-05T14:00:00Z
@@ -128,6 +137,7 @@ pascal_gro__brighton,124,10,90,1,1,0,0.87,2026-11-08T14:00:00Z
 pascal_gro__brighton,124,11,90,1,0,0,0.04,2026-11-22T14:00:00Z
 pascal_gro__brighton,124,12,90,1,0,0,0.46,2026-11-29T14:05:00Z
 pascal_gro__brighton,124,13,90,1,0,0,0.09,2026-12-02T20:15:00Z
+pascal_gro__brighton,124,14,90,1,0,0,0.08,2026-12-05T17:30:00Z
 marcus_tavernier__bournemouth,68,1,90,1,1,0,0.4,2026-08-23T13:00:00Z
 marcus_tavernier__bournemouth,68,2,90,1,0,0,0.09,2026-08-29T14:00:00Z
 marcus_tavernier__bournemouth,68,3,88,1,1,0,1.01,2026-09-05T11:30:00Z
@@ -141,6 +151,7 @@ marcus_tavernier__bournemouth,68,10,90,1,0,0,0.5,2026-11-08T14:00:00Z
 marcus_tavernier__bournemouth,68,11,90,1,0,0,0.06,2026-11-21T15:00:00Z
 marcus_tavernier__bournemouth,68,12,90,1,1,0,0.37,2026-11-29T14:05:00Z
 marcus_tavernier__bournemouth,68,13,28,0,0,0,0.0,2026-12-02T20:15:00Z
+marcus_tavernier__bournemouth,68,14,75,1,0,0,0.18,2026-12-05T15:00:00Z
 john_mcginn__aston_villa,45,1,81,1,0,0,0.04,2026-08-23T13:00:00Z
 john_mcginn__aston_villa,45,2,90,1,0,0,0.05,2026-08-31T19:00:00Z
 john_mcginn__aston_villa,45,3,90,1,0,0,0.68,2026-09-05T16:30:00Z
@@ -154,6 +165,7 @@ john_mcginn__aston_villa,45,10,70,1,1,0,0.79,2026-11-08T16:30:00Z
 john_mcginn__aston_villa,45,11,30,0,0,0,0.1,2026-11-21T15:00:00Z
 john_mcginn__aston_villa,45,12,77,1,0,0,0.11,2026-11-28T17:30:00Z
 john_mcginn__aston_villa,45,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+john_mcginn__aston_villa,45,14,77,1,0,0,0.03,2026-12-05T15:00:00Z
 joe_willock__newcastle,460,1,34,0,1,0,0.09,2026-08-23T15:30:00Z
 joe_willock__newcastle,460,2,70,1,0,0,0.07,2026-08-29T16:30:00Z
 joe_willock__newcastle,460,3,62,1,0,0,0.36,2026-09-05T11:30:00Z
@@ -167,6 +179,7 @@ joe_willock__newcastle,460,10,29,0,0,0,0.04,2026-11-07T15:00:00Z
 joe_willock__newcastle,460,11,82,1,0,0,0.87,2026-11-21T17:30:00Z
 joe_willock__newcastle,460,12,70,1,0,0,0.0,2026-11-29T14:05:00Z
 joe_willock__newcastle,460,13,65,1,0,0,0.31,2026-12-02T20:15:00Z
+joe_willock__newcastle,460,14,62,1,0,0,0.11,2026-12-06T14:00:00Z
 matt_o_riley__brighton,126,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 matt_o_riley__brighton,126,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 matt_o_riley__brighton,126,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -180,6 +193,7 @@ matt_o_riley__brighton,126,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 matt_o_riley__brighton,126,11,0,0,0,0,0.0,2026-11-22T14:00:00Z
 matt_o_riley__brighton,126,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 matt_o_riley__brighton,126,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+matt_o_riley__brighton,126,14,0,0,0,0,0.0,2026-12-05T17:30:00Z
 bryan_mbeumo__man_united,427,1,90,1,0,0,0.5,2026-08-22T11:30:00Z
 bryan_mbeumo__man_united,427,2,90,1,1,0,1.76,2026-08-30T15:30:00Z
 bryan_mbeumo__man_united,427,3,90,1,1,0,0.05,2026-09-06T13:00:00Z
@@ -193,6 +207,7 @@ bryan_mbeumo__man_united,427,10,82,1,0,0,0.39,2026-11-08T16:30:00Z
 bryan_mbeumo__man_united,427,11,21,1,0,0,0.0,2026-11-22T16:30:00Z
 bryan_mbeumo__man_united,427,12,45,0,0,0,0.15,2026-11-28T15:00:00Z
 bryan_mbeumo__man_united,427,13,45,0,0,0,0.41,2026-12-02T20:15:00Z
+bryan_mbeumo__man_united,427,14,75,1,0,0,0.31,2026-12-05T16:35:00Z
 anthony_elanga__newcastle,454,1,75,1,1,0,0.22,2026-08-23T15:30:00Z
 anthony_elanga__newcastle,454,2,81,1,1,0,0.2,2026-08-29T16:30:00Z
 anthony_elanga__newcastle,454,3,76,1,0,0,0.0,2026-09-05T11:30:00Z
@@ -206,6 +221,7 @@ anthony_elanga__newcastle,454,10,5,0,0,0,0.0,2026-11-07T15:00:00Z
 anthony_elanga__newcastle,454,11,45,0,0,0,0.0,2026-11-21T17:30:00Z
 anthony_elanga__newcastle,454,12,90,1,0,0,0.12,2026-11-29T14:05:00Z
 anthony_elanga__newcastle,454,13,90,1,0,0,0.07,2026-12-02T20:15:00Z
+anthony_elanga__newcastle,454,14,79,1,0,0,0.25,2026-12-06T14:00:00Z
 kevin_schade__brentford,94,1,90,1,0,0,0.52,2026-08-22T16:30:00Z
 kevin_schade__brentford,94,2,87,1,1,0,0.25,2026-08-30T13:00:00Z
 kevin_schade__brentford,94,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -219,6 +235,7 @@ kevin_schade__brentford,94,10,90,1,0,0,0.32,2026-11-08T14:00:00Z
 kevin_schade__brentford,94,11,24,0,0,0,0.1,2026-11-23T20:00:00Z
 kevin_schade__brentford,94,12,37,0,1,0,0.85,2026-11-28T15:00:00Z
 kevin_schade__brentford,94,13,90,1,0,0,0.33,2026-12-02T20:15:00Z
+kevin_schade__brentford,94,14,23,0,0,0,0.0,2026-12-05T20:00:00Z
 hugo_ekitike__liverpool,380,1,0,0,0,0,0.0,2026-08-23T15:30:00Z
 hugo_ekitike__liverpool,380,2,0,0,0,0,0.0,2026-08-29T11:30:00Z
 hugo_ekitike__liverpool,380,3,0,0,0,0,0.0,2026-09-04T19:00:00Z
@@ -232,6 +249,7 @@ hugo_ekitike__liverpool,380,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 hugo_ekitike__liverpool,380,11,0,0,0,0,0.0,2026-11-22T16:30:00Z
 hugo_ekitike__liverpool,380,12,0,0,0,0,0.0,2026-11-29T12:00:00Z
 hugo_ekitike__liverpool,380,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+hugo_ekitike__liverpool,380,14,0,0,0,0,0.0,2026-12-05T12:30:00Z
 brian_madjo__aston_villa,582,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 brian_madjo__aston_villa,582,2,0,0,0,0,0.0,2026-08-31T19:00:00Z
 brian_madjo__aston_villa,582,3,0,0,0,0,0.0,2026-09-05T16:30:00Z
@@ -245,6 +263,7 @@ brian_madjo__aston_villa,582,10,4,0,0,0,0.0,2026-11-08T16:30:00Z
 brian_madjo__aston_villa,582,11,17,0,0,0,0.0,2026-11-21T15:00:00Z
 brian_madjo__aston_villa,582,12,7,0,0,0,0.0,2026-11-28T17:30:00Z
 brian_madjo__aston_villa,582,13,16,0,1,0,0.75,2026-12-02T20:15:00Z
+brian_madjo__aston_villa,582,14,30,0,1,0,0.41,2026-12-05T15:00:00Z
 matz_sels__nottingham_forest,467,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 matz_sels__nottingham_forest,467,2,90,1,0,0,0.0,2026-08-29T11:30:00Z
 matz_sels__nottingham_forest,467,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -258,6 +277,7 @@ matz_sels__nottingham_forest,467,10,90,1,0,0,0.0,2026-11-07T17:30:00Z
 matz_sels__nottingham_forest,467,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 matz_sels__nottingham_forest,467,12,90,1,0,0,0.0,2026-11-27T20:00:00Z
 matz_sels__nottingham_forest,467,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+matz_sels__nottingham_forest,467,14,90,1,0,0,0.0,2026-12-05T17:30:00Z
 john_victor__nottingham_forest,468,1,0,0,0,0,0.0,2026-08-22T14:00:00Z
 john_victor__nottingham_forest,468,2,0,0,0,0,0.0,2026-08-29T11:30:00Z
 john_victor__nottingham_forest,468,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -271,6 +291,7 @@ john_victor__nottingham_forest,468,10,0,0,0,0,0.0,2026-11-07T17:30:00Z
 john_victor__nottingham_forest,468,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 john_victor__nottingham_forest,468,12,0,0,0,0,0.0,2026-11-27T20:00:00Z
 john_victor__nottingham_forest,468,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+john_victor__nottingham_forest,468,14,0,0,0,0,0.0,2026-12-05T17:30:00Z
 ezri_konsa__arsenal,31,1,0,0,0,0,0.0,2026-08-21T19:00:00Z
 ezri_konsa__arsenal,31,2,11,0,0,0,0.0,2026-08-31T19:00:00Z
 ezri_konsa__arsenal,31,3,90,1,0,0,0.0,2026-09-06T15:30:00Z
@@ -284,6 +305,7 @@ ezri_konsa__arsenal,31,10,90,1,0,0,0.03,2026-11-07T15:00:00Z
 ezri_konsa__arsenal,31,11,90,1,0,0,0.0,2026-11-21T17:30:00Z
 ezri_konsa__arsenal,31,12,90,1,0,0,0.0,2026-11-29T16:30:00Z
 ezri_konsa__arsenal,31,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+ezri_konsa__arsenal,31,14,90,1,0,0,0.0,2026-12-06T16:30:00Z
 james_tarkowski__everton,229,1,90,1,0,0,0.05,2026-08-22T14:00:00Z
 james_tarkowski__everton,229,2,90,1,1,0,0.1,2026-08-29T14:00:00Z
 james_tarkowski__everton,229,3,90,1,0,0,0.02,2026-09-06T13:00:00Z
@@ -297,6 +319,7 @@ james_tarkowski__everton,229,10,90,1,0,0,0.0,2026-11-06T20:00:00Z
 james_tarkowski__everton,229,11,39,1,0,0,0.0,2026-11-23T20:00:00Z
 james_tarkowski__everton,229,12,0,0,0,0,0.0,2026-11-29T12:00:00Z
 james_tarkowski__everton,229,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+james_tarkowski__everton,229,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 riccardo_calafiori__arsenal,8,1,80,1,0,0,0.04,2026-08-21T19:00:00Z
 riccardo_calafiori__arsenal,8,2,90,1,0,0,0.11,2026-08-31T19:00:00Z
 riccardo_calafiori__arsenal,8,3,66,1,0,0,0.39,2026-09-06T15:30:00Z
@@ -310,6 +333,7 @@ riccardo_calafiori__arsenal,8,10,68,1,0,0,0.0,2026-11-07T15:00:00Z
 riccardo_calafiori__arsenal,8,11,90,1,0,0,0.04,2026-11-21T17:30:00Z
 riccardo_calafiori__arsenal,8,12,45,1,0,0,0.0,2026-11-29T16:30:00Z
 riccardo_calafiori__arsenal,8,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+riccardo_calafiori__arsenal,8,14,60,1,0,0,0.0,2026-12-06T16:30:00Z
 nathan_collins__brentford,84,1,90,1,0,0,0.34,2026-08-22T16:30:00Z
 nathan_collins__brentford,84,2,90,1,0,0,0.17,2026-08-30T13:00:00Z
 nathan_collins__brentford,84,3,16,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -323,6 +347,7 @@ nathan_collins__brentford,84,10,45,0,0,0,0.0,2026-11-08T14:00:00Z
 nathan_collins__brentford,84,11,0,0,0,0,0.0,2026-11-23T20:00:00Z
 nathan_collins__brentford,84,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 nathan_collins__brentford,84,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+nathan_collins__brentford,84,14,0,0,0,0,0.0,2026-12-05T20:00:00Z
 jarrad_branthwaite__everton,230,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 jarrad_branthwaite__everton,230,2,90,1,0,0,0.09,2026-08-29T14:00:00Z
 jarrad_branthwaite__everton,230,3,90,1,0,0,0.08,2026-09-06T13:00:00Z
@@ -336,6 +361,7 @@ jarrad_branthwaite__everton,230,10,88,1,0,0,0.0,2026-11-06T20:00:00Z
 jarrad_branthwaite__everton,230,11,90,1,0,0,0.0,2026-11-23T20:00:00Z
 jarrad_branthwaite__everton,230,12,90,1,0,0,0.04,2026-11-29T12:00:00Z
 jarrad_branthwaite__everton,230,13,90,1,0,0,0.58,2026-12-02T20:15:00Z
+jarrad_branthwaite__everton,230,14,90,1,0,0,0.21,2026-12-06T14:00:00Z
 vitalii_mykolenko__everton,233,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 vitalii_mykolenko__everton,233,2,90,1,0,0,0.0,2026-08-29T14:00:00Z
 vitalii_mykolenko__everton,233,3,90,1,0,0,0.0,2026-09-06T13:00:00Z
@@ -349,6 +375,7 @@ vitalii_mykolenko__everton,233,10,90,1,0,0,0.14,2026-11-06T20:00:00Z
 vitalii_mykolenko__everton,233,11,90,1,0,0,0.0,2026-11-23T20:00:00Z
 vitalii_mykolenko__everton,233,12,90,1,0,0,0.02,2026-11-29T12:00:00Z
 vitalii_mykolenko__everton,233,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+vitalii_mykolenko__everton,233,14,90,1,0,0,0.03,2026-12-06T14:00:00Z
 dan_ballard__sunderland,532,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 dan_ballard__sunderland,532,2,90,1,0,0,0.03,2026-08-30T13:00:00Z
 dan_ballard__sunderland,532,3,90,1,0,0,0.06,2026-09-05T14:00:00Z
@@ -362,6 +389,7 @@ dan_ballard__sunderland,532,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 dan_ballard__sunderland,532,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 dan_ballard__sunderland,532,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 dan_ballard__sunderland,532,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+dan_ballard__sunderland,532,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 morgan_gibbs_white__nottingham_forest,480,1,90,1,0,0,0.13,2026-08-22T14:00:00Z
 morgan_gibbs_white__nottingham_forest,480,2,90,1,1,0,0.79,2026-08-29T11:30:00Z
 morgan_gibbs_white__nottingham_forest,480,3,90,1,0,0,0.48,2026-09-05T14:00:00Z
@@ -375,6 +403,7 @@ morgan_gibbs_white__nottingham_forest,480,10,90,1,0,0,0.0,2026-11-07T17:30:00Z
 morgan_gibbs_white__nottingham_forest,480,11,90,1,0,0,0.23,2026-11-21T15:00:00Z
 morgan_gibbs_white__nottingham_forest,480,12,90,1,2,0,1.01,2026-11-27T20:00:00Z
 morgan_gibbs_white__nottingham_forest,480,13,90,1,0,0,0.53,2026-12-02T19:30:00Z
+morgan_gibbs_white__nottingham_forest,480,14,90,1,0,0,0.54,2026-12-05T17:30:00Z
 martin_degaard__arsenal,15,1,75,1,1,0,0.21,2026-08-21T19:00:00Z
 martin_degaard__arsenal,15,2,70,1,0,0,0.08,2026-08-31T19:00:00Z
 martin_degaard__arsenal,15,3,76,1,1,0,0.72,2026-09-06T15:30:00Z
@@ -388,6 +417,7 @@ martin_degaard__arsenal,15,10,90,1,1,0,0.24,2026-11-07T15:00:00Z
 martin_degaard__arsenal,15,11,90,1,0,0,0.0,2026-11-21T17:30:00Z
 martin_degaard__arsenal,15,12,57,1,0,0,0.0,2026-11-29T16:30:00Z
 martin_degaard__arsenal,15,13,90,1,0,0,0.16,2026-12-02T20:15:00Z
+martin_degaard__arsenal,15,14,61,1,0,0,0.09,2026-12-06T16:30:00Z
 rayan__bournemouth,67,1,88,1,0,0,0.04,2026-08-23T13:00:00Z
 rayan__bournemouth,67,2,90,1,0,0,0.4,2026-08-29T14:00:00Z
 rayan__bournemouth,67,3,88,1,0,0,0.04,2026-09-05T11:30:00Z
@@ -401,6 +431,7 @@ rayan__bournemouth,67,10,85,1,0,0,0.02,2026-11-08T14:00:00Z
 rayan__bournemouth,67,11,89,1,0,0,0.63,2026-11-21T15:00:00Z
 rayan__bournemouth,67,12,76,1,0,0,0.19,2026-11-29T14:05:00Z
 rayan__bournemouth,67,13,78,1,0,0,0.04,2026-12-02T20:15:00Z
+rayan__bournemouth,67,14,62,1,0,0,0.07,2026-12-05T15:00:00Z
 christos_tzolis__arsenal,557,1,75,1,0,0,0.19,2026-08-21T19:00:00Z
 christos_tzolis__arsenal,557,2,45,1,0,0,0.0,2026-08-31T19:00:00Z
 christos_tzolis__arsenal,557,3,90,1,0,0,0.0,2026-09-06T15:30:00Z
@@ -414,6 +445,7 @@ christos_tzolis__arsenal,557,10,68,1,0,0,0.22,2026-11-07T15:00:00Z
 christos_tzolis__arsenal,557,11,20,0,0,0,0.0,2026-11-21T17:30:00Z
 christos_tzolis__arsenal,557,12,57,1,0,0,0.0,2026-11-29T16:30:00Z
 christos_tzolis__arsenal,557,13,11,0,0,0,0.0,2026-12-02T20:15:00Z
+christos_tzolis__arsenal,557,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 tyler_adams__bournemouth,73,1,15,0,0,0,0.0,2026-08-23T13:00:00Z
 tyler_adams__bournemouth,73,2,21,0,0,0,0.0,2026-08-29T14:00:00Z
 tyler_adams__bournemouth,73,3,75,1,0,0,0.0,2026-09-05T11:30:00Z
@@ -427,6 +459,7 @@ tyler_adams__bournemouth,73,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 tyler_adams__bournemouth,73,11,68,1,0,0,0.02,2026-11-21T15:00:00Z
 tyler_adams__bournemouth,73,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 tyler_adams__bournemouth,73,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+tyler_adams__bournemouth,73,14,62,1,0,0,0.0,2026-12-05T15:00:00Z
 myles_lewis_skelly__arsenal,7,1,90,1,0,0,0.06,2026-08-21T19:00:00Z
 myles_lewis_skelly__arsenal,7,2,70,1,0,0,0.07,2026-08-31T19:00:00Z
 myles_lewis_skelly__arsenal,7,3,66,1,0,0,0.03,2026-09-06T15:30:00Z
@@ -440,6 +473,7 @@ myles_lewis_skelly__arsenal,7,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 myles_lewis_skelly__arsenal,7,11,20,0,0,0,0.0,2026-11-21T17:30:00Z
 myles_lewis_skelly__arsenal,7,12,32,0,0,0,0.0,2026-11-29T16:30:00Z
 myles_lewis_skelly__arsenal,7,13,11,0,0,0,0.0,2026-12-02T20:15:00Z
+myles_lewis_skelly__arsenal,7,14,9,0,0,0,0.0,2026-12-06T16:30:00Z
 alex_iwobi__fulham,261,1,90,1,0,0,0.0,2026-08-24T19:00:00Z
 alex_iwobi__fulham,261,2,90,1,0,0,0.01,2026-08-30T13:00:00Z
 alex_iwobi__fulham,261,3,82,1,0,0,0.04,2026-09-05T14:00:00Z
@@ -453,6 +487,7 @@ alex_iwobi__fulham,261,10,90,1,0,0,0.0,2026-11-07T15:00:00Z
 alex_iwobi__fulham,261,11,69,1,0,0,0.0,2026-11-21T12:30:00Z
 alex_iwobi__fulham,261,12,74,1,0,0,0.0,2026-11-29T14:05:00Z
 alex_iwobi__fulham,261,13,63,1,0,0,0.16,2026-12-03T20:00:00Z
+alex_iwobi__fulham,261,14,31,0,0,0,0.18,2026-12-06T14:00:00Z
 leon_goretzka__aston_villa,618,2,0,0,0,0,0.0,2026-08-31T19:00:00Z
 leon_goretzka__aston_villa,618,3,0,0,0,0,0.0,2026-09-05T16:30:00Z
 leon_goretzka__aston_villa,618,4,0,0,0,0,0.0,2026-09-12T14:00:00Z
@@ -465,6 +500,7 @@ leon_goretzka__aston_villa,618,10,77,1,1,0,0.27,2026-11-08T16:30:00Z
 leon_goretzka__aston_villa,618,11,72,1,0,0,0.17,2026-11-21T15:00:00Z
 leon_goretzka__aston_villa,618,12,12,0,0,0,0.02,2026-11-28T17:30:00Z
 leon_goretzka__aston_villa,618,13,16,0,0,0,0.0,2026-12-02T20:15:00Z
+leon_goretzka__aston_villa,618,14,30,0,0,0,0.19,2026-12-05T15:00:00Z
 joao_pedro__chelsea,165,1,90,1,1,0,0.63,2026-08-24T19:00:00Z
 joao_pedro__chelsea,165,2,90,1,1,1,1.23,2026-08-30T13:00:00Z
 joao_pedro__chelsea,165,3,90,1,0,0,0.02,2026-09-06T15:30:00Z
@@ -478,6 +514,7 @@ joao_pedro__chelsea,165,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 joao_pedro__chelsea,165,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 joao_pedro__chelsea,165,12,0,0,0,0,0.0,2026-11-27T20:00:00Z
 joao_pedro__chelsea,165,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+joao_pedro__chelsea,165,14,0,0,0,0,0.0,2026-12-05T12:30:00Z
 kai_havertz__arsenal,26,1,90,1,1,0,0.26,2026-08-21T19:00:00Z
 kai_havertz__arsenal,26,2,90,1,0,0,0.02,2026-08-31T19:00:00Z
 kai_havertz__arsenal,26,3,77,1,1,0,0.27,2026-09-06T15:30:00Z
@@ -491,6 +528,7 @@ kai_havertz__arsenal,26,10,62,1,0,0,0.0,2026-11-07T15:00:00Z
 kai_havertz__arsenal,26,11,90,1,0,0,0.06,2026-11-21T17:30:00Z
 kai_havertz__arsenal,26,12,90,1,1,0,0.61,2026-11-29T16:30:00Z
 kai_havertz__arsenal,26,13,5,0,0,0,0.0,2026-12-02T20:15:00Z
+kai_havertz__arsenal,26,14,60,1,0,0,0.0,2026-12-06T16:30:00Z
 nicolas_jackson__aston_villa,166,1,0,0,0,0,0.0,2026-08-24T19:00:00Z
 nicolas_jackson__aston_villa,166,2,70,1,0,0,0.0,2026-08-31T19:00:00Z
 nicolas_jackson__aston_villa,166,3,84,1,0,0,0.24,2026-09-05T16:30:00Z
@@ -504,6 +542,7 @@ nicolas_jackson__aston_villa,166,10,85,1,1,0,1.3,2026-11-08T16:30:00Z
 nicolas_jackson__aston_villa,166,11,72,1,0,0,0.1,2026-11-21T15:00:00Z
 nicolas_jackson__aston_villa,166,12,82,1,0,0,0.31,2026-11-28T17:30:00Z
 nicolas_jackson__aston_villa,166,13,73,1,0,0,0.18,2026-12-02T20:15:00Z
+nicolas_jackson__aston_villa,166,14,59,1,0,0,0.17,2026-12-05T15:00:00Z
 chuba_akpom__ipswich_town,320,1,24,0,0,0,0.0,2026-08-22T14:00:00Z
 chuba_akpom__ipswich_town,320,2,45,0,1,0,0.97,2026-08-30T15:30:00Z
 chuba_akpom__ipswich_town,320,3,0,0,0,0,0.0,2026-09-04T19:00:00Z
@@ -517,6 +556,7 @@ chuba_akpom__ipswich_town,320,10,5,0,0,0,0.0,2026-11-08T14:00:00Z
 chuba_akpom__ipswich_town,320,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 chuba_akpom__ipswich_town,320,12,0,0,0,0,0.0,2026-11-28T17:30:00Z
 chuba_akpom__ipswich_town,320,13,5,0,0,0,0.0,2026-12-01T20:00:00Z
+chuba_akpom__ipswich_town,320,14,0,0,0,0,0.0,2026-12-05T15:00:00Z
 gianluigi_donnarumma__man_city,384,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 gianluigi_donnarumma__man_city,384,2,90,1,0,1,0.0,2026-08-28T19:00:00Z
 gianluigi_donnarumma__man_city,384,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -530,6 +570,7 @@ gianluigi_donnarumma__man_city,384,10,90,1,0,0,0.0,2026-11-07T17:30:00Z
 gianluigi_donnarumma__man_city,384,11,90,1,0,0,0.0,2026-11-21T12:30:00Z
 gianluigi_donnarumma__man_city,384,12,90,1,0,0,0.0,2026-11-29T16:30:00Z
 gianluigi_donnarumma__man_city,384,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+gianluigi_donnarumma__man_city,384,14,90,1,0,0,0.0,2026-12-05T20:00:00Z
 melker_ellborg__sunderland,531,1,0,0,0,0,0.0,2026-08-22T14:00:00Z
 melker_ellborg__sunderland,531,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 melker_ellborg__sunderland,531,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -543,6 +584,7 @@ melker_ellborg__sunderland,531,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 melker_ellborg__sunderland,531,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 melker_ellborg__sunderland,531,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 melker_ellborg__sunderland,531,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+melker_ellborg__sunderland,531,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 nico_o_reilly__man_city,387,1,62,1,0,0,0.07,2026-08-23T13:00:00Z
 nico_o_reilly__man_city,387,2,88,1,0,0,0.02,2026-08-28T19:00:00Z
 nico_o_reilly__man_city,387,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -556,6 +598,7 @@ nico_o_reilly__man_city,387,10,45,0,0,0,0.23,2026-11-07T17:30:00Z
 nico_o_reilly__man_city,387,11,77,1,0,0,0.06,2026-11-21T12:30:00Z
 nico_o_reilly__man_city,387,12,23,0,0,0,0.0,2026-11-29T16:30:00Z
 nico_o_reilly__man_city,387,13,8,0,0,0,0.0,2026-12-02T19:30:00Z
+nico_o_reilly__man_city,387,14,76,1,0,0,0.04,2026-12-05T20:00:00Z
 maxence_lacroix__chelsea,200,1,90,1,0,0,0.0,2026-08-24T19:00:00Z
 maxence_lacroix__chelsea,200,2,90,1,0,0,0.02,2026-08-30T13:00:00Z
 maxence_lacroix__chelsea,200,3,90,1,0,0,0.0,2026-09-06T15:30:00Z
@@ -569,6 +612,7 @@ maxence_lacroix__chelsea,200,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 maxence_lacroix__chelsea,200,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 maxence_lacroix__chelsea,200,12,0,0,0,0,0.0,2026-11-27T20:00:00Z
 maxence_lacroix__chelsea,200,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+maxence_lacroix__chelsea,200,14,0,0,0,0,0.0,2026-12-05T12:30:00Z
 reece_james__chelsea,142,1,90,1,0,0,0.1,2026-08-24T19:00:00Z
 reece_james__chelsea,142,2,22,0,0,0,0.0,2026-08-30T13:00:00Z
 reece_james__chelsea,142,3,90,1,0,0,0.07,2026-09-06T15:30:00Z
@@ -582,6 +626,7 @@ reece_james__chelsea,142,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 reece_james__chelsea,142,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 reece_james__chelsea,142,12,0,0,0,0,0.0,2026-11-27T20:00:00Z
 reece_james__chelsea,142,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+reece_james__chelsea,142,14,0,0,0,0,0.0,2026-12-05T12:30:00Z
 nobel_mendy__hull_city,586,1,63,1,1,0,0.28,2026-08-22T11:30:00Z
 nobel_mendy__hull_city,586,2,58,1,0,0,0.01,2026-08-29T14:00:00Z
 nobel_mendy__hull_city,586,3,70,1,0,0,0.03,2026-09-05T16:30:00Z
@@ -595,6 +640,7 @@ nobel_mendy__hull_city,586,10,90,1,0,0,0.0,2026-11-07T15:00:00Z
 nobel_mendy__hull_city,586,11,90,1,0,0,0.04,2026-11-22T14:00:00Z
 nobel_mendy__hull_city,586,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 nobel_mendy__hull_city,586,13,90,1,0,0,0.04,2026-12-02T19:30:00Z
+nobel_mendy__hull_city,586,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 malo_gusto__chelsea,144,1,75,1,0,0,0.0,2026-08-24T19:00:00Z
 malo_gusto__chelsea,144,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 malo_gusto__chelsea,144,3,30,0,0,0,0.04,2026-09-06T15:30:00Z
@@ -608,6 +654,7 @@ malo_gusto__chelsea,144,10,28,0,0,0,0.06,2026-11-08T14:00:00Z
 malo_gusto__chelsea,144,11,17,0,0,0,0.0,2026-11-21T15:00:00Z
 malo_gusto__chelsea,144,12,0,0,0,0,0.0,2026-11-27T20:00:00Z
 malo_gusto__chelsea,144,13,61,1,0,0,0.06,2026-12-02T19:30:00Z
+malo_gusto__chelsea,144,14,17,0,0,0,0.0,2026-12-05T12:30:00Z
 trai_hume__sunderland,534,1,79,1,0,0,0.04,2026-08-22T14:00:00Z
 trai_hume__sunderland,534,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 trai_hume__sunderland,534,3,26,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -621,6 +668,7 @@ trai_hume__sunderland,534,10,90,1,0,0,0.25,2026-11-08T14:00:00Z
 trai_hume__sunderland,534,11,90,1,0,0,0.04,2026-11-21T15:00:00Z
 trai_hume__sunderland,534,12,90,1,0,0,0.04,2026-11-29T14:05:00Z
 trai_hume__sunderland,534,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+trai_hume__sunderland,534,14,90,1,1,0,0.79,2026-12-06T14:00:00Z
 andy_robertson__tottenham,502,1,90,1,0,0,0.0,2026-08-22T16:30:00Z
 andy_robertson__tottenham,502,2,67,1,0,0,0.06,2026-08-29T16:30:00Z
 andy_robertson__tottenham,502,3,29,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -634,6 +682,7 @@ andy_robertson__tottenham,502,10,90,1,0,0,0.0,2026-11-07T12:30:00Z
 andy_robertson__tottenham,502,11,11,0,0,0,0.0,2026-11-21T15:00:00Z
 andy_robertson__tottenham,502,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 andy_robertson__tottenham,502,13,17,0,0,0,0.0,2026-12-03T20:00:00Z
+andy_robertson__tottenham,502,14,90,1,0,0,0.0,2026-12-06T16:30:00Z
 cole_palmer__chelsea,154,1,82,1,1,0,0.28,2026-08-24T19:00:00Z
 cole_palmer__chelsea,154,2,90,1,1,0,0.66,2026-08-30T13:00:00Z
 cole_palmer__chelsea,154,3,90,1,0,0,0.11,2026-09-06T15:30:00Z
@@ -647,6 +696,7 @@ cole_palmer__chelsea,154,10,90,1,0,0,0.04,2026-11-08T14:00:00Z
 cole_palmer__chelsea,154,11,90,1,0,0,0.03,2026-11-21T15:00:00Z
 cole_palmer__chelsea,154,12,90,1,0,0,0.0,2026-11-27T20:00:00Z
 cole_palmer__chelsea,154,13,90,1,0,0,0.13,2026-12-02T19:30:00Z
+cole_palmer__chelsea,154,14,82,1,0,0,0.52,2026-12-05T12:30:00Z
 ryan_gravenberch__liverpool,371,1,77,1,0,0,0.06,2026-08-23T15:30:00Z
 ryan_gravenberch__liverpool,371,2,19,0,0,0,0.0,2026-08-29T11:30:00Z
 ryan_gravenberch__liverpool,371,3,26,0,0,0,0.0,2026-09-04T19:00:00Z
@@ -660,6 +710,7 @@ ryan_gravenberch__liverpool,371,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 ryan_gravenberch__liverpool,371,11,0,0,0,0,0.0,2026-11-22T16:30:00Z
 ryan_gravenberch__liverpool,371,12,0,0,0,0,0.0,2026-11-29T12:00:00Z
 ryan_gravenberch__liverpool,371,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+ryan_gravenberch__liverpool,371,14,0,0,0,0,0.0,2026-12-05T12:30:00Z
 eberechi_eze__arsenal,14,1,14,0,0,0,0.04,2026-08-21T19:00:00Z
 eberechi_eze__arsenal,14,2,45,0,0,0,0.0,2026-08-31T19:00:00Z
 eberechi_eze__arsenal,14,3,0,0,0,0,0.0,2026-09-06T15:30:00Z
@@ -673,6 +724,7 @@ eberechi_eze__arsenal,14,10,21,0,0,0,0.1,2026-11-07T15:00:00Z
 eberechi_eze__arsenal,14,11,69,1,1,0,0.53,2026-11-21T17:30:00Z
 eberechi_eze__arsenal,14,12,32,0,0,0,0.0,2026-11-29T16:30:00Z
 eberechi_eze__arsenal,14,13,90,1,1,0,0.87,2026-12-02T20:15:00Z
+eberechi_eze__arsenal,14,14,90,1,0,0,0.05,2026-12-06T16:30:00Z
 dango_ouattara__brentford,95,1,66,1,0,0,0.05,2026-08-22T16:30:00Z
 dango_ouattara__brentford,95,2,29,0,0,0,0.02,2026-08-30T13:00:00Z
 dango_ouattara__brentford,95,3,45,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -686,6 +738,7 @@ dango_ouattara__brentford,95,10,45,1,0,0,0.0,2026-11-08T14:00:00Z
 dango_ouattara__brentford,95,11,65,1,0,0,0.17,2026-11-23T20:00:00Z
 dango_ouattara__brentford,95,12,86,1,0,0,0.21,2026-11-28T15:00:00Z
 dango_ouattara__brentford,95,13,90,1,1,0,0.6,2026-12-02T20:15:00Z
+dango_ouattara__brentford,95,14,90,1,0,0,0.11,2026-12-05T20:00:00Z
 martin_zubimendi__arsenal,19,1,22,0,0,0,0.0,2026-08-21T19:00:00Z
 martin_zubimendi__arsenal,19,2,5,0,0,0,0.0,2026-08-31T19:00:00Z
 martin_zubimendi__arsenal,19,3,23,0,0,0,0.08,2026-09-06T15:30:00Z
@@ -699,6 +752,7 @@ martin_zubimendi__arsenal,19,10,1,0,0,0,0.0,2026-11-07T15:00:00Z
 martin_zubimendi__arsenal,19,11,0,0,0,0,0.0,2026-11-21T17:30:00Z
 martin_zubimendi__arsenal,19,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 martin_zubimendi__arsenal,19,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+martin_zubimendi__arsenal,19,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 malick_yalcouye__brighton,605,1,4,0,0,0,0.0,2026-08-23T13:00:00Z
 malick_yalcouye__brighton,605,2,73,1,1,0,0.7,2026-08-30T13:00:00Z
 malick_yalcouye__brighton,605,3,90,1,0,0,0.05,2026-09-05T14:00:00Z
@@ -712,6 +766,7 @@ malick_yalcouye__brighton,605,10,1,0,0,0,0.0,2026-11-08T14:00:00Z
 malick_yalcouye__brighton,605,11,0,0,0,0,0.0,2026-11-22T14:00:00Z
 malick_yalcouye__brighton,605,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 malick_yalcouye__brighton,605,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+malick_yalcouye__brighton,605,14,0,0,0,0,0.0,2026-12-05T17:30:00Z
 pedro_neto__chelsea,156,1,14,0,0,0,0.03,2026-08-24T19:00:00Z
 pedro_neto__chelsea,156,2,67,1,1,0,0.41,2026-08-30T13:00:00Z
 pedro_neto__chelsea,156,3,80,1,0,0,0.03,2026-09-06T15:30:00Z
@@ -725,6 +780,7 @@ pedro_neto__chelsea,156,10,61,1,0,0,0.03,2026-11-08T14:00:00Z
 pedro_neto__chelsea,156,11,26,0,0,0,0.0,2026-11-21T15:00:00Z
 pedro_neto__chelsea,156,12,90,1,0,0,0.03,2026-11-27T20:00:00Z
 pedro_neto__chelsea,156,13,90,1,0,0,0.09,2026-12-02T19:30:00Z
+pedro_neto__chelsea,156,14,82,1,0,0,0.06,2026-12-05T12:30:00Z
 alexander_isak__liverpool,379,1,90,1,0,0,1.09,2026-08-23T15:30:00Z
 alexander_isak__liverpool,379,2,90,1,1,0,0.99,2026-08-29T11:30:00Z
 alexander_isak__liverpool,379,3,63,1,2,0,0.21,2026-09-04T19:00:00Z
@@ -738,6 +794,7 @@ alexander_isak__liverpool,379,10,90,1,1,0,0.53,2026-11-08T14:00:00Z
 alexander_isak__liverpool,379,11,84,1,0,0,1.32,2026-11-22T16:30:00Z
 alexander_isak__liverpool,379,12,90,1,0,0,0.68,2026-11-29T12:00:00Z
 alexander_isak__liverpool,379,13,90,1,0,0,0.6,2026-12-02T19:30:00Z
+alexander_isak__liverpool,379,14,63,1,0,0,0.02,2026-12-05T12:30:00Z
 viktor_gyokeres__arsenal,25,1,0,0,0,0,0.0,2026-08-21T19:00:00Z
 viktor_gyokeres__arsenal,25,2,0,0,0,0,0.0,2026-08-31T19:00:00Z
 viktor_gyokeres__arsenal,25,3,12,0,0,0,0.0,2026-09-06T15:30:00Z
@@ -751,6 +808,7 @@ viktor_gyokeres__arsenal,25,10,27,0,0,0,0.03,2026-11-07T15:00:00Z
 viktor_gyokeres__arsenal,25,11,1,0,0,0,0.02,2026-11-21T17:30:00Z
 viktor_gyokeres__arsenal,25,12,32,0,0,0,0.74,2026-11-29T16:30:00Z
 viktor_gyokeres__arsenal,25,13,84,1,0,0,0.28,2026-12-02T20:15:00Z
+viktor_gyokeres__arsenal,25,14,29,0,0,0,0.24,2026-12-06T16:30:00Z
 dominic_solanke__tottenham,526,1,22,0,0,0,0.07,2026-08-22T16:30:00Z
 dominic_solanke__tottenham,526,2,15,0,0,0,0.2,2026-08-29T16:30:00Z
 dominic_solanke__tottenham,526,3,6,0,0,0,0.17,2026-09-05T14:00:00Z
@@ -764,6 +822,7 @@ dominic_solanke__tottenham,526,10,47,0,0,0,0.0,2026-11-07T12:30:00Z
 dominic_solanke__tottenham,526,11,63,1,1,0,1.33,2026-11-21T15:00:00Z
 dominic_solanke__tottenham,526,12,90,1,0,0,0.06,2026-11-29T14:05:00Z
 dominic_solanke__tottenham,526,13,0,0,0,0,0.0,2026-12-03T20:00:00Z
+dominic_solanke__tottenham,526,14,90,1,0,0,0.03,2026-12-06T16:30:00Z
 ibrahim_mbaye__aston_villa,631,3,0,0,0,0,0.0,2026-09-05T16:30:00Z
 ibrahim_mbaye__aston_villa,631,4,27,0,0,0,0.02,2026-09-12T14:00:00Z
 ibrahim_mbaye__aston_villa,631,5,6,0,0,0,0.0,2026-09-19T11:30:00Z
@@ -775,6 +834,7 @@ ibrahim_mbaye__aston_villa,631,10,12,0,0,0,0.0,2026-11-08T16:30:00Z
 ibrahim_mbaye__aston_villa,631,11,30,0,0,0,0.02,2026-11-21T15:00:00Z
 ibrahim_mbaye__aston_villa,631,12,22,0,0,0,0.0,2026-11-28T17:30:00Z
 ibrahim_mbaye__aston_villa,631,13,5,0,0,0,0.04,2026-12-02T20:15:00Z
+ibrahim_mbaye__aston_villa,631,14,45,0,1,0,0.1,2026-12-05T15:00:00Z
 lukas_hornicek__newcastle,567,1,90,1,0,0,0.0,2026-08-23T15:30:00Z
 lukas_hornicek__newcastle,567,2,90,1,0,0,0.0,2026-08-29T16:30:00Z
 lukas_hornicek__newcastle,567,3,90,1,0,0,0.0,2026-09-05T11:30:00Z
@@ -788,6 +848,7 @@ lukas_hornicek__newcastle,567,10,90,1,0,0,0.0,2026-11-07T15:00:00Z
 lukas_hornicek__newcastle,567,11,90,1,0,0,0.0,2026-11-21T17:30:00Z
 lukas_hornicek__newcastle,567,12,90,1,0,0,0.03,2026-11-29T14:05:00Z
 lukas_hornicek__newcastle,567,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+lukas_hornicek__newcastle,567,14,90,1,0,0,0.0,2026-12-06T14:00:00Z
 zion_suzuki__aston_villa,597,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 zion_suzuki__aston_villa,597,2,90,1,0,0,0.0,2026-08-31T19:00:00Z
 zion_suzuki__aston_villa,597,3,90,1,0,0,0.0,2026-09-05T16:30:00Z
@@ -801,6 +862,7 @@ zion_suzuki__aston_villa,597,10,90,1,0,0,0.0,2026-11-08T16:30:00Z
 zion_suzuki__aston_villa,597,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 zion_suzuki__aston_villa,597,12,90,1,0,0,0.0,2026-11-28T17:30:00Z
 zion_suzuki__aston_villa,597,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+zion_suzuki__aston_villa,597,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 malick_thiaw__newcastle,445,1,90,1,0,0,0.0,2026-08-23T15:30:00Z
 malick_thiaw__newcastle,445,2,90,1,0,0,0.0,2026-08-29T16:30:00Z
 malick_thiaw__newcastle,445,3,90,1,0,1,0.0,2026-09-05T11:30:00Z
@@ -814,6 +876,7 @@ malick_thiaw__newcastle,445,10,84,1,0,0,0.0,2026-11-07T15:00:00Z
 malick_thiaw__newcastle,445,11,90,1,1,0,0.29,2026-11-21T17:30:00Z
 malick_thiaw__newcastle,445,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 malick_thiaw__newcastle,445,13,90,1,0,0,0.11,2026-12-02T20:15:00Z
+malick_thiaw__newcastle,445,14,90,1,0,0,0.2,2026-12-06T14:00:00Z
 josko_gvardiol__man_city,391,1,90,1,1,0,0.19,2026-08-23T13:00:00Z
 josko_gvardiol__man_city,391,2,74,1,0,0,0.0,2026-08-28T19:00:00Z
 josko_gvardiol__man_city,391,3,90,1,0,0,0.01,2026-09-05T14:00:00Z
@@ -827,6 +890,7 @@ josko_gvardiol__man_city,391,10,45,1,0,0,0.0,2026-11-07T17:30:00Z
 josko_gvardiol__man_city,391,11,12,0,0,0,0.0,2026-11-21T12:30:00Z
 josko_gvardiol__man_city,391,12,90,1,0,0,0.19,2026-11-29T16:30:00Z
 josko_gvardiol__man_city,391,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+josko_gvardiol__man_city,391,14,24,0,0,0,0.0,2026-12-05T20:00:00Z
 micky_van_de_ven__tottenham,503,1,0,0,0,0,0.0,2026-08-22T16:30:00Z
 micky_van_de_ven__tottenham,503,2,90,1,0,0,0.0,2026-08-29T16:30:00Z
 micky_van_de_ven__tottenham,503,3,90,1,0,0,0.57,2026-09-05T14:00:00Z
@@ -840,6 +904,7 @@ micky_van_de_ven__tottenham,503,10,90,1,0,0,0.0,2026-11-07T12:30:00Z
 micky_van_de_ven__tottenham,503,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 micky_van_de_ven__tottenham,503,12,90,1,0,0,0.03,2026-11-29T14:05:00Z
 micky_van_de_ven__tottenham,503,13,90,1,0,0,0.0,2026-12-03T20:00:00Z
+micky_van_de_ven__tottenham,503,14,90,1,0,0,0.05,2026-12-06T16:30:00Z
 sven_botman__newcastle,447,1,90,1,0,0,0.0,2026-08-23T15:30:00Z
 sven_botman__newcastle,447,2,90,1,0,0,0.01,2026-08-29T16:30:00Z
 sven_botman__newcastle,447,3,90,1,0,0,0.0,2026-09-05T11:30:00Z
@@ -853,6 +918,7 @@ sven_botman__newcastle,447,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 sven_botman__newcastle,447,11,1,0,0,0,0.0,2026-11-21T17:30:00Z
 sven_botman__newcastle,447,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 sven_botman__newcastle,447,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+sven_botman__newcastle,447,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 matty_cash__aston_villa,32,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 matty_cash__aston_villa,32,2,77,1,0,0,0.15,2026-08-31T19:00:00Z
 matty_cash__aston_villa,32,3,84,1,0,0,0.0,2026-09-05T16:30:00Z
@@ -866,6 +932,7 @@ matty_cash__aston_villa,32,10,0,0,0,0,0.0,2026-11-08T16:30:00Z
 matty_cash__aston_villa,32,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 matty_cash__aston_villa,32,12,22,0,0,0,0.0,2026-11-28T17:30:00Z
 matty_cash__aston_villa,32,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+matty_cash__aston_villa,32,14,45,1,0,0,0.0,2026-12-05T15:00:00Z
 tyrick_mitchell__crystal_palace,204,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 tyrick_mitchell__crystal_palace,204,2,90,1,0,0,0.11,2026-08-28T19:00:00Z
 tyrick_mitchell__crystal_palace,204,3,73,1,2,0,0.66,2026-09-05T14:00:00Z
@@ -879,6 +946,7 @@ tyrick_mitchell__crystal_palace,204,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 tyrick_mitchell__crystal_palace,204,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 tyrick_mitchell__crystal_palace,204,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 tyrick_mitchell__crystal_palace,204,13,49,1,0,0,0.0,2026-12-02T19:30:00Z
+tyrick_mitchell__crystal_palace,204,14,0,0,0,0,0.0,2026-12-05T15:00:00Z
 ethan_ampadu__leeds,338,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 ethan_ampadu__leeds,338,2,90,1,0,0,0.01,2026-08-30T13:00:00Z
 ethan_ampadu__leeds,338,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -892,6 +960,7 @@ ethan_ampadu__leeds,338,10,90,1,0,0,0.14,2026-11-07T12:30:00Z
 ethan_ampadu__leeds,338,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 ethan_ampadu__leeds,338,12,90,1,0,0,0.3,2026-11-28T15:00:00Z
 ethan_ampadu__leeds,338,13,90,1,0,0,0.04,2026-12-02T19:30:00Z
+ethan_ampadu__leeds,338,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 dominik_szoboszlai__liverpool,368,1,90,1,1,0,0.85,2026-08-23T15:30:00Z
 dominik_szoboszlai__liverpool,368,2,90,1,0,0,0.16,2026-08-29T11:30:00Z
 dominik_szoboszlai__liverpool,368,3,90,1,0,0,0.16,2026-09-04T19:00:00Z
@@ -905,6 +974,7 @@ dominik_szoboszlai__liverpool,368,10,68,1,0,0,0.02,2026-11-08T14:00:00Z
 dominik_szoboszlai__liverpool,368,11,90,1,1,0,0.34,2026-11-22T16:30:00Z
 dominik_szoboszlai__liverpool,368,12,90,1,1,0,0.07,2026-11-29T12:00:00Z
 dominik_szoboszlai__liverpool,368,13,90,1,0,0,0.19,2026-12-02T19:30:00Z
+dominik_szoboszlai__liverpool,368,14,90,1,0,0,0.3,2026-12-05T12:30:00Z
 jeremy_doku__man_city,400,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 jeremy_doku__man_city,400,2,0,0,0,0,0.0,2026-08-28T19:00:00Z
 jeremy_doku__man_city,400,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -918,6 +988,7 @@ jeremy_doku__man_city,400,10,90,1,0,0,0.16,2026-11-07T17:30:00Z
 jeremy_doku__man_city,400,11,90,1,0,0,0.04,2026-11-21T12:30:00Z
 jeremy_doku__man_city,400,12,66,1,0,0,0.04,2026-11-29T16:30:00Z
 jeremy_doku__man_city,400,13,81,1,0,0,0.06,2026-12-02T19:30:00Z
+jeremy_doku__man_city,400,14,24,0,0,0,0.0,2026-12-05T20:00:00Z
 quinten_timber__crystal_palace,644,3,73,1,0,0,0.02,2026-09-05T14:00:00Z
 quinten_timber__crystal_palace,644,4,90,1,0,0,0.1,2026-09-12T14:00:00Z
 quinten_timber__crystal_palace,644,5,90,1,0,0,0.12,2026-09-20T13:00:00Z
@@ -929,6 +1000,7 @@ quinten_timber__crystal_palace,644,10,59,1,0,0,0.11,2026-11-08T14:00:00Z
 quinten_timber__crystal_palace,644,11,72,1,0,0,0.0,2026-11-21T15:00:00Z
 quinten_timber__crystal_palace,644,12,45,0,0,0,0.0,2026-11-29T14:05:00Z
 quinten_timber__crystal_palace,644,13,21,0,0,0,0.0,2026-12-02T19:30:00Z
+quinten_timber__crystal_palace,644,14,13,0,0,0,0.0,2026-12-05T15:00:00Z
 enzo_le_fee__sunderland,542,1,79,1,0,0,0.0,2026-08-22T14:00:00Z
 enzo_le_fee__sunderland,542,2,89,1,0,0,0.37,2026-08-30T13:00:00Z
 enzo_le_fee__sunderland,542,3,90,1,1,0,0.84,2026-09-05T14:00:00Z
@@ -942,6 +1014,7 @@ enzo_le_fee__sunderland,542,10,87,1,1,0,0.79,2026-11-08T14:00:00Z
 enzo_le_fee__sunderland,542,11,90,1,0,0,0.09,2026-11-21T15:00:00Z
 enzo_le_fee__sunderland,542,12,68,1,0,0,0.07,2026-11-29T14:05:00Z
 enzo_le_fee__sunderland,542,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+enzo_le_fee__sunderland,542,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 victor_munoz__liverpool,377,1,27,0,0,0,0.1,2026-08-23T15:30:00Z
 victor_munoz__liverpool,377,2,90,1,1,0,0.32,2026-08-29T11:30:00Z
 victor_munoz__liverpool,377,3,63,1,0,0,0.0,2026-09-04T19:00:00Z
@@ -955,6 +1028,7 @@ victor_munoz__liverpool,377,10,21,0,0,0,0.0,2026-11-08T14:00:00Z
 victor_munoz__liverpool,377,11,18,0,1,0,0.53,2026-11-22T16:30:00Z
 victor_munoz__liverpool,377,12,16,0,0,0,0.0,2026-11-29T12:00:00Z
 victor_munoz__liverpool,377,13,77,1,0,0,0.29,2026-12-02T19:30:00Z
+victor_munoz__liverpool,377,14,90,1,0,0,0.1,2026-12-05T12:30:00Z
 emiliano_buendia__aston_villa,41,1,85,1,0,0,0.13,2026-08-23T13:00:00Z
 emiliano_buendia__aston_villa,41,2,90,1,0,0,0.04,2026-08-31T19:00:00Z
 emiliano_buendia__aston_villa,41,3,74,1,0,0,0.61,2026-09-05T16:30:00Z
@@ -968,6 +1042,7 @@ emiliano_buendia__aston_villa,41,10,0,0,0,0,0.0,2026-11-08T16:30:00Z
 emiliano_buendia__aston_villa,41,11,59,1,0,0,0.2,2026-11-21T15:00:00Z
 emiliano_buendia__aston_villa,41,12,0,0,0,0,0.0,2026-11-28T17:30:00Z
 emiliano_buendia__aston_villa,41,13,45,0,0,0,0.19,2026-12-02T20:15:00Z
+emiliano_buendia__aston_villa,41,14,90,1,0,0,0.17,2026-12-05T15:00:00Z
 oscar_bobb__fulham,264,1,66,1,0,0,0.0,2026-08-24T19:00:00Z
 oscar_bobb__fulham,264,2,67,1,0,0,0.0,2026-08-30T13:00:00Z
 oscar_bobb__fulham,264,3,78,1,0,0,0.32,2026-09-05T14:00:00Z
@@ -981,6 +1056,7 @@ oscar_bobb__fulham,264,10,76,1,0,0,0.09,2026-11-07T15:00:00Z
 oscar_bobb__fulham,264,11,76,1,0,0,0.3,2026-11-21T12:30:00Z
 oscar_bobb__fulham,264,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 oscar_bobb__fulham,264,13,0,0,0,0,0.0,2026-12-03T20:00:00Z
+oscar_bobb__fulham,264,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 evanilson__bournemouth,79,1,74,1,0,0,0.0,2026-08-23T13:00:00Z
 evanilson__bournemouth,79,2,80,1,0,0,0.58,2026-08-29T14:00:00Z
 evanilson__bournemouth,79,3,90,1,0,0,0.13,2026-09-05T11:30:00Z
@@ -994,6 +1070,7 @@ evanilson__bournemouth,79,10,84,1,1,0,0.85,2026-11-08T14:00:00Z
 evanilson__bournemouth,79,11,90,1,1,0,1.12,2026-11-21T15:00:00Z
 evanilson__bournemouth,79,12,84,1,0,0,0.04,2026-11-29T14:05:00Z
 evanilson__bournemouth,79,13,78,1,0,0,0.1,2026-12-02T20:15:00Z
+evanilson__bournemouth,79,14,90,1,0,0,0.24,2026-12-05T15:00:00Z
 gonzalo_garcia__fulham,569,1,90,1,1,0,0.73,2026-08-24T19:00:00Z
 gonzalo_garcia__fulham,569,2,90,1,0,0,0.27,2026-08-30T13:00:00Z
 gonzalo_garcia__fulham,569,3,90,1,0,0,0.44,2026-09-05T14:00:00Z
@@ -1007,6 +1084,7 @@ gonzalo_garcia__fulham,569,10,65,1,0,0,0.08,2026-11-07T15:00:00Z
 gonzalo_garcia__fulham,569,11,13,0,0,0,0.0,2026-11-21T12:30:00Z
 gonzalo_garcia__fulham,569,12,59,1,0,0,0.0,2026-11-29T14:05:00Z
 gonzalo_garcia__fulham,569,13,19,0,0,0,0.0,2026-12-03T20:00:00Z
+gonzalo_garcia__fulham,569,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 yoane_wissa__newcastle,464,1,90,1,0,0,1.0,2026-08-23T15:30:00Z
 yoane_wissa__newcastle,464,2,81,1,1,0,0.35,2026-08-29T16:30:00Z
 yoane_wissa__newcastle,464,3,90,1,0,0,0.0,2026-09-05T11:30:00Z
@@ -1020,6 +1098,7 @@ yoane_wissa__newcastle,464,10,60,1,0,0,0.04,2026-11-07T15:00:00Z
 yoane_wissa__newcastle,464,11,7,0,0,0,0.0,2026-11-21T17:30:00Z
 yoane_wissa__newcastle,464,12,23,0,0,0,0.0,2026-11-29T14:05:00Z
 yoane_wissa__newcastle,464,13,24,0,0,0,0.07,2026-12-02T20:15:00Z
+yoane_wissa__newcastle,464,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 omar_marmoush__tottenham,401,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 omar_marmoush__tottenham,401,2,90,1,0,0,0.17,2026-08-29T16:30:00Z
 omar_marmoush__tottenham,401,3,83,1,0,0,0.17,2026-09-05T14:00:00Z
@@ -1033,6 +1112,7 @@ omar_marmoush__tottenham,401,10,64,1,0,0,0.16,2026-11-07T12:30:00Z
 omar_marmoush__tottenham,401,11,26,0,0,0,0.04,2026-11-21T15:00:00Z
 omar_marmoush__tottenham,401,12,70,1,0,0,0.02,2026-11-29T14:05:00Z
 omar_marmoush__tottenham,401,13,83,1,0,0,0.08,2026-12-03T20:00:00Z
+omar_marmoush__tottenham,401,14,1,0,0,0,0.0,2026-12-06T16:30:00Z
 yeremy_pino__crystal_palace,211,1,35,0,0,0,0.06,2026-08-22T14:00:00Z
 yeremy_pino__crystal_palace,211,2,67,1,0,0,0.05,2026-08-28T19:00:00Z
 yeremy_pino__crystal_palace,211,3,88,1,0,0,0.25,2026-09-05T14:00:00Z
@@ -1046,6 +1126,7 @@ yeremy_pino__crystal_palace,211,10,86,1,0,0,0.62,2026-11-08T14:00:00Z
 yeremy_pino__crystal_palace,211,11,78,1,1,0,0.5,2026-11-21T15:00:00Z
 yeremy_pino__crystal_palace,211,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 yeremy_pino__crystal_palace,211,13,68,1,0,0,0.07,2026-12-02T19:30:00Z
+yeremy_pino__crystal_palace,211,14,76,1,1,0,0.04,2026-12-05T15:00:00Z
 senne_lammens__man_united,412,1,90,1,0,0,0.0,2026-08-22T11:30:00Z
 senne_lammens__man_united,412,2,90,1,0,0,0.0,2026-08-30T15:30:00Z
 senne_lammens__man_united,412,3,90,1,0,0,0.0,2026-09-06T13:00:00Z
@@ -1059,6 +1140,7 @@ senne_lammens__man_united,412,10,90,1,0,0,0.0,2026-11-08T16:30:00Z
 senne_lammens__man_united,412,11,90,1,0,0,0.0,2026-11-22T16:30:00Z
 senne_lammens__man_united,412,12,90,1,0,0,0.0,2026-11-28T15:00:00Z
 senne_lammens__man_united,412,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+senne_lammens__man_united,412,14,90,1,0,0,0.0,2026-12-05T16:35:00Z
 michael_zetterer__leeds,629,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
 michael_zetterer__leeds,629,4,0,0,0,0,0.0,2026-09-14T19:00:00Z
 michael_zetterer__leeds,629,5,0,0,0,0,0.0,2026-09-20T13:00:00Z
@@ -1070,6 +1152,7 @@ michael_zetterer__leeds,629,10,0,0,0,0,0.0,2026-11-07T12:30:00Z
 michael_zetterer__leeds,629,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 michael_zetterer__leeds,629,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 michael_zetterer__leeds,629,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+michael_zetterer__leeds,629,14,0,0,0,0,0.0,2026-12-05T15:00:00Z
 karl_darlow__man_united,325,1,0,0,0,0,0.0,2026-08-22T11:30:00Z
 karl_darlow__man_united,325,2,0,0,0,0,0.0,2026-08-30T15:30:00Z
 karl_darlow__man_united,325,3,0,0,0,0,0.0,2026-09-06T13:00:00Z
@@ -1083,6 +1166,7 @@ karl_darlow__man_united,325,10,0,0,0,0,0.0,2026-11-08T16:30:00Z
 karl_darlow__man_united,325,11,0,0,0,0,0.0,2026-11-22T16:30:00Z
 karl_darlow__man_united,325,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 karl_darlow__man_united,325,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+karl_darlow__man_united,325,14,0,0,0,0,0.0,2026-12-05T16:35:00Z
 keane_lewis_potter__brentford,86,1,90,1,1,0,0.77,2026-08-22T16:30:00Z
 keane_lewis_potter__brentford,86,2,87,1,0,0,0.02,2026-08-30T13:00:00Z
 keane_lewis_potter__brentford,86,3,90,1,0,0,0.24,2026-09-05T14:00:00Z
@@ -1096,6 +1180,7 @@ keane_lewis_potter__brentford,86,10,58,1,0,0,0.01,2026-11-08T14:00:00Z
 keane_lewis_potter__brentford,86,11,73,1,2,0,0.8,2026-11-23T20:00:00Z
 keane_lewis_potter__brentford,86,12,90,1,0,0,0.03,2026-11-28T15:00:00Z
 keane_lewis_potter__brentford,86,13,78,1,0,0,0.19,2026-12-02T20:15:00Z
+keane_lewis_potter__brentford,86,14,66,1,0,0,0.2,2026-12-05T20:00:00Z
 kristoffer_ajer__brentford,87,1,90,1,0,0,0.11,2026-08-22T16:30:00Z
 kristoffer_ajer__brentford,87,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 kristoffer_ajer__brentford,87,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1109,6 +1194,7 @@ kristoffer_ajer__brentford,87,10,90,1,0,0,0.14,2026-11-08T14:00:00Z
 kristoffer_ajer__brentford,87,11,90,1,0,0,0.0,2026-11-23T20:00:00Z
 kristoffer_ajer__brentford,87,12,90,1,1,0,0.66,2026-11-28T15:00:00Z
 kristoffer_ajer__brentford,87,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+kristoffer_ajer__brentford,87,14,90,1,0,0,0.13,2026-12-05T20:00:00Z
 olivier_boscagli__brighton,114,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 olivier_boscagli__brighton,114,2,90,1,0,0,0.05,2026-08-30T13:00:00Z
 olivier_boscagli__brighton,114,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1122,6 +1208,7 @@ olivier_boscagli__brighton,114,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 olivier_boscagli__brighton,114,11,66,1,0,0,0.0,2026-11-22T14:00:00Z
 olivier_boscagli__brighton,114,12,45,1,0,0,0.0,2026-11-29T14:05:00Z
 olivier_boscagli__brighton,114,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+olivier_boscagli__brighton,114,14,0,0,0,0,0.0,2026-12-05T17:30:00Z
 thomas_meunier__sunderland,541,1,90,1,0,0,0.08,2026-08-22T14:00:00Z
 thomas_meunier__sunderland,541,2,90,1,0,0,0.02,2026-08-30T13:00:00Z
 thomas_meunier__sunderland,541,3,63,1,0,0,0.11,2026-09-05T14:00:00Z
@@ -1135,6 +1222,7 @@ thomas_meunier__sunderland,541,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 thomas_meunier__sunderland,541,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 thomas_meunier__sunderland,541,12,11,1,0,0,0.0,2026-11-29T14:05:00Z
 thomas_meunier__sunderland,541,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+thomas_meunier__sunderland,541,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 luka_vuskovic__brighton,504,1,90,1,0,0,0.13,2026-08-23T13:00:00Z
 luka_vuskovic__brighton,504,2,90,1,0,0,0.03,2026-08-30T13:00:00Z
 luka_vuskovic__brighton,504,3,90,1,1,0,0.19,2026-09-05T14:00:00Z
@@ -1148,6 +1236,7 @@ luka_vuskovic__brighton,504,10,90,1,0,0,0.01,2026-11-08T14:00:00Z
 luka_vuskovic__brighton,504,11,90,1,0,0,0.0,2026-11-22T14:00:00Z
 luka_vuskovic__brighton,504,12,43,1,0,0,0.07,2026-11-29T14:05:00Z
 luka_vuskovic__brighton,504,13,90,1,0,0,0.26,2026-12-02T20:15:00Z
+luka_vuskovic__brighton,504,14,90,1,0,0,0.0,2026-12-05T17:30:00Z
 antonee_robinson__fulham,254,1,81,1,0,0,0.13,2026-08-24T19:00:00Z
 antonee_robinson__fulham,254,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 antonee_robinson__fulham,254,3,78,1,0,0,0.08,2026-09-05T14:00:00Z
@@ -1161,6 +1250,7 @@ antonee_robinson__fulham,254,10,90,1,0,0,0.0,2026-11-07T15:00:00Z
 antonee_robinson__fulham,254,11,20,0,0,0,0.0,2026-11-21T12:30:00Z
 antonee_robinson__fulham,254,12,30,0,0,0,0.0,2026-11-29T14:05:00Z
 antonee_robinson__fulham,254,13,90,1,0,0,0.0,2026-12-03T20:00:00Z
+antonee_robinson__fulham,254,14,90,1,0,0,0.0,2026-12-06T14:00:00Z
 harvey_barnes__newcastle,453,1,90,1,0,0,0.07,2026-08-23T15:30:00Z
 harvey_barnes__newcastle,453,2,90,1,0,0,0.04,2026-08-29T16:30:00Z
 harvey_barnes__newcastle,453,3,90,1,1,0,0.11,2026-09-05T11:30:00Z
@@ -1174,6 +1264,7 @@ harvey_barnes__newcastle,453,10,90,1,0,0,0.66,2026-11-07T15:00:00Z
 harvey_barnes__newcastle,453,11,90,1,1,0,0.28,2026-11-21T17:30:00Z
 harvey_barnes__newcastle,453,12,90,1,1,0,0.79,2026-11-29T14:05:00Z
 harvey_barnes__newcastle,453,13,90,1,2,0,1.26,2026-12-02T20:15:00Z
+harvey_barnes__newcastle,453,14,90,1,0,0,0.18,2026-12-06T14:00:00Z
 justin_kluivert__bournemouth,70,1,74,1,0,0,0.11,2026-08-23T13:00:00Z
 justin_kluivert__bournemouth,70,2,80,1,0,0,0.61,2026-08-29T14:00:00Z
 justin_kluivert__bournemouth,70,3,75,1,0,0,0.06,2026-09-05T11:30:00Z
@@ -1187,6 +1278,7 @@ justin_kluivert__bournemouth,70,10,67,1,0,0,0.03,2026-11-08T14:00:00Z
 justin_kluivert__bournemouth,70,11,68,1,1,0,0.84,2026-11-21T15:00:00Z
 justin_kluivert__bournemouth,70,12,30,0,1,0,0.44,2026-11-29T14:05:00Z
 justin_kluivert__bournemouth,70,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+justin_kluivert__bournemouth,70,14,90,1,0,0,0.14,2026-12-05T15:00:00Z
 matheus_cunha__man_united,428,1,79,1,0,0,0.24,2026-08-22T11:30:00Z
 matheus_cunha__man_united,428,2,79,1,0,0,0.11,2026-08-30T15:30:00Z
 matheus_cunha__man_united,428,3,69,1,0,0,0.12,2026-09-06T13:00:00Z
@@ -1200,6 +1292,7 @@ matheus_cunha__man_united,428,10,90,1,0,0,0.1,2026-11-08T16:30:00Z
 matheus_cunha__man_united,428,11,45,1,0,0,0.0,2026-11-22T16:30:00Z
 matheus_cunha__man_united,428,12,27,0,0,0,0.27,2026-11-28T15:00:00Z
 matheus_cunha__man_united,428,13,29,0,0,0,0.0,2026-12-02T20:15:00Z
+matheus_cunha__man_united,428,14,68,1,2,0,0.72,2026-12-05T16:35:00Z
 daichi_kamada__crystal_palace,214,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 daichi_kamada__crystal_palace,214,2,90,1,0,0,0.05,2026-08-28T19:00:00Z
 daichi_kamada__crystal_palace,214,3,88,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1213,6 +1306,7 @@ daichi_kamada__crystal_palace,214,10,90,1,0,0,0.36,2026-11-08T14:00:00Z
 daichi_kamada__crystal_palace,214,11,90,1,0,0,0.09,2026-11-21T15:00:00Z
 daichi_kamada__crystal_palace,214,12,71,1,0,0,0.0,2026-11-29T14:05:00Z
 daichi_kamada__crystal_palace,214,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+daichi_kamada__crystal_palace,214,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 kobbie_mainoo__man_united,432,1,23,0,0,0,0.07,2026-08-22T11:30:00Z
 kobbie_mainoo__man_united,432,2,79,1,0,0,0.14,2026-08-30T15:30:00Z
 kobbie_mainoo__man_united,432,3,83,1,0,0,0.0,2026-09-06T13:00:00Z
@@ -1226,6 +1320,7 @@ kobbie_mainoo__man_united,432,10,90,1,0,0,0.12,2026-11-08T16:30:00Z
 kobbie_mainoo__man_united,432,11,86,1,0,0,0.01,2026-11-22T16:30:00Z
 kobbie_mainoo__man_united,432,12,90,1,0,0,0.06,2026-11-28T15:00:00Z
 kobbie_mainoo__man_united,432,13,90,1,0,0,0.02,2026-12-02T20:15:00Z
+kobbie_mainoo__man_united,432,14,0,0,0,0,0.0,2026-12-05T16:35:00Z
 youri_tielemans__man_united,43,1,66,1,0,0,0.04,2026-08-22T11:30:00Z
 youri_tielemans__man_united,43,2,90,1,0,0,0.47,2026-08-30T15:30:00Z
 youri_tielemans__man_united,43,3,90,1,0,0,0.05,2026-09-06T13:00:00Z
@@ -1239,6 +1334,7 @@ youri_tielemans__man_united,43,10,65,1,1,0,0.29,2026-11-08T16:30:00Z
 youri_tielemans__man_united,43,11,64,1,0,0,0.02,2026-11-22T16:30:00Z
 youri_tielemans__man_united,43,12,82,1,0,0,0.06,2026-11-28T15:00:00Z
 youri_tielemans__man_united,43,13,74,1,0,0,0.03,2026-12-02T20:15:00Z
+youri_tielemans__man_united,43,14,90,1,0,0,0.0,2026-12-05T16:35:00Z
 erling_haaland__man_city,411,1,90,1,0,0,0.74,2026-08-23T13:00:00Z
 erling_haaland__man_city,411,2,90,1,2,0,0.66,2026-08-28T19:00:00Z
 erling_haaland__man_city,411,3,90,1,1,0,1.06,2026-09-05T14:00:00Z
@@ -1252,6 +1348,7 @@ erling_haaland__man_city,411,10,90,1,0,0,0.5,2026-11-07T17:30:00Z
 erling_haaland__man_city,411,11,90,1,0,0,1.03,2026-11-21T12:30:00Z
 erling_haaland__man_city,411,12,90,1,1,0,0.37,2026-11-29T16:30:00Z
 erling_haaland__man_city,411,13,90,1,1,0,0.57,2026-12-02T19:30:00Z
+erling_haaland__man_city,411,14,90,1,1,0,0.79,2026-12-05T20:00:00Z
 dominic_calvert_lewin__leeds,346,1,90,1,0,0,0.13,2026-08-22T14:00:00Z
 dominic_calvert_lewin__leeds,346,2,90,1,1,0,0.92,2026-08-30T13:00:00Z
 dominic_calvert_lewin__leeds,346,3,72,1,0,0,0.56,2026-09-05T14:00:00Z
@@ -1265,6 +1362,7 @@ dominic_calvert_lewin__leeds,346,10,90,1,0,0,0.34,2026-11-07T12:30:00Z
 dominic_calvert_lewin__leeds,346,11,90,1,1,0,1.4,2026-11-21T15:00:00Z
 dominic_calvert_lewin__leeds,346,12,76,1,1,0,0.49,2026-11-28T15:00:00Z
 dominic_calvert_lewin__leeds,346,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+dominic_calvert_lewin__leeds,346,14,90,1,2,0,0.89,2026-12-05T15:00:00Z
 charalampos_kostoulas__brighton,138,1,26,0,0,0,0.18,2026-08-23T13:00:00Z
 charalampos_kostoulas__brighton,138,2,79,1,0,0,0.17,2026-08-30T13:00:00Z
 charalampos_kostoulas__brighton,138,3,90,1,0,0,0.43,2026-09-05T14:00:00Z
@@ -1278,6 +1376,7 @@ charalampos_kostoulas__brighton,138,10,81,1,0,0,0.24,2026-11-08T14:00:00Z
 charalampos_kostoulas__brighton,138,11,23,0,0,0,0.3,2026-11-22T14:00:00Z
 charalampos_kostoulas__brighton,138,12,23,0,0,0,0.0,2026-11-29T14:05:00Z
 charalampos_kostoulas__brighton,138,13,62,1,0,0,0.45,2026-12-02T20:15:00Z
+charalampos_kostoulas__brighton,138,14,11,0,0,0,0.0,2026-12-05T17:30:00Z
 tyrique_george__everton,242,1,83,1,0,0,0.18,2026-08-22T14:00:00Z
 tyrique_george__everton,242,2,61,1,0,0,0.05,2026-08-29T14:00:00Z
 tyrique_george__everton,242,3,90,1,1,0,0.04,2026-09-06T13:00:00Z
@@ -1291,6 +1390,7 @@ tyrique_george__everton,242,10,89,1,0,0,0.07,2026-11-06T20:00:00Z
 tyrique_george__everton,242,11,45,1,0,0,0.0,2026-11-23T20:00:00Z
 tyrique_george__everton,242,12,16,0,0,0,0.0,2026-11-29T12:00:00Z
 tyrique_george__everton,242,13,3,0,0,0,0.0,2026-12-02T20:15:00Z
+tyrique_george__everton,242,14,4,0,0,0,0.0,2026-12-06T14:00:00Z
 jordan_pickford__everton,226,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 jordan_pickford__everton,226,2,90,1,0,0,0.0,2026-08-29T14:00:00Z
 jordan_pickford__everton,226,3,90,1,0,0,0.0,2026-09-06T13:00:00Z
@@ -1304,6 +1404,7 @@ jordan_pickford__everton,226,10,90,1,0,0,0.0,2026-11-06T20:00:00Z
 jordan_pickford__everton,226,11,90,1,0,0,0.0,2026-11-23T20:00:00Z
 jordan_pickford__everton,226,12,90,1,0,0,0.0,2026-11-29T12:00:00Z
 jordan_pickford__everton,226,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+jordan_pickford__everton,226,14,90,1,0,0,0.0,2026-12-06T14:00:00Z
 geronimo_rulli__man_city,587,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 geronimo_rulli__man_city,587,2,0,0,0,0,0.0,2026-08-28T19:00:00Z
 geronimo_rulli__man_city,587,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -1317,6 +1418,7 @@ geronimo_rulli__man_city,587,10,0,0,0,0,0.0,2026-11-07T17:30:00Z
 geronimo_rulli__man_city,587,11,0,0,0,0,0.0,2026-11-21T12:30:00Z
 geronimo_rulli__man_city,587,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 geronimo_rulli__man_city,587,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+geronimo_rulli__man_city,587,14,0,0,0,0,0.0,2026-12-05T20:00:00Z
 harry_maguire__man_united,418,1,90,1,0,0,0.04,2026-08-22T11:30:00Z
 harry_maguire__man_united,418,2,90,1,0,0,0.03,2026-08-30T15:30:00Z
 harry_maguire__man_united,418,3,90,1,0,0,0.0,2026-09-06T13:00:00Z
@@ -1330,6 +1432,7 @@ harry_maguire__man_united,418,10,45,1,0,0,0.0,2026-11-08T16:30:00Z
 harry_maguire__man_united,418,11,68,0,0,0,0.03,2026-11-22T16:30:00Z
 harry_maguire__man_united,418,12,90,1,0,0,0.45,2026-11-28T15:00:00Z
 harry_maguire__man_united,418,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+harry_maguire__man_united,418,14,76,1,0,0,0.06,2026-12-05T16:35:00Z
 virgil_van_dijk__liverpool,356,1,90,1,0,0,0.25,2026-08-23T15:30:00Z
 virgil_van_dijk__liverpool,356,2,90,1,0,0,0.0,2026-08-29T11:30:00Z
 virgil_van_dijk__liverpool,356,3,90,1,0,0,0.0,2026-09-04T19:00:00Z
@@ -1343,6 +1446,7 @@ virgil_van_dijk__liverpool,356,10,90,1,0,0,0.06,2026-11-08T14:00:00Z
 virgil_van_dijk__liverpool,356,11,90,1,0,0,0.22,2026-11-22T16:30:00Z
 virgil_van_dijk__liverpool,356,12,90,1,0,0,0.04,2026-11-29T12:00:00Z
 virgil_van_dijk__liverpool,356,13,90,1,0,0,0.07,2026-12-02T19:30:00Z
+virgil_van_dijk__liverpool,356,14,90,1,0,0,0.0,2026-12-05T12:30:00Z
 tarik_muharemovic__leeds,334,1,90,1,0,0,0.09,2026-08-22T14:00:00Z
 tarik_muharemovic__leeds,334,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 tarik_muharemovic__leeds,334,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1356,6 +1460,7 @@ tarik_muharemovic__leeds,334,10,90,1,0,0,0.0,2026-11-07T12:30:00Z
 tarik_muharemovic__leeds,334,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 tarik_muharemovic__leeds,334,12,90,1,0,0,0.07,2026-11-28T15:00:00Z
 tarik_muharemovic__leeds,334,13,90,1,0,0,0.13,2026-12-02T19:30:00Z
+tarik_muharemovic__leeds,334,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 jaka_bijol__leeds,327,1,90,1,0,0,0.11,2026-08-22T14:00:00Z
 jaka_bijol__leeds,327,2,45,1,0,0,0.0,2026-08-30T13:00:00Z
 jaka_bijol__leeds,327,3,29,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -1369,6 +1474,7 @@ jaka_bijol__leeds,327,10,0,0,0,0,0.0,2026-11-07T12:30:00Z
 jaka_bijol__leeds,327,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 jaka_bijol__leeds,327,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 jaka_bijol__leeds,327,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+jaka_bijol__leeds,327,14,1,0,0,0,0.0,2026-12-05T15:00:00Z
 lewis_dunk__brighton,116,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 lewis_dunk__brighton,116,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 lewis_dunk__brighton,116,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1382,6 +1488,7 @@ lewis_dunk__brighton,116,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 lewis_dunk__brighton,116,11,90,1,0,0,0.02,2026-11-22T14:00:00Z
 lewis_dunk__brighton,116,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 lewis_dunk__brighton,116,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+lewis_dunk__brighton,116,14,0,0,0,0,0.0,2026-12-05T17:30:00Z
 joachim_andersen__fulham,253,1,0,0,0,0,0.0,2026-08-24T19:00:00Z
 joachim_andersen__fulham,253,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 joachim_andersen__fulham,253,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1395,6 +1502,7 @@ joachim_andersen__fulham,253,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 joachim_andersen__fulham,253,11,0,0,0,0,0.0,2026-11-21T12:30:00Z
 joachim_andersen__fulham,253,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 joachim_andersen__fulham,253,13,0,0,0,0,0.0,2026-12-03T20:00:00Z
+joachim_andersen__fulham,253,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 declan_rice__arsenal,13,1,67,1,0,0,0.07,2026-08-21T19:00:00Z
 declan_rice__arsenal,13,2,84,1,0,0,0.0,2026-08-31T19:00:00Z
 declan_rice__arsenal,13,3,90,1,0,0,0.03,2026-09-06T15:30:00Z
@@ -1408,6 +1516,7 @@ declan_rice__arsenal,13,10,62,1,0,0,0.13,2026-11-07T15:00:00Z
 declan_rice__arsenal,13,11,90,1,0,0,0.02,2026-11-21T17:30:00Z
 declan_rice__arsenal,13,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 declan_rice__arsenal,13,13,29,0,0,0,0.0,2026-12-02T20:15:00Z
+declan_rice__arsenal,13,14,90,1,0,0,0.02,2026-12-06T16:30:00Z
 phil_foden__man_city,398,1,81,1,0,0,0.12,2026-08-23T13:00:00Z
 phil_foden__man_city,398,2,90,1,0,0,0.87,2026-08-28T19:00:00Z
 phil_foden__man_city,398,3,24,0,0,0,0.62,2026-09-05T14:00:00Z
@@ -1421,6 +1530,7 @@ phil_foden__man_city,398,10,12,0,0,0,0.04,2026-11-07T17:30:00Z
 phil_foden__man_city,398,11,69,1,0,0,0.08,2026-11-21T12:30:00Z
 phil_foden__man_city,398,12,23,0,0,0,0.0,2026-11-29T16:30:00Z
 phil_foden__man_city,398,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+phil_foden__man_city,398,14,35,0,0,0,0.14,2026-12-05T20:00:00Z
 jacob_ramsey__newcastle,456,1,34,0,0,0,0.06,2026-08-23T15:30:00Z
 jacob_ramsey__newcastle,456,2,8,0,0,0,0.0,2026-08-29T16:30:00Z
 jacob_ramsey__newcastle,456,3,27,0,1,0,0.11,2026-09-05T11:30:00Z
@@ -1434,6 +1544,7 @@ jacob_ramsey__newcastle,456,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 jacob_ramsey__newcastle,456,11,45,0,0,0,0.11,2026-11-21T17:30:00Z
 jacob_ramsey__newcastle,456,12,83,1,0,0,0.04,2026-11-29T14:05:00Z
 jacob_ramsey__newcastle,456,13,64,1,0,0,0.0,2026-12-02T20:15:00Z
+jacob_ramsey__newcastle,456,14,79,1,0,0,0.08,2026-12-06T14:00:00Z
 iliman_ndiaye__man_city,237,1,90,1,0,0,0.24,2026-08-22T14:00:00Z
 iliman_ndiaye__man_city,237,2,90,1,0,0,0.02,2026-08-29T14:00:00Z
 iliman_ndiaye__man_city,237,3,86,1,0,0,0.02,2026-09-05T14:00:00Z
@@ -1447,6 +1558,7 @@ iliman_ndiaye__man_city,237,10,90,1,0,0,0.0,2026-11-07T17:30:00Z
 iliman_ndiaye__man_city,237,11,77,1,0,0,0.0,2026-11-21T12:30:00Z
 iliman_ndiaye__man_city,237,12,76,1,0,0,0.09,2026-11-29T16:30:00Z
 iliman_ndiaye__man_city,237,13,61,1,0,0,0.09,2026-12-02T19:30:00Z
+iliman_ndiaye__man_city,237,14,54,1,0,0,0.16,2026-12-05T20:00:00Z
 harry_wilson__leeds,260,1,65,1,0,0,0.0,2026-08-22T14:00:00Z
 harry_wilson__leeds,260,2,45,0,0,0,0.01,2026-08-30T13:00:00Z
 harry_wilson__leeds,260,3,17,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -1460,6 +1572,7 @@ harry_wilson__leeds,260,10,13,0,0,0,0.0,2026-11-07T12:30:00Z
 harry_wilson__leeds,260,11,1,0,0,0,0.17,2026-11-21T15:00:00Z
 harry_wilson__leeds,260,12,20,0,0,0,0.08,2026-11-28T15:00:00Z
 harry_wilson__leeds,260,13,45,0,0,0,0.0,2026-12-02T19:30:00Z
+harry_wilson__leeds,260,14,14,0,0,0,0.08,2026-12-05T15:00:00Z
 mathias_jensen__brentford,97,1,66,1,0,0,0.08,2026-08-22T16:30:00Z
 mathias_jensen__brentford,97,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 mathias_jensen__brentford,97,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -1473,6 +1586,7 @@ mathias_jensen__brentford,97,10,31,0,0,0,0.05,2026-11-08T14:00:00Z
 mathias_jensen__brentford,97,11,16,0,0,0,0.0,2026-11-23T20:00:00Z
 mathias_jensen__brentford,97,12,20,0,0,0,0.0,2026-11-28T15:00:00Z
 mathias_jensen__brentford,97,13,11,0,0,0,0.0,2026-12-02T20:15:00Z
+mathias_jensen__brentford,97,14,10,0,0,0,0.0,2026-12-05T20:00:00Z
 marcus_rashford__man_united,429,1,45,0,0,0,0.0,2026-08-22T11:30:00Z
 marcus_rashford__man_united,429,2,79,1,0,0,0.26,2026-08-30T15:30:00Z
 marcus_rashford__man_united,429,3,69,1,0,0,0.0,2026-09-06T13:00:00Z
@@ -1486,6 +1600,7 @@ marcus_rashford__man_united,429,10,0,0,0,0,0.0,2026-11-08T16:30:00Z
 marcus_rashford__man_united,429,11,0,0,0,0,0.0,2026-11-22T16:30:00Z
 marcus_rashford__man_united,429,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 marcus_rashford__man_united,429,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+marcus_rashford__man_united,429,14,0,0,0,0,0.0,2026-12-05T16:35:00Z
 richarlison__tottenham,527,1,67,1,0,0,0.0,2026-08-22T16:30:00Z
 richarlison__tottenham,527,2,0,0,0,0,0.0,2026-08-29T16:30:00Z
 richarlison__tottenham,527,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -1499,6 +1614,7 @@ richarlison__tottenham,527,10,0,0,0,0,0.0,2026-11-07T12:30:00Z
 richarlison__tottenham,527,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 richarlison__tottenham,527,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 richarlison__tottenham,527,13,0,0,0,0,0.0,2026-12-03T20:00:00Z
+richarlison__tottenham,527,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 malick_fofana__sunderland,646,3,16,0,0,0,0.0,2026-09-05T14:00:00Z
 malick_fofana__sunderland,646,4,14,0,0,0,0.0,2026-09-12T19:00:00Z
 malick_fofana__sunderland,646,5,30,0,0,0,0.39,2026-09-20T13:00:00Z
@@ -1510,6 +1626,7 @@ malick_fofana__sunderland,646,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 malick_fofana__sunderland,646,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 malick_fofana__sunderland,646,12,14,0,0,0,0.0,2026-11-29T14:05:00Z
 malick_fofana__sunderland,646,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+malick_fofana__sunderland,646,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 benjamin_sesko__man_united,439,1,23,0,0,0,0.04,2026-08-22T11:30:00Z
 benjamin_sesko__man_united,439,2,10,0,0,0,0.0,2026-08-30T15:30:00Z
 benjamin_sesko__man_united,439,3,20,0,1,0,0.29,2026-09-06T13:00:00Z
@@ -1523,6 +1640,7 @@ benjamin_sesko__man_united,439,10,0,0,0,0,0.0,2026-11-08T16:30:00Z
 benjamin_sesko__man_united,439,11,0,0,0,0,0.0,2026-11-22T16:30:00Z
 benjamin_sesko__man_united,439,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 benjamin_sesko__man_united,439,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+benjamin_sesko__man_united,439,14,0,0,0,0,0.0,2026-12-05T16:35:00Z
 david_raya__arsenal,1,1,90,1,0,0,0.0,2026-08-21T19:00:00Z
 david_raya__arsenal,1,2,90,1,0,0,0.0,2026-08-31T19:00:00Z
 david_raya__arsenal,1,3,90,1,0,0,0.0,2026-09-06T15:30:00Z
@@ -1536,6 +1654,7 @@ david_raya__arsenal,1,10,90,1,0,0,0.0,2026-11-07T15:00:00Z
 david_raya__arsenal,1,11,69,1,0,0,0.0,2026-11-21T17:30:00Z
 david_raya__arsenal,1,12,90,1,0,0,0.0,2026-11-29T16:30:00Z
 david_raya__arsenal,1,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+david_raya__arsenal,1,14,90,1,0,0,0.0,2026-12-06T16:30:00Z
 kepa_arrizabalaga__arsenal,2,1,0,0,0,0,0.0,2026-08-21T19:00:00Z
 kepa_arrizabalaga__arsenal,2,2,0,0,0,0,0.0,2026-08-31T19:00:00Z
 kepa_arrizabalaga__arsenal,2,3,0,0,0,0,0.0,2026-09-06T15:30:00Z
@@ -1549,6 +1668,7 @@ kepa_arrizabalaga__arsenal,2,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 kepa_arrizabalaga__arsenal,2,11,20,0,0,0,0.0,2026-11-21T17:30:00Z
 kepa_arrizabalaga__arsenal,2,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 kepa_arrizabalaga__arsenal,2,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+kepa_arrizabalaga__arsenal,2,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 mark_travers__everton,227,1,0,0,0,0,0.0,2026-08-22T14:00:00Z
 mark_travers__everton,227,2,0,0,0,0,0.0,2026-08-29T14:00:00Z
 mark_travers__everton,227,3,0,0,0,0,0.0,2026-09-06T13:00:00Z
@@ -1562,6 +1682,7 @@ mark_travers__everton,227,10,0,0,0,0,0.0,2026-11-06T20:00:00Z
 mark_travers__everton,227,11,0,0,0,0,0.0,2026-11-23T20:00:00Z
 mark_travers__everton,227,12,0,0,0,0,0.0,2026-11-29T12:00:00Z
 mark_travers__everton,227,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+mark_travers__everton,227,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 james_justin__leeds,332,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 james_justin__leeds,332,2,90,1,0,0,0.03,2026-08-30T13:00:00Z
 james_justin__leeds,332,3,90,1,0,0,0.14,2026-09-05T14:00:00Z
@@ -1575,6 +1696,7 @@ james_justin__leeds,332,10,90,1,0,0,0.0,2026-11-07T12:30:00Z
 james_justin__leeds,332,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 james_justin__leeds,332,12,90,1,0,0,0.21,2026-11-28T15:00:00Z
 james_justin__leeds,332,13,45,1,0,0,0.14,2026-12-02T19:30:00Z
+james_justin__leeds,332,14,75,1,0,0,0.0,2026-12-05T15:00:00Z
 daniel_munoz__nottingham_forest,201,1,54,1,0,0,0.23,2026-08-22T14:00:00Z
 daniel_munoz__nottingham_forest,201,2,0,0,0,0,0.0,2026-08-28T19:00:00Z
 daniel_munoz__nottingham_forest,201,3,31,0,0,0,0.03,2026-09-05T14:00:00Z
@@ -1588,6 +1710,7 @@ daniel_munoz__nottingham_forest,201,10,64,1,0,0,0.02,2026-11-07T17:30:00Z
 daniel_munoz__nottingham_forest,201,11,81,1,0,0,0.0,2026-11-21T15:00:00Z
 daniel_munoz__nottingham_forest,201,12,90,1,0,0,0.0,2026-11-27T20:00:00Z
 daniel_munoz__nottingham_forest,201,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+daniel_munoz__nottingham_forest,201,14,90,1,0,0,0.0,2026-12-05T17:30:00Z
 cristhian_mosquera__arsenal,11,1,90,1,0,0,0.0,2026-08-21T19:00:00Z
 cristhian_mosquera__arsenal,11,2,78,1,0,0,0.0,2026-08-31T19:00:00Z
 cristhian_mosquera__arsenal,11,3,0,0,0,0,0.0,2026-09-06T15:30:00Z
@@ -1601,6 +1724,7 @@ cristhian_mosquera__arsenal,11,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 cristhian_mosquera__arsenal,11,11,0,0,0,0,0.0,2026-11-21T17:30:00Z
 cristhian_mosquera__arsenal,11,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 cristhian_mosquera__arsenal,11,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+cristhian_mosquera__arsenal,11,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 adrien_truffert__bournemouth,61,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 adrien_truffert__bournemouth,61,2,90,1,0,0,0.0,2026-08-29T14:00:00Z
 adrien_truffert__bournemouth,61,3,90,1,0,0,0.01,2026-09-05T11:30:00Z
@@ -1614,6 +1738,7 @@ adrien_truffert__bournemouth,61,10,90,1,0,0,0.02,2026-11-08T14:00:00Z
 adrien_truffert__bournemouth,61,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 adrien_truffert__bournemouth,61,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 adrien_truffert__bournemouth,61,13,90,1,0,0,0.02,2026-12-02T20:15:00Z
+adrien_truffert__bournemouth,61,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 john_egan__hull_city,277,1,90,1,0,0,0.0,2026-08-22T11:30:00Z
 john_egan__hull_city,277,2,90,1,0,0,0.0,2026-08-29T14:00:00Z
 john_egan__hull_city,277,3,90,1,0,0,0.0,2026-09-05T16:30:00Z
@@ -1627,6 +1752,7 @@ john_egan__hull_city,277,10,90,1,0,0,0.06,2026-11-07T15:00:00Z
 john_egan__hull_city,277,11,0,0,0,0,0.0,2026-11-22T14:00:00Z
 john_egan__hull_city,277,12,90,1,0,0,0.03,2026-11-29T14:05:00Z
 john_egan__hull_city,277,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+john_egan__hull_city,277,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 jacob_greaves__ipswich_town,306,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 jacob_greaves__ipswich_town,306,2,90,1,0,1,0.0,2026-08-30T15:30:00Z
 jacob_greaves__ipswich_town,306,3,90,1,0,0,0.0,2026-09-04T19:00:00Z
@@ -1640,6 +1766,7 @@ jacob_greaves__ipswich_town,306,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 jacob_greaves__ipswich_town,306,11,7,0,0,0,0.0,2026-11-21T15:00:00Z
 jacob_greaves__ipswich_town,306,12,0,0,0,0,0.0,2026-11-28T17:30:00Z
 jacob_greaves__ipswich_town,306,13,0,0,0,0,0.0,2026-12-01T20:00:00Z
+jacob_greaves__ipswich_town,306,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 yasin_ayari__brighton,129,1,63,1,0,0,0.11,2026-08-23T13:00:00Z
 yasin_ayari__brighton,129,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 yasin_ayari__brighton,129,3,90,1,0,0,0.17,2026-09-05T14:00:00Z
@@ -1653,6 +1780,7 @@ yasin_ayari__brighton,129,10,77,1,0,0,0.22,2026-11-08T14:00:00Z
 yasin_ayari__brighton,129,11,66,1,0,0,0.42,2026-11-22T14:00:00Z
 yasin_ayari__brighton,129,12,90,1,0,0,0.11,2026-11-29T14:05:00Z
 yasin_ayari__brighton,129,13,10,0,0,0,0.0,2026-12-02T20:15:00Z
+yasin_ayari__brighton,129,14,90,1,0,0,0.14,2026-12-05T17:30:00Z
 james_garner__everton,239,1,11,0,0,0,0.0,2026-08-22T14:00:00Z
 james_garner__everton,239,2,61,1,0,0,0.0,2026-08-29T14:00:00Z
 james_garner__everton,239,3,76,1,0,0,0.0,2026-09-06T13:00:00Z
@@ -1666,6 +1794,7 @@ james_garner__everton,239,10,90,1,0,0,0.0,2026-11-06T20:00:00Z
 james_garner__everton,239,11,84,1,0,0,0.0,2026-11-23T20:00:00Z
 james_garner__everton,239,12,90,1,0,0,0.11,2026-11-29T12:00:00Z
 james_garner__everton,239,13,90,1,0,0,0.02,2026-12-02T20:15:00Z
+james_garner__everton,239,14,90,1,0,0,0.16,2026-12-06T14:00:00Z
 granit_xhaka__sunderland,544,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 granit_xhaka__sunderland,544,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 granit_xhaka__sunderland,544,3,90,1,0,0,0.06,2026-09-05T14:00:00Z
@@ -1679,6 +1808,7 @@ granit_xhaka__sunderland,544,10,3,1,0,0,0.0,2026-11-08T14:00:00Z
 granit_xhaka__sunderland,544,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 granit_xhaka__sunderland,544,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 granit_xhaka__sunderland,544,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+granit_xhaka__sunderland,544,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 nilson_angulo__sunderland,551,1,58,1,1,0,0.15,2026-08-22T14:00:00Z
 nilson_angulo__sunderland,551,2,64,1,0,0,0.0,2026-08-30T13:00:00Z
 nilson_angulo__sunderland,551,3,63,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1692,6 +1822,7 @@ nilson_angulo__sunderland,551,10,2,0,0,0,0.0,2026-11-08T14:00:00Z
 nilson_angulo__sunderland,551,11,13,0,0,0,0.0,2026-11-21T15:00:00Z
 nilson_angulo__sunderland,551,12,14,0,0,0,0.0,2026-11-29T14:05:00Z
 nilson_angulo__sunderland,551,13,16,0,0,0,0.0,2026-12-02T19:30:00Z
+nilson_angulo__sunderland,551,14,27,0,0,0,0.0,2026-12-06T14:00:00Z
 mamadou_sangare__brentford,565,1,75,1,0,0,0.05,2026-08-22T16:30:00Z
 mamadou_sangare__brentford,565,2,90,1,0,0,0.21,2026-08-30T13:00:00Z
 mamadou_sangare__brentford,565,3,45,1,0,0,0.15,2026-09-05T14:00:00Z
@@ -1705,6 +1836,7 @@ mamadou_sangare__brentford,565,10,58,1,0,0,0.0,2026-11-08T14:00:00Z
 mamadou_sangare__brentford,565,11,8,0,0,0,0.0,2026-11-23T20:00:00Z
 mamadou_sangare__brentford,565,12,90,1,0,0,0.06,2026-11-28T15:00:00Z
 mamadou_sangare__brentford,565,13,64,1,0,0,0.03,2026-12-02T20:15:00Z
+mamadou_sangare__brentford,565,14,66,1,0,0,0.06,2026-12-05T20:00:00Z
 josh_king__fulham,268,1,90,1,1,0,0.17,2026-08-24T19:00:00Z
 josh_king__fulham,268,2,90,1,0,0,0.47,2026-08-30T13:00:00Z
 josh_king__fulham,268,3,90,1,1,0,0.31,2026-09-05T14:00:00Z
@@ -1718,6 +1850,7 @@ josh_king__fulham,268,10,71,1,0,0,0.15,2026-11-07T15:00:00Z
 josh_king__fulham,268,11,69,1,0,0,0.0,2026-11-21T12:30:00Z
 josh_king__fulham,268,12,90,1,0,0,0.21,2026-11-29T14:05:00Z
 josh_king__fulham,268,13,70,1,0,0,0.16,2026-12-03T20:00:00Z
+josh_king__fulham,268,14,28,0,0,0,0.0,2026-12-06T14:00:00Z
 florentino__ipswich_town,571,1,0,0,0,0,0.0,2026-08-22T14:00:00Z
 florentino__ipswich_town,571,2,0,0,0,0,0.0,2026-08-30T15:30:00Z
 florentino__ipswich_town,571,3,0,0,0,0,0.0,2026-09-04T19:00:00Z
@@ -1731,6 +1864,7 @@ florentino__ipswich_town,571,10,84,1,0,0,0.0,2026-11-08T14:00:00Z
 florentino__ipswich_town,571,11,34,0,0,0,0.03,2026-11-21T15:00:00Z
 florentino__ipswich_town,571,12,22,0,0,0,0.0,2026-11-28T17:30:00Z
 florentino__ipswich_town,571,13,5,0,0,0,0.0,2026-12-01T20:00:00Z
+florentino__ipswich_town,571,14,90,1,1,0,0.23,2026-12-05T15:00:00Z
 noah_okafor__leeds,336,1,24,0,0,0,0.0,2026-08-22T14:00:00Z
 noah_okafor__leeds,336,2,68,1,0,0,0.08,2026-08-30T13:00:00Z
 noah_okafor__leeds,336,3,61,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1744,6 +1878,7 @@ noah_okafor__leeds,336,10,13,0,1,0,0.53,2026-11-07T12:30:00Z
 noah_okafor__leeds,336,11,72,1,2,0,0.27,2026-11-21T15:00:00Z
 noah_okafor__leeds,336,12,69,1,0,0,0.23,2026-11-28T15:00:00Z
 noah_okafor__leeds,336,13,69,1,0,0,0.02,2026-12-02T19:30:00Z
+noah_okafor__leeds,336,14,45,1,0,0,0.03,2026-12-05T15:00:00Z
 igor_thiago__brentford,106,1,82,1,0,0,1.0,2026-08-22T16:30:00Z
 igor_thiago__brentford,106,2,90,1,0,0,0.8,2026-08-30T13:00:00Z
 igor_thiago__brentford,106,3,90,1,0,0,0.5,2026-09-05T14:00:00Z
@@ -1757,6 +1892,7 @@ igor_thiago__brentford,106,10,22,1,0,0,0.06,2026-11-08T14:00:00Z
 igor_thiago__brentford,106,11,0,0,0,0,0.0,2026-11-23T20:00:00Z
 igor_thiago__brentford,106,12,0,0,0,0,0.0,2026-11-28T15:00:00Z
 igor_thiago__brentford,106,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+igor_thiago__brentford,106,14,90,1,1,0,1.27,2026-12-05T20:00:00Z
 brian_brobbey__sunderland,552,1,66,1,0,0,0.3,2026-08-22T14:00:00Z
 brian_brobbey__sunderland,552,2,63,1,0,0,0.03,2026-08-30T13:00:00Z
 brian_brobbey__sunderland,552,3,90,1,0,0,0.26,2026-09-05T14:00:00Z
@@ -1770,6 +1906,7 @@ brian_brobbey__sunderland,552,10,66,1,0,0,0.74,2026-11-08T14:00:00Z
 brian_brobbey__sunderland,552,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 brian_brobbey__sunderland,552,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 brian_brobbey__sunderland,552,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+brian_brobbey__sunderland,552,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 emersonn__ipswich_town,316,1,65,1,1,0,0.82,2026-08-22T14:00:00Z
 emersonn__ipswich_town,316,2,45,1,0,0,0.0,2026-08-30T15:30:00Z
 emersonn__ipswich_town,316,3,65,1,0,0,0.22,2026-09-04T19:00:00Z
@@ -1783,6 +1920,7 @@ emersonn__ipswich_town,316,10,53,1,0,0,0.04,2026-11-08T14:00:00Z
 emersonn__ipswich_town,316,11,16,0,0,0,0.0,2026-11-21T15:00:00Z
 emersonn__ipswich_town,316,12,73,1,1,0,0.26,2026-11-28T17:30:00Z
 emersonn__ipswich_town,316,13,70,1,0,0,0.47,2026-12-01T20:00:00Z
+emersonn__ipswich_town,316,14,74,1,0,0,0.03,2026-12-05T15:00:00Z
 matias_fernandez_pardo__newcastle,634,3,27,0,0,0,0.0,2026-09-05T11:30:00Z
 matias_fernandez_pardo__newcastle,634,4,57,1,0,0,0.0,2026-09-14T19:00:00Z
 matias_fernandez_pardo__newcastle,634,5,73,1,0,0,0.05,2026-09-19T14:00:00Z
@@ -1794,6 +1932,7 @@ matias_fernandez_pardo__newcastle,634,10,16,0,0,0,0.08,2026-11-07T15:00:00Z
 matias_fernandez_pardo__newcastle,634,11,0,0,0,0,0.0,2026-11-21T17:30:00Z
 matias_fernandez_pardo__newcastle,634,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 matias_fernandez_pardo__newcastle,634,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+matias_fernandez_pardo__newcastle,634,14,10,0,0,0,0.0,2026-12-06T14:00:00Z
 james_trafford__leeds,385,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 james_trafford__leeds,385,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 james_trafford__leeds,385,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1807,6 +1946,7 @@ james_trafford__leeds,385,10,90,1,0,0,0.0,2026-11-07T12:30:00Z
 james_trafford__leeds,385,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 james_trafford__leeds,385,12,90,1,0,0,0.0,2026-11-28T15:00:00Z
 james_trafford__leeds,385,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+james_trafford__leeds,385,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 emiliano_martinez__chelsea,28,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 emiliano_martinez__chelsea,28,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 emiliano_martinez__chelsea,28,3,90,1,0,0,0.0,2026-09-06T15:30:00Z
@@ -1820,6 +1960,7 @@ emiliano_martinez__chelsea,28,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 emiliano_martinez__chelsea,28,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 emiliano_martinez__chelsea,28,12,90,1,0,0,0.0,2026-11-27T20:00:00Z
 emiliano_martinez__chelsea,28,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+emiliano_martinez__chelsea,28,14,90,1,0,0,0.0,2026-12-05T12:30:00Z
 jan_paul_van_hecke__tottenham,112,1,90,1,0,0,0.0,2026-08-22T16:30:00Z
 jan_paul_van_hecke__tottenham,112,2,90,1,0,0,0.11,2026-08-29T16:30:00Z
 jan_paul_van_hecke__tottenham,112,3,90,1,0,0,0.09,2026-09-05T14:00:00Z
@@ -1833,6 +1974,7 @@ jan_paul_van_hecke__tottenham,112,10,90,1,0,0,0.07,2026-11-07T12:30:00Z
 jan_paul_van_hecke__tottenham,112,11,90,1,0,0,0.07,2026-11-21T15:00:00Z
 jan_paul_van_hecke__tottenham,112,12,90,1,0,0,0.02,2026-11-29T14:05:00Z
 jan_paul_van_hecke__tottenham,112,13,45,1,0,0,0.02,2026-12-03T20:00:00Z
+jan_paul_van_hecke__tottenham,112,14,90,1,0,0,0.0,2026-12-06T16:30:00Z
 leif_davis__ipswich_town,305,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 leif_davis__ipswich_town,305,2,90,1,1,0,0.54,2026-08-30T15:30:00Z
 leif_davis__ipswich_town,305,3,90,1,0,0,0.11,2026-09-04T19:00:00Z
@@ -1846,6 +1988,7 @@ leif_davis__ipswich_town,305,10,90,1,0,1,0.0,2026-11-08T14:00:00Z
 leif_davis__ipswich_town,305,11,82,1,0,0,0.0,2026-11-21T15:00:00Z
 leif_davis__ipswich_town,305,12,90,1,1,0,0.17,2026-11-28T17:30:00Z
 leif_davis__ipswich_town,305,13,90,1,0,0,0.0,2026-12-01T20:00:00Z
+leif_davis__ipswich_town,305,14,90,1,0,0,0.02,2026-12-05T15:00:00Z
 jayden_bogle__leeds,330,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 jayden_bogle__leeds,330,2,67,1,0,0,0.0,2026-08-30T13:00:00Z
 jayden_bogle__leeds,330,3,60,1,1,0,0.9,2026-09-05T14:00:00Z
@@ -1859,6 +2002,7 @@ jayden_bogle__leeds,330,10,90,1,0,0,0.11,2026-11-07T12:30:00Z
 jayden_bogle__leeds,330,11,85,1,0,0,0.06,2026-11-21T15:00:00Z
 jayden_bogle__leeds,330,12,90,1,0,0,0.59,2026-11-28T15:00:00Z
 jayden_bogle__leeds,330,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+jayden_bogle__leeds,330,14,90,1,0,0,0.02,2026-12-05T15:00:00Z
 matteo_ruggeri__aston_villa,596,1,8,0,0,0,0.0,2026-08-23T13:00:00Z
 matteo_ruggeri__aston_villa,596,2,0,0,0,0,0.0,2026-08-31T19:00:00Z
 matteo_ruggeri__aston_villa,596,3,15,0,0,0,0.0,2026-09-05T16:30:00Z
@@ -1872,6 +2016,7 @@ matteo_ruggeri__aston_villa,596,10,0,0,0,0,0.0,2026-11-08T16:30:00Z
 matteo_ruggeri__aston_villa,596,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 matteo_ruggeri__aston_villa,596,12,0,0,0,0,0.0,2026-11-28T17:30:00Z
 matteo_ruggeri__aston_villa,596,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+matteo_ruggeri__aston_villa,596,14,0,0,0,0,0.0,2026-12-05T15:00:00Z
 nordi_mukiele__sunderland,533,1,0,0,0,0,0.0,2026-08-22T14:00:00Z
 nordi_mukiele__sunderland,533,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 nordi_mukiele__sunderland,533,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -1885,6 +2030,7 @@ nordi_mukiele__sunderland,533,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 nordi_mukiele__sunderland,533,11,90,1,0,0,0.0,2026-11-21T15:00:00Z
 nordi_mukiele__sunderland,533,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 nordi_mukiele__sunderland,533,13,89,1,0,0,0.04,2026-12-02T19:30:00Z
+nordi_mukiele__sunderland,533,14,90,1,0,0,0.1,2026-12-06T14:00:00Z
 ben_chilwell__crystal_palace,643,3,16,0,1,0,0.15,2026-09-05T14:00:00Z
 ben_chilwell__crystal_palace,643,4,13,0,0,0,0.12,2026-09-12T14:00:00Z
 ben_chilwell__crystal_palace,643,5,0,0,0,0,0.0,2026-09-20T13:00:00Z
@@ -1896,6 +2042,7 @@ ben_chilwell__crystal_palace,643,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 ben_chilwell__crystal_palace,643,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 ben_chilwell__crystal_palace,643,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 ben_chilwell__crystal_palace,643,13,40,0,0,0,0.0,2026-12-02T19:30:00Z
+ben_chilwell__crystal_palace,643,14,76,1,0,0,0.0,2026-12-05T15:00:00Z
 antoine_semenyo__man_city,397,1,90,1,0,0,0.06,2026-08-23T13:00:00Z
 antoine_semenyo__man_city,397,2,90,1,0,0,0.06,2026-08-28T19:00:00Z
 antoine_semenyo__man_city,397,3,90,1,0,0,0.05,2026-09-05T14:00:00Z
@@ -1909,6 +2056,7 @@ antoine_semenyo__man_city,397,10,0,0,0,0,0.0,2026-11-07T17:30:00Z
 antoine_semenyo__man_city,397,11,0,0,0,0,0.0,2026-11-21T12:30:00Z
 antoine_semenyo__man_city,397,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 antoine_semenyo__man_city,397,13,28,0,0,0,0.05,2026-12-02T19:30:00Z
+antoine_semenyo__man_city,397,14,65,1,0,0,0.41,2026-12-05T20:00:00Z
 morgan_rogers__chelsea,40,1,81,1,1,0,0.96,2026-08-24T19:00:00Z
 morgan_rogers__chelsea,40,2,90,1,0,0,0.14,2026-08-30T13:00:00Z
 morgan_rogers__chelsea,40,3,86,1,1,0,0.08,2026-09-06T15:30:00Z
@@ -1922,6 +2070,7 @@ morgan_rogers__chelsea,40,10,90,1,0,0,0.26,2026-11-08T14:00:00Z
 morgan_rogers__chelsea,40,11,90,1,0,0,0.21,2026-11-21T15:00:00Z
 morgan_rogers__chelsea,40,12,90,1,0,0,0.12,2026-11-27T20:00:00Z
 morgan_rogers__chelsea,40,13,90,1,0,0,0.17,2026-12-02T19:30:00Z
+morgan_rogers__chelsea,40,14,90,1,0,0,0.25,2026-12-05T12:30:00Z
 alexis_mac_allister__liverpool,372,1,27,0,0,0,0.0,2026-08-23T15:30:00Z
 alexis_mac_allister__liverpool,372,2,76,1,0,0,0.0,2026-08-29T11:30:00Z
 alexis_mac_allister__liverpool,372,3,83,1,0,0,0.08,2026-09-04T19:00:00Z
@@ -1935,6 +2084,7 @@ alexis_mac_allister__liverpool,372,10,90,1,1,0,0.22,2026-11-08T14:00:00Z
 alexis_mac_allister__liverpool,372,11,71,1,0,0,0.12,2026-11-22T16:30:00Z
 alexis_mac_allister__liverpool,372,12,90,1,0,0,0.19,2026-11-29T12:00:00Z
 alexis_mac_allister__liverpool,372,13,27,0,0,0,0.11,2026-12-02T19:30:00Z
+alexis_mac_allister__liverpool,372,14,63,1,0,0,0.0,2026-12-05T12:30:00Z
 enzo_fernandez__man_city,155,1,25,0,0,0,0.0,2026-08-24T19:00:00Z
 enzo_fernandez__man_city,155,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 enzo_fernandez__man_city,155,3,75,1,0,0,0.13,2026-09-05T14:00:00Z
@@ -1948,6 +2098,7 @@ enzo_fernandez__man_city,155,10,77,1,0,0,0.58,2026-11-07T17:30:00Z
 enzo_fernandez__man_city,155,11,5,0,0,0,0.0,2026-11-21T12:30:00Z
 enzo_fernandez__man_city,155,12,66,1,1,0,0.28,2026-11-29T16:30:00Z
 enzo_fernandez__man_city,155,13,81,1,1,0,0.11,2026-12-02T19:30:00Z
+enzo_fernandez__man_city,155,14,65,1,0,0,0.54,2026-12-05T20:00:00Z
 fabio_fabio_carvalho__brentford,100,1,0,0,0,0,0.0,2026-08-22T16:30:00Z
 fabio_fabio_carvalho__brentford,100,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 fabio_fabio_carvalho__brentford,100,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -1961,6 +2112,7 @@ fabio_fabio_carvalho__brentford,100,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 fabio_fabio_carvalho__brentford,100,11,9,0,1,0,0.75,2026-11-23T20:00:00Z
 fabio_fabio_carvalho__brentford,100,12,3,0,0,0,0.0,2026-11-28T15:00:00Z
 fabio_fabio_carvalho__brentford,100,13,2,0,0,0,0.0,2026-12-02T20:15:00Z
+fabio_fabio_carvalho__brentford,100,14,5,0,0,0,0.0,2026-12-05T20:00:00Z
 savio__tottenham,403,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 savio__tottenham,403,2,0,0,0,0,0.0,2026-08-29T16:30:00Z
 savio__tottenham,403,3,60,1,0,0,0.02,2026-09-05T14:00:00Z
@@ -1974,6 +2126,7 @@ savio__tottenham,403,10,0,0,0,0,0.0,2026-11-07T12:30:00Z
 savio__tottenham,403,11,25,0,0,0,0.05,2026-11-21T15:00:00Z
 savio__tottenham,403,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 savio__tottenham,403,13,0,0,0,0,0.0,2026-12-03T20:00:00Z
+savio__tottenham,403,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 j_rgen_strand_larsen__crystal_palace,222,1,27,0,0,0,0.25,2026-08-22T14:00:00Z
 j_rgen_strand_larsen__crystal_palace,222,2,62,1,0,0,0.05,2026-08-28T19:00:00Z
 j_rgen_strand_larsen__crystal_palace,222,3,45,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -1987,6 +2140,7 @@ j_rgen_strand_larsen__crystal_palace,222,10,71,1,0,0,0.07,2026-11-08T14:00:00Z
 j_rgen_strand_larsen__crystal_palace,222,11,78,1,1,0,0.86,2026-11-21T15:00:00Z
 j_rgen_strand_larsen__crystal_palace,222,12,90,1,1,0,0.13,2026-11-29T14:05:00Z
 j_rgen_strand_larsen__crystal_palace,222,13,21,0,0,0,0.13,2026-12-02T19:30:00Z
+j_rgen_strand_larsen__crystal_palace,222,14,12,0,0,0,0.0,2026-12-05T15:00:00Z
 liam_delap__nottingham_forest,167,1,0,0,0,0,0.0,2026-08-24T19:00:00Z
 liam_delap__nottingham_forest,167,2,24,0,0,0,0.07,2026-08-29T11:30:00Z
 liam_delap__nottingham_forest,167,3,73,1,0,0,0.06,2026-09-05T14:00:00Z
@@ -2000,6 +2154,7 @@ liam_delap__nottingham_forest,167,10,86,1,2,0,0.24,2026-11-07T17:30:00Z
 liam_delap__nottingham_forest,167,11,90,1,0,0,0.05,2026-11-21T15:00:00Z
 liam_delap__nottingham_forest,167,12,83,1,0,0,0.11,2026-11-27T20:00:00Z
 liam_delap__nottingham_forest,167,13,59,1,0,0,0.07,2026-12-02T19:30:00Z
+liam_delap__nottingham_forest,167,14,0,0,0,0,0.0,2026-12-05T17:30:00Z
 igor_jesus__nottingham_forest,491,1,90,1,0,0,0.22,2026-08-22T14:00:00Z
 igor_jesus__nottingham_forest,491,2,90,1,0,0,0.74,2026-08-29T11:30:00Z
 igor_jesus__nottingham_forest,491,3,31,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -2013,6 +2168,7 @@ igor_jesus__nottingham_forest,491,10,3,0,0,0,0.0,2026-11-07T17:30:00Z
 igor_jesus__nottingham_forest,491,11,45,0,0,0,0.62,2026-11-21T15:00:00Z
 igor_jesus__nottingham_forest,491,12,71,1,1,0,0.08,2026-11-27T20:00:00Z
 igor_jesus__nottingham_forest,491,13,72,1,0,0,0.0,2026-12-02T19:30:00Z
+igor_jesus__nottingham_forest,491,14,78,1,0,0,0.19,2026-12-05T17:30:00Z
 junior_kroupi__bournemouth,78,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 junior_kroupi__bournemouth,78,2,0,0,0,0,0.0,2026-08-29T14:00:00Z
 junior_kroupi__bournemouth,78,3,0,0,0,0,0.0,2026-09-05T11:30:00Z
@@ -2026,6 +2182,7 @@ junior_kroupi__bournemouth,78,10,22,0,0,0,0.0,2026-11-08T14:00:00Z
 junior_kroupi__bournemouth,78,11,21,0,0,0,0.0,2026-11-21T15:00:00Z
 junior_kroupi__bournemouth,78,12,59,1,0,0,0.6,2026-11-29T14:05:00Z
 junior_kroupi__bournemouth,78,13,61,1,0,0,0.67,2026-12-02T20:15:00Z
+junior_kroupi__bournemouth,78,14,27,0,0,0,0.26,2026-12-05T15:00:00Z
 alisson_becker__liverpool,350,1,90,1,0,0,0.0,2026-08-23T15:30:00Z
 alisson_becker__liverpool,350,2,90,1,0,0,0.0,2026-08-29T11:30:00Z
 alisson_becker__liverpool,350,3,90,1,0,0,0.0,2026-09-04T19:00:00Z
@@ -2039,6 +2196,7 @@ alisson_becker__liverpool,350,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 alisson_becker__liverpool,350,11,90,1,0,0,0.0,2026-11-22T16:30:00Z
 alisson_becker__liverpool,350,12,90,1,0,0,0.0,2026-11-29T12:00:00Z
 alisson_becker__liverpool,350,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+alisson_becker__liverpool,350,14,90,1,0,0,0.0,2026-12-05T12:30:00Z
 bart_verbruggen__brighton,109,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 bart_verbruggen__brighton,109,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 bart_verbruggen__brighton,109,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -2052,6 +2210,7 @@ bart_verbruggen__brighton,109,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 bart_verbruggen__brighton,109,11,90,1,0,0,0.0,2026-11-22T14:00:00Z
 bart_verbruggen__brighton,109,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 bart_verbruggen__brighton,109,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+bart_verbruggen__brighton,109,14,90,1,0,0,0.0,2026-12-05T17:30:00Z
 luke_shaw__man_united,423,1,90,1,0,0,0.0,2026-08-22T11:30:00Z
 luke_shaw__man_united,423,2,72,1,0,0,0.0,2026-08-30T15:30:00Z
 luke_shaw__man_united,423,3,90,1,0,0,0.02,2026-09-06T13:00:00Z
@@ -2065,6 +2224,7 @@ luke_shaw__man_united,423,10,0,0,0,0,0.0,2026-11-08T16:30:00Z
 luke_shaw__man_united,423,11,0,0,0,0,0.0,2026-11-22T16:30:00Z
 luke_shaw__man_united,423,12,45,0,0,0,0.0,2026-11-28T15:00:00Z
 luke_shaw__man_united,423,13,90,1,1,0,0.6,2026-12-02T20:15:00Z
+luke_shaw__man_united,423,14,45,1,0,0,0.0,2026-12-05T16:35:00Z
 gabriel_magalhaes__arsenal,4,1,90,1,0,0,0.05,2026-08-21T19:00:00Z
 gabriel_magalhaes__arsenal,4,2,90,1,0,0,0.13,2026-08-31T19:00:00Z
 gabriel_magalhaes__arsenal,4,3,90,1,0,0,0.31,2026-09-06T15:30:00Z
@@ -2078,6 +2238,7 @@ gabriel_magalhaes__arsenal,4,10,90,1,0,0,0.0,2026-11-07T15:00:00Z
 gabriel_magalhaes__arsenal,4,11,90,1,0,0,0.0,2026-11-21T17:30:00Z
 gabriel_magalhaes__arsenal,4,12,90,1,0,0,0.0,2026-11-29T16:30:00Z
 gabriel_magalhaes__arsenal,4,13,90,1,0,0,0.54,2026-12-02T20:15:00Z
+gabriel_magalhaes__arsenal,4,14,90,1,1,0,0.06,2026-12-06T16:30:00Z
 semi_ajayi__hull_city,279,1,63,1,1,0,0.52,2026-08-22T11:30:00Z
 semi_ajayi__hull_city,279,2,90,1,0,0,0.0,2026-08-29T14:00:00Z
 semi_ajayi__hull_city,279,3,90,1,0,0,0.0,2026-09-05T16:30:00Z
@@ -2091,6 +2252,7 @@ semi_ajayi__hull_city,279,10,68,1,0,0,0.12,2026-11-07T15:00:00Z
 semi_ajayi__hull_city,279,11,90,1,0,0,0.0,2026-11-22T14:00:00Z
 semi_ajayi__hull_city,279,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 semi_ajayi__hull_city,279,13,90,1,0,0,0.12,2026-12-02T19:30:00Z
+semi_ajayi__hull_city,279,14,90,1,0,0,0.21,2026-12-05T15:00:00Z
 ferdi_kadioglu__brighton,113,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 ferdi_kadioglu__brighton,113,2,90,1,0,0,0.02,2026-08-30T13:00:00Z
 ferdi_kadioglu__brighton,113,3,77,1,0,0,0.06,2026-09-05T14:00:00Z
@@ -2104,6 +2266,7 @@ ferdi_kadioglu__brighton,113,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 ferdi_kadioglu__brighton,113,11,10,0,0,0,0.0,2026-11-22T14:00:00Z
 ferdi_kadioglu__brighton,113,12,66,1,0,0,0.0,2026-11-29T14:05:00Z
 ferdi_kadioglu__brighton,113,13,90,1,0,0,0.06,2026-12-02T20:15:00Z
+ferdi_kadioglu__brighton,113,14,67,1,0,0,0.02,2026-12-05T17:30:00Z
 ainsley_maitland_niles__everton,649,3,13,0,1,0,0.03,2026-09-06T13:00:00Z
 ainsley_maitland_niles__everton,649,4,74,1,0,0,0.03,2026-09-12T16:30:00Z
 ainsley_maitland_niles__everton,649,5,90,1,0,0,0.0,2026-09-19T14:00:00Z
@@ -2115,6 +2278,7 @@ ainsley_maitland_niles__everton,649,10,0,0,0,0,0.0,2026-11-06T20:00:00Z
 ainsley_maitland_niles__everton,649,11,0,0,0,0,0.0,2026-11-23T20:00:00Z
 ainsley_maitland_niles__everton,649,12,0,0,0,0,0.0,2026-11-29T12:00:00Z
 ainsley_maitland_niles__everton,649,13,66,1,0,0,0.0,2026-12-02T20:15:00Z
+ainsley_maitland_niles__everton,649,14,0,0,0,0,0.0,2026-12-06T14:00:00Z
 william_saliba__arsenal,6,1,0,0,0,0,0.0,2026-08-21T19:00:00Z
 william_saliba__arsenal,6,2,0,0,0,0,0.0,2026-08-31T19:00:00Z
 william_saliba__arsenal,6,3,0,0,0,0,0.0,2026-09-06T15:30:00Z
@@ -2128,6 +2292,7 @@ william_saliba__arsenal,6,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 william_saliba__arsenal,6,11,0,0,0,0,0.0,2026-11-21T17:30:00Z
 william_saliba__arsenal,6,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 william_saliba__arsenal,6,13,90,1,0,0,0.26,2026-12-02T20:15:00Z
+william_saliba__arsenal,6,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 florian_wirtz__liverpool,366,1,62,1,0,0,0.26,2026-08-23T15:30:00Z
 florian_wirtz__liverpool,366,2,90,1,0,0,0.23,2026-08-29T11:30:00Z
 florian_wirtz__liverpool,366,3,90,1,0,0,0.18,2026-09-04T19:00:00Z
@@ -2141,6 +2306,7 @@ florian_wirtz__liverpool,366,10,90,1,1,0,0.32,2026-11-08T14:00:00Z
 florian_wirtz__liverpool,366,11,90,1,1,0,0.36,2026-11-22T16:30:00Z
 florian_wirtz__liverpool,366,12,88,1,0,0,0.31,2026-11-29T12:00:00Z
 florian_wirtz__liverpool,366,13,90,1,1,0,0.23,2026-12-02T19:30:00Z
+florian_wirtz__liverpool,366,14,82,1,0,0,0.1,2026-12-05T12:30:00Z
 kiernan_dewsbury_hall__everton,236,1,90,1,1,0,0.12,2026-08-22T14:00:00Z
 kiernan_dewsbury_hall__everton,236,2,90,1,0,0,0.06,2026-08-29T14:00:00Z
 kiernan_dewsbury_hall__everton,236,3,90,1,0,0,0.27,2026-09-06T13:00:00Z
@@ -2154,6 +2320,7 @@ kiernan_dewsbury_hall__everton,236,10,90,1,1,0,0.18,2026-11-06T20:00:00Z
 kiernan_dewsbury_hall__everton,236,11,68,1,0,0,0.02,2026-11-23T20:00:00Z
 kiernan_dewsbury_hall__everton,236,12,88,1,0,0,0.21,2026-11-29T12:00:00Z
 kiernan_dewsbury_hall__everton,236,13,90,1,0,0,0.14,2026-12-02T20:15:00Z
+kiernan_dewsbury_hall__everton,236,14,90,1,1,0,1.0,2026-12-06T14:00:00Z
 alex_scott__bournemouth,69,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 alex_scott__bournemouth,69,2,86,1,1,0,0.26,2026-08-29T14:00:00Z
 alex_scott__bournemouth,69,3,90,1,0,0,0.07,2026-09-05T11:30:00Z
@@ -2167,6 +2334,7 @@ alex_scott__bournemouth,69,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 alex_scott__bournemouth,69,11,21,0,0,0,0.07,2026-11-21T15:00:00Z
 alex_scott__bournemouth,69,12,30,0,0,0,0.11,2026-11-29T14:05:00Z
 alex_scott__bournemouth,69,13,67,1,0,0,0.0,2026-12-02T20:15:00Z
+alex_scott__bournemouth,69,14,62,1,0,0,0.11,2026-12-05T15:00:00Z
 bruno_guimaraes__arsenal,452,1,0,0,0,0,0.0,2026-08-21T19:00:00Z
 bruno_guimaraes__arsenal,452,2,19,0,0,0,0.0,2026-08-31T19:00:00Z
 bruno_guimaraes__arsenal,452,3,0,0,0,0,0.0,2026-09-06T15:30:00Z
@@ -2180,6 +2348,7 @@ bruno_guimaraes__arsenal,452,10,88,1,0,0,0.08,2026-11-07T15:00:00Z
 bruno_guimaraes__arsenal,452,11,69,1,0,0,0.43,2026-11-21T17:30:00Z
 bruno_guimaraes__arsenal,452,12,90,1,0,0,0.02,2026-11-29T16:30:00Z
 bruno_guimaraes__arsenal,452,13,60,1,0,0,0.05,2026-12-02T20:15:00Z
+bruno_guimaraes__arsenal,452,14,80,1,0,0,0.29,2026-12-06T16:30:00Z
 johan_manzambi__aston_villa,53,1,0,0,0,0,0.0,2026-08-23T13:00:00Z
 johan_manzambi__aston_villa,53,2,0,0,0,0,0.0,2026-08-31T19:00:00Z
 johan_manzambi__aston_villa,53,3,0,0,0,0,0.0,2026-09-05T16:30:00Z
@@ -2193,6 +2362,7 @@ johan_manzambi__aston_villa,53,10,77,1,0,0,0.07,2026-11-08T16:30:00Z
 johan_manzambi__aston_villa,53,11,59,1,0,0,0.14,2026-11-21T15:00:00Z
 johan_manzambi__aston_villa,53,12,90,1,0,0,0.19,2026-11-28T17:30:00Z
 johan_manzambi__aston_villa,53,13,84,1,0,0,0.37,2026-12-02T20:15:00Z
+johan_manzambi__aston_villa,53,14,45,1,0,0,0.03,2026-12-05T15:00:00Z
 jack_hinshelwood__brighton,123,1,63,1,2,0,1.41,2026-08-23T13:00:00Z
 jack_hinshelwood__brighton,123,2,0,0,0,0,0.0,2026-08-30T13:00:00Z
 jack_hinshelwood__brighton,123,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -2206,6 +2376,7 @@ jack_hinshelwood__brighton,123,10,12,0,0,0,0.05,2026-11-08T14:00:00Z
 jack_hinshelwood__brighton,123,11,23,0,0,0,0.0,2026-11-22T14:00:00Z
 jack_hinshelwood__brighton,123,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 jack_hinshelwood__brighton,123,13,79,1,0,0,0.13,2026-12-02T20:15:00Z
+jack_hinshelwood__brighton,123,14,11,0,0,0,0.0,2026-12-05T17:30:00Z
 william_osula__newcastle,465,1,55,1,0,0,0.06,2026-08-23T15:30:00Z
 william_osula__newcastle,465,2,0,0,0,0,0.0,2026-08-29T16:30:00Z
 william_osula__newcastle,465,3,0,0,0,0,0.0,2026-09-05T11:30:00Z
@@ -2219,6 +2390,7 @@ william_osula__newcastle,465,10,84,1,0,0,0.0,2026-11-07T15:00:00Z
 william_osula__newcastle,465,11,90,1,0,0,0.0,2026-11-21T17:30:00Z
 william_osula__newcastle,465,12,66,1,0,0,0.0,2026-11-29T14:05:00Z
 william_osula__newcastle,465,13,65,1,0,0,0.0,2026-12-02T20:15:00Z
+william_osula__newcastle,465,14,79,1,0,0,0.03,2026-12-06T14:00:00Z
 jean_philippe_mateta__crystal_palace,223,1,62,1,0,0,0.7,2026-08-22T14:00:00Z
 jean_philippe_mateta__crystal_palace,223,2,0,0,0,0,0.0,2026-08-28T19:00:00Z
 jean_philippe_mateta__crystal_palace,223,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -2232,6 +2404,7 @@ jean_philippe_mateta__crystal_palace,223,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 jean_philippe_mateta__crystal_palace,223,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 jean_philippe_mateta__crystal_palace,223,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 jean_philippe_mateta__crystal_palace,223,13,68,1,1,0,0.71,2026-12-02T19:30:00Z
+jean_philippe_mateta__crystal_palace,223,14,77,1,2,0,0.52,2026-12-05T15:00:00Z
 arnaud_kalimuendo__nottingham_forest,493,1,1,0,0,0,0.0,2026-08-22T14:00:00Z
 arnaud_kalimuendo__nottingham_forest,493,2,0,0,0,0,0.0,2026-08-29T11:30:00Z
 arnaud_kalimuendo__nottingham_forest,493,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -2245,6 +2418,7 @@ arnaud_kalimuendo__nottingham_forest,493,10,0,0,0,0,0.0,2026-11-07T17:30:00Z
 arnaud_kalimuendo__nottingham_forest,493,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 arnaud_kalimuendo__nottingham_forest,493,12,0,0,0,0,0.0,2026-11-27T20:00:00Z
 arnaud_kalimuendo__nottingham_forest,493,13,17,0,0,0,0.0,2026-12-02T19:30:00Z
+arnaud_kalimuendo__nottingham_forest,493,14,0,0,0,0,0.0,2026-12-05T17:30:00Z
 bradley_barcola__liverpool,627,3,26,0,0,0,0.0,2026-09-04T19:00:00Z
 bradley_barcola__liverpool,627,4,71,1,0,0,0.21,2026-09-12T14:00:00Z
 bradley_barcola__liverpool,627,5,71,1,0,0,0.05,2026-09-20T13:00:00Z
@@ -2256,6 +2430,7 @@ bradley_barcola__liverpool,627,10,68,1,0,0,0.43,2026-11-08T14:00:00Z
 bradley_barcola__liverpool,627,11,71,1,0,0,0.7,2026-11-22T16:30:00Z
 bradley_barcola__liverpool,627,12,73,1,0,0,0.06,2026-11-29T12:00:00Z
 bradley_barcola__liverpool,627,13,27,0,1,0,0.64,2026-12-02T19:30:00Z
+bradley_barcola__liverpool,627,14,59,1,0,0,0.03,2026-12-05T12:30:00Z
 walter_benitez__crystal_palace,199,1,0,0,0,0,0.0,2026-08-22T14:00:00Z
 walter_benitez__crystal_palace,199,2,0,0,0,0,0.0,2026-08-28T19:00:00Z
 walter_benitez__crystal_palace,199,3,0,0,0,0,0.0,2026-09-05T14:00:00Z
@@ -2269,6 +2444,7 @@ walter_benitez__crystal_palace,199,10,0,0,0,0,0.0,2026-11-08T14:00:00Z
 walter_benitez__crystal_palace,199,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 walter_benitez__crystal_palace,199,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 walter_benitez__crystal_palace,199,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+walter_benitez__crystal_palace,199,14,0,0,0,0,0.0,2026-12-05T15:00:00Z
 konstantinos_tzolakis__hull_city,572,1,90,1,0,0,0.0,2026-08-22T11:30:00Z
 konstantinos_tzolakis__hull_city,572,2,90,1,0,0,0.0,2026-08-29T14:00:00Z
 konstantinos_tzolakis__hull_city,572,3,90,1,0,0,0.0,2026-09-05T16:30:00Z
@@ -2282,6 +2458,7 @@ konstantinos_tzolakis__hull_city,572,10,90,1,0,0,0.0,2026-11-07T15:00:00Z
 konstantinos_tzolakis__hull_city,572,11,90,1,0,0,0.0,2026-11-22T14:00:00Z
 konstantinos_tzolakis__hull_city,572,12,90,1,0,0,0.0,2026-11-29T14:05:00Z
 konstantinos_tzolakis__hull_city,572,13,90,1,0,0,0.0,2026-12-02T19:30:00Z
+konstantinos_tzolakis__hull_city,572,14,90,1,0,0,0.0,2026-12-05T15:00:00Z
 jeremy_jacquet__liverpool,362,1,69,1,0,0,0.0,2026-08-23T15:30:00Z
 jeremy_jacquet__liverpool,362,2,76,1,0,0,0.0,2026-08-29T11:30:00Z
 jeremy_jacquet__liverpool,362,3,90,1,0,0,0.0,2026-09-04T19:00:00Z
@@ -2295,6 +2472,7 @@ jeremy_jacquet__liverpool,362,10,90,1,0,0,0.23,2026-11-08T14:00:00Z
 jeremy_jacquet__liverpool,362,11,90,1,0,0,0.0,2026-11-22T16:30:00Z
 jeremy_jacquet__liverpool,362,12,90,1,0,0,0.06,2026-11-29T12:00:00Z
 jeremy_jacquet__liverpool,362,13,90,1,0,0,0.3,2026-12-02T19:30:00Z
+jeremy_jacquet__liverpool,362,14,90,1,0,0,0.0,2026-12-05T12:30:00Z
 neco_williams__nottingham_forest,469,1,90,1,0,0,0.0,2026-08-22T14:00:00Z
 neco_williams__nottingham_forest,469,2,90,1,0,0,0.12,2026-08-29T11:30:00Z
 neco_williams__nottingham_forest,469,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -2308,6 +2486,7 @@ neco_williams__nottingham_forest,469,10,90,1,0,0,0.0,2026-11-07T17:30:00Z
 neco_williams__nottingham_forest,469,11,71,1,0,0,0.06,2026-11-21T15:00:00Z
 neco_williams__nottingham_forest,469,12,90,1,0,0,0.0,2026-11-27T20:00:00Z
 neco_williams__nottingham_forest,469,13,90,1,0,0,0.02,2026-12-02T19:30:00Z
+neco_williams__nottingham_forest,469,14,68,1,0,0,0.02,2026-12-05T17:30:00Z
 michael_kayode__brentford,88,1,75,1,1,0,0.5,2026-08-22T16:30:00Z
 michael_kayode__brentford,88,2,87,1,0,0,0.02,2026-08-30T13:00:00Z
 michael_kayode__brentford,88,3,45,1,0,0,0.03,2026-09-05T14:00:00Z
@@ -2321,6 +2500,7 @@ michael_kayode__brentford,88,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 michael_kayode__brentford,88,11,90,1,0,0,0.41,2026-11-23T20:00:00Z
 michael_kayode__brentford,88,12,90,1,0,0,0.0,2026-11-28T15:00:00Z
 michael_kayode__brentford,88,13,87,1,0,0,0.0,2026-12-02T20:15:00Z
+michael_kayode__brentford,88,14,90,1,0,0,0.0,2026-12-05T20:00:00Z
 ben_white__arsenal,10,1,90,1,0,0,0.18,2026-08-21T19:00:00Z
 ben_white__arsenal,10,2,90,1,0,0,0.0,2026-08-31T19:00:00Z
 ben_white__arsenal,10,3,90,1,0,0,0.0,2026-09-06T15:30:00Z
@@ -2334,6 +2514,7 @@ ben_white__arsenal,10,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 ben_white__arsenal,10,11,0,0,0,0,0.0,2026-11-21T17:30:00Z
 ben_white__arsenal,10,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 ben_white__arsenal,10,13,60,1,0,0,0.0,2026-12-02T20:15:00Z
+ben_white__arsenal,10,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 ruben_dias__man_city,390,1,90,1,0,0,0.0,2026-08-23T13:00:00Z
 ruben_dias__man_city,390,2,90,1,0,0,0.09,2026-08-28T19:00:00Z
 ruben_dias__man_city,390,3,90,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -2347,6 +2528,7 @@ ruben_dias__man_city,390,10,90,1,0,0,0.0,2026-11-07T17:30:00Z
 ruben_dias__man_city,390,11,90,1,0,0,0.41,2026-11-21T12:30:00Z
 ruben_dias__man_city,390,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 ruben_dias__man_city,390,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+ruben_dias__man_city,390,14,90,1,0,0,0.0,2026-12-05T20:00:00Z
 piero_hincapie__arsenal,9,1,9,0,0,0,0.0,2026-08-21T19:00:00Z
 piero_hincapie__arsenal,9,2,0,0,0,0,0.0,2026-08-31T19:00:00Z
 piero_hincapie__arsenal,9,3,23,0,0,0,0.0,2026-09-06T15:30:00Z
@@ -2360,6 +2542,7 @@ piero_hincapie__arsenal,9,10,21,0,0,0,0.0,2026-11-07T15:00:00Z
 piero_hincapie__arsenal,9,11,0,0,0,0,0.0,2026-11-21T17:30:00Z
 piero_hincapie__arsenal,9,12,45,0,0,0,0.02,2026-11-29T16:30:00Z
 piero_hincapie__arsenal,9,13,90,1,0,0,0.0,2026-12-02T20:15:00Z
+piero_hincapie__arsenal,9,14,29,0,0,0,0.0,2026-12-06T16:30:00Z
 ola_aina__nottingham_forest,473,1,73,1,0,0,0.04,2026-08-22T14:00:00Z
 ola_aina__nottingham_forest,473,2,85,1,0,0,0.0,2026-08-29T11:30:00Z
 ola_aina__nottingham_forest,473,3,58,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -2373,6 +2556,7 @@ ola_aina__nottingham_forest,473,10,0,0,0,0,0.0,2026-11-07T17:30:00Z
 ola_aina__nottingham_forest,473,11,8,0,0,0,0.0,2026-11-21T15:00:00Z
 ola_aina__nottingham_forest,473,12,0,0,0,0,0.0,2026-11-27T20:00:00Z
 ola_aina__nottingham_forest,473,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+ola_aina__nottingham_forest,473,14,0,0,0,0,0.0,2026-12-05T17:30:00Z
 rayan_cherki__man_city,399,1,27,0,0,0,0.0,2026-08-23T13:00:00Z
 rayan_cherki__man_city,399,2,81,1,2,0,0.35,2026-08-28T19:00:00Z
 rayan_cherki__man_city,399,3,65,1,0,0,0.21,2026-09-05T14:00:00Z
@@ -2386,6 +2570,7 @@ rayan_cherki__man_city,399,10,90,1,1,0,0.16,2026-11-07T17:30:00Z
 rayan_cherki__man_city,399,11,20,0,0,0,0.05,2026-11-21T12:30:00Z
 rayan_cherki__man_city,399,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 rayan_cherki__man_city,399,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+rayan_cherki__man_city,399,14,13,0,0,0,0.07,2026-12-05T20:00:00Z
 bukayo_saka__arsenal,12,1,67,1,1,0,0.64,2026-08-21T19:00:00Z
 bukayo_saka__arsenal,12,2,90,1,1,0,0.63,2026-08-31T19:00:00Z
 bukayo_saka__arsenal,12,3,89,1,0,0,0.23,2026-09-06T15:30:00Z
@@ -2399,6 +2584,7 @@ bukayo_saka__arsenal,12,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 bukayo_saka__arsenal,12,11,0,0,0,0,0.0,2026-11-21T17:30:00Z
 bukayo_saka__arsenal,12,12,0,0,0,0,0.0,2026-11-29T16:30:00Z
 bukayo_saka__arsenal,12,13,0,0,0,0,0.0,2026-12-02T20:15:00Z
+bukayo_saka__arsenal,12,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 elliot_anderson__man_city,481,1,62,1,0,0,0.0,2026-08-23T13:00:00Z
 elliot_anderson__man_city,481,2,81,1,0,0,0.07,2026-08-28T19:00:00Z
 elliot_anderson__man_city,481,3,90,1,0,0,0.02,2026-09-05T14:00:00Z
@@ -2412,6 +2598,7 @@ elliot_anderson__man_city,481,10,90,1,0,0,0.09,2026-11-07T17:30:00Z
 elliot_anderson__man_city,481,11,90,1,1,0,0.17,2026-11-21T12:30:00Z
 elliot_anderson__man_city,481,12,90,1,0,0,0.06,2026-11-29T16:30:00Z
 elliot_anderson__man_city,481,13,74,1,0,0,0.05,2026-12-02T19:30:00Z
+elliot_anderson__man_city,481,14,90,1,0,0,0.0,2026-12-05T20:00:00Z
 diego_gomez__brighton,127,1,85,1,0,0,0.18,2026-08-23T13:00:00Z
 diego_gomez__brighton,127,2,90,1,0,0,0.38,2026-08-30T13:00:00Z
 diego_gomez__brighton,127,3,90,1,0,0,0.09,2026-09-05T14:00:00Z
@@ -2425,6 +2612,7 @@ diego_gomez__brighton,127,10,90,1,1,0,0.13,2026-11-08T14:00:00Z
 diego_gomez__brighton,127,11,79,1,0,0,0.79,2026-11-22T14:00:00Z
 diego_gomez__brighton,127,12,66,1,0,0,0.36,2026-11-29T14:05:00Z
 diego_gomez__brighton,127,13,79,1,0,0,0.08,2026-12-02T20:15:00Z
+diego_gomez__brighton,127,14,78,1,0,0,0.2,2026-12-05T17:30:00Z
 mohamed_belloumi__hull_city,286,1,90,1,0,0,0.05,2026-08-22T11:30:00Z
 mohamed_belloumi__hull_city,286,2,82,1,0,0,0.12,2026-08-29T14:00:00Z
 mohamed_belloumi__hull_city,286,3,81,1,0,0,0.03,2026-09-05T16:30:00Z
@@ -2438,6 +2626,7 @@ mohamed_belloumi__hull_city,286,10,0,0,0,0,0.0,2026-11-07T15:00:00Z
 mohamed_belloumi__hull_city,286,11,90,1,0,0,0.39,2026-11-22T14:00:00Z
 mohamed_belloumi__hull_city,286,12,83,1,0,0,0.64,2026-11-29T14:05:00Z
 mohamed_belloumi__hull_city,286,13,75,1,0,0,0.32,2026-12-02T19:30:00Z
+mohamed_belloumi__hull_city,286,14,26,0,1,0,0.4,2026-12-05T15:00:00Z
 vitaly_janelt__brentford,98,1,90,1,1,0,0.39,2026-08-22T16:30:00Z
 vitaly_janelt__brentford,98,2,90,1,0,0,0.0,2026-08-30T13:00:00Z
 vitaly_janelt__brentford,98,3,90,1,1,0,0.11,2026-09-05T14:00:00Z
@@ -2451,6 +2640,7 @@ vitaly_janelt__brentford,98,10,90,1,0,0,0.0,2026-11-08T14:00:00Z
 vitaly_janelt__brentford,98,11,81,1,1,0,0.02,2026-11-23T20:00:00Z
 vitaly_janelt__brentford,98,12,90,1,0,0,0.0,2026-11-28T15:00:00Z
 vitaly_janelt__brentford,98,13,90,1,0,0,0.06,2026-12-02T20:15:00Z
+vitaly_janelt__brentford,98,14,79,1,0,0,0.0,2026-12-05T20:00:00Z
 oliver_mcburnie__hull_city,295,1,90,1,0,0,0.16,2026-08-22T11:30:00Z
 oliver_mcburnie__hull_city,295,2,90,1,0,0,0.0,2026-08-29T14:00:00Z
 oliver_mcburnie__hull_city,295,3,90,1,0,0,0.38,2026-09-05T16:30:00Z
@@ -2464,6 +2654,7 @@ oliver_mcburnie__hull_city,295,10,90,1,0,0,0.0,2026-11-07T15:00:00Z
 oliver_mcburnie__hull_city,295,11,90,1,2,0,1.15,2026-11-22T14:00:00Z
 oliver_mcburnie__hull_city,295,12,83,1,1,0,0.1,2026-11-29T14:05:00Z
 oliver_mcburnie__hull_city,295,13,90,1,1,0,0.79,2026-12-02T19:30:00Z
+oliver_mcburnie__hull_city,295,14,0,0,0,0,0.0,2026-12-05T15:00:00Z
 cody_gakpo__liverpool,367,1,90,1,1,0,0.3,2026-08-23T15:30:00Z
 cody_gakpo__liverpool,367,2,70,1,0,0,0.0,2026-08-29T11:30:00Z
 cody_gakpo__liverpool,367,3,90,1,0,0,0.06,2026-09-04T19:00:00Z
@@ -2477,6 +2668,7 @@ cody_gakpo__liverpool,367,10,75,1,0,0,0.0,2026-11-08T14:00:00Z
 cody_gakpo__liverpool,367,11,0,0,0,0,0.0,2026-11-22T16:30:00Z
 cody_gakpo__liverpool,367,12,0,0,0,0,0.0,2026-11-29T12:00:00Z
 cody_gakpo__liverpool,367,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+cody_gakpo__liverpool,367,14,0,0,0,0,0.0,2026-12-05T12:30:00Z
 thierno_barry__everton,249,1,78,1,1,0,0.45,2026-08-22T14:00:00Z
 thierno_barry__everton,249,2,69,1,0,0,1.48,2026-08-29T14:00:00Z
 thierno_barry__everton,249,3,90,1,0,0,0.38,2026-09-06T13:00:00Z
@@ -2490,6 +2682,7 @@ thierno_barry__everton,249,10,90,1,2,0,0.92,2026-11-06T20:00:00Z
 thierno_barry__everton,249,11,68,1,0,0,0.12,2026-11-23T20:00:00Z
 thierno_barry__everton,249,12,90,1,0,0,0.16,2026-11-29T12:00:00Z
 thierno_barry__everton,249,13,81,1,0,0,0.86,2026-12-02T20:15:00Z
+thierno_barry__everton,249,14,90,1,1,0,0.81,2026-12-06T14:00:00Z
 eddie_nketiah__crystal_palace,224,1,55,1,0,0,0.6,2026-08-22T14:00:00Z
 eddie_nketiah__crystal_palace,224,2,67,1,0,0,0.36,2026-08-28T19:00:00Z
 eddie_nketiah__crystal_palace,224,3,45,1,0,0,0.14,2026-09-05T14:00:00Z
@@ -2503,6 +2696,7 @@ eddie_nketiah__crystal_palace,224,10,18,0,1,0,1.02,2026-11-08T14:00:00Z
 eddie_nketiah__crystal_palace,224,11,11,0,0,0,0.0,2026-11-21T15:00:00Z
 eddie_nketiah__crystal_palace,224,12,18,0,0,0,0.0,2026-11-29T14:05:00Z
 eddie_nketiah__crystal_palace,224,13,0,0,0,0,0.0,2026-12-02T19:30:00Z
+eddie_nketiah__crystal_palace,224,14,0,0,0,0,0.0,2026-12-05T15:00:00Z
 mathys_tel__tottenham,514,1,90,1,0,0,0.06,2026-08-22T16:30:00Z
 mathys_tel__tottenham,514,2,67,1,0,0,0.14,2026-08-29T16:30:00Z
 mathys_tel__tottenham,514,3,73,1,0,0,0.0,2026-09-05T14:00:00Z
@@ -2516,6 +2710,7 @@ mathys_tel__tottenham,514,10,42,1,0,0,0.0,2026-11-07T12:30:00Z
 mathys_tel__tottenham,514,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 mathys_tel__tottenham,514,12,0,0,0,0,0.0,2026-11-29T14:05:00Z
 mathys_tel__tottenham,514,13,0,0,0,0,0.0,2026-12-03T20:00:00Z
+mathys_tel__tottenham,514,14,0,0,0,0,0.0,2026-12-06T16:30:00Z
 ellis_simms__coventry_city,195,1,69,1,0,0,0.0,2026-08-21T19:00:00Z
 ellis_simms__coventry_city,195,2,0,0,0,0,0.0,2026-08-29T14:00:00Z
 ellis_simms__coventry_city,195,3,19,0,0,0,0.3,2026-09-05T14:00:00Z
@@ -2529,3 +2724,4 @@ ellis_simms__coventry_city,195,10,0,0,0,0,0.0,2026-11-06T20:00:00Z
 ellis_simms__coventry_city,195,11,0,0,0,0,0.0,2026-11-21T15:00:00Z
 ellis_simms__coventry_city,195,12,27,0,0,0,0.0,2026-11-28T15:00:00Z
 ellis_simms__coventry_city,195,13,0,0,0,0,0.0,2026-12-01T20:00:00Z
+ellis_simms__coventry_city,195,14,0,0,0,0,0.0,2026-12-05T16:35:00Z

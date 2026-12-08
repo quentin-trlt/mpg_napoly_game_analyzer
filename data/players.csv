@@ -1,197 +1,197 @@
 team_id,joueur,club,poste_groupe,cote,enchere,flag_point_interrogation,player_key,nom_data,note_moy_reelle,buts_reels_saison,poste,pct_titularisations,passes_decisives_saison,mpg_player_id,cartons_jaunes,cartons_rouges,matchs_club,matchs_joues,matchs_titulaire,points_mpg_moy,statut_performance
-0,Caoimhín Kelleher,Brentford,G,17.0,20.0,0,caoimhin_kelleher__brentford,C. Kelleher,6.0,0,G,100.0,0,mpg_championship_player_200720,0,0,13,13,13,6.03,ok
-0,Alex Cairns,Leeds,G,3.0,3.0,0,alex_cairns__leeds,A. Cairns,,0,G,0.0,0,mpg_championship_player_97846,0,0,13,0,0,,ok
-0,Maxim De Cuyper,Brighton,D,19.0,30.0,0,maxim_de_cuyper__brighton,M. De Cuyper,5.9,2,DL,100.0,3,mpg_championship_player_465730,4,0,13,13,13,5.59,ok
-0,Lewis Hall,Newcastle,D,12.0,27.0,0,lewis_hall__newcastle,L. Hall,4.8,1,DL,100.0,1,mpg_championship_player_487838,2,0,13,13,13,5.62,ok
-0,Marc Guéhi,Man. City,D,17.0,24.0,0,marc_guehi__man_city,M. Guéhi,5.3,1,DC,92.0,1,mpg_championship_player_209036,2,0,13,12,12,5.92,ok
-0,Ryan Giles,Hull City,D,12.0,14.0,0,ryan_giles__hull_city,R. Giles,5.0,0,DL,62.0,1,mpg_championship_player_232351,1,0,13,13,8,4.85,ok
-0,Jannik Schuster,Brentford,D,7.0,5.0,0,jannik_schuster__brentford,J. Schuster,6.0,0,DC,23.0,1,mpg_championship_player_513086,0,0,13,4,3,6.03,ok
-0,Conor Bradley,Liverpool,D,1.0,1.0,0,conor_bradley__liverpool,C. Bradley,,0,DL,0.0,,mpg_championship_player_492777,,,13,,,,blesse
-0,Bruno Fernandes,Man. United,M,27.0,100.0,0,bruno_fernandes__man_united,Bruno Fernandes,5.6,4,MO,92.0,2,mpg_championship_player_141746,3,0,13,12,12,5.49,ok
-0,Pascal Groß,Brighton,M,24.0,46.0,0,pascal_gro__brighton,P. Groß,5.8,4,MO,100.0,4,mpg_championship_player_60307,4,0,13,13,13,5.64,ok
-0,Marcus Tavernier,Bournemouth,M,27.0,36.0,0,marcus_tavernier__bournemouth,M. Tavernier,6.2,6,MO,92.0,1,mpg_championship_player_201658,4,0,13,13,12,5.77,ok
-0,John McGinn,Aston Villa,M,14.0,22.0,0,john_mcginn__aston_villa,J. McGinn,5.6,2,MO,85.0,4,mpg_championship_player_122806,3,0,13,13,11,5.39,ok
-0,Joe Willock,Newcastle,M,10.0,14.0,0,joe_willock__newcastle,J. Willock,5.4,2,MO,77.0,1,mpg_championship_player_200089,0,0,13,13,10,5.07,ok
-0,Matt O'Riley,Brighton,M,1.0,1.0,0,matt_o_riley__brighton,M. O'Riley,5.0,0,MD,0.0,0,mpg_championship_player_219249,0,0,13,2,0,4.38,ok
-0,Bryan Mbeumo,Man. United,A,23.0,69.0,0,bryan_mbeumo__man_united,B. Mbeumo,5.3,4,A,85.0,1,mpg_championship_player_446008,2,0,13,13,11,5.18,ok
-0,Anthony Elanga,Newcastle,A,9.0,48.0,0,anthony_elanga__newcastle,A. Elanga,5.4,2,A,46.0,1,mpg_championship_player_449434,2,0,13,9,6,4.97,ok
-0,Kevin Schade,Brentford,A,16.0,37.0,0,kevin_schade__brentford,K. Schade,5.4,4,A,77.0,0,mpg_championship_player_513418,2,0,13,13,10,5.11,ok
-0,Hugo Ekitiké,Liverpool,A,1.0,2.0,0,hugo_ekitike__liverpool,H. Ekitiké,,0,A,0.0,,mpg_championship_player_510663,,,13,,,,blesse
-0,Brian Madjo,Aston Villa,A,4.0,1.0,0,brian_madjo__aston_villa,B. Madjo,4.8,1,A,0.0,0,mpg_championship_player_690838,1,0,13,5,0,4.54,ok
-1,Matz Sels,Nottingham Forest,G,13.0,25.0,0,matz_sels__nottingham_forest,M. Sels,5.0,0,G,100.0,0,mpg_championship_player_85633,0,0,13,13,13,5.31,ok
-1,John Victor,Nottingham Forest,G,7.0,10.0,0,john_victor__nottingham_forest,John Victor,,0,G,0.0,0,mpg_championship_player_221389,0,0,13,0,0,,ok
-1,Ezri Konsa,Arsenal,D,15.0,32.0,0,ezri_konsa__arsenal,E. Konsa,5.7,1,DC,77.0,0,mpg_championship_player_199798,0,0,13,11,10,5.89,ok
-1,James Tarkowski,Everton,D,17.0,28.0,0,james_tarkowski__everton,J. Tarkowski,5.5,1,DC,85.0,1,mpg_championship_player_17761,2,1,13,11,11,5.44,ok
-1,Riccardo Calafiori,Arsenal,D,16.0,24.0,0,riccardo_calafiori__arsenal,R. Calafiori,5.3,1,DL,85.0,2,mpg_championship_player_466075,1,0,13,12,11,5.54,blesse
-1,Nathan Collins,Brentford,D,11.0,24.0,0,nathan_collins__brentford,N. Collins,5.6,0,DC,23.0,0,mpg_championship_player_432830,1,0,13,4,3,5.72,ok
-1,Jarrad Branthwaite,Everton,D,12.0,16.0,0,jarrad_branthwaite__everton,J. Branthwaite,5.3,0,DC,92.0,0,mpg_championship_player_480455,1,0,13,12,12,5.71,blesse
-1,Vitalii Mykolenko,Everton,D,12.0,16.0,0,vitalii_mykolenko__everton,V. Mykolenko,5.0,0,DL,92.0,1,mpg_championship_player_224967,4,0,13,12,12,5.56,ok
-1,Dan Ballard,Sunderland,D,6.0,10.0,0,dan_ballard__sunderland,D. Ballard,4.5,0,DC,38.0,0,mpg_championship_player_223827,2,0,13,5,5,5.15,blesse
-1,Morgan Gibbs-White,Nottingham Forest,M,21.0,41.0,0,morgan_gibbs_white__nottingham_forest,M. Gibbs-White,5.8,3,MO,92.0,4,mpg_championship_player_222531,0,0,13,12,12,5.59,ok
-1,Martin Ødegaard,Arsenal,M,18.0,28.0,0,martin_degaard__arsenal,M. Ødegaard,5.7,3,MO,100.0,1,mpg_championship_player_184029,1,0,13,13,13,5.82,ok
-1,Rayan,Bournemouth,M,16.0,28.0,0,rayan__bournemouth,Rayan,5.3,1,MO,100.0,0,mpg_championship_player_499604,0,0,13,13,13,4.56,ok
-1,Christos Tzolis,Arsenal,M,13.0,27.0,0,christos_tzolis__arsenal,C. Tzolis,5.4,0,MO,62.0,1,mpg_championship_player_439509,2,0,13,10,8,4.82,blesse
-1,Tyler Adams,Bournemouth,M,14.0,22.0,0,tyler_adams__bournemouth,T. Adams,5.3,0,MD,85.0,0,mpg_championship_player_200785,4,0,13,13,11,5.12,ok
-1,Myles Lewis-Skelly,Arsenal,M,9.0,22.0,0,myles_lewis_skelly__arsenal,M. Lewis-Skelly,5.1,0,MD,46.0,0,mpg_championship_player_499169,2,0,13,10,6,5.2,ok
-1,Alex Iwobi,Fulham,M,16.0,13.0,0,alex_iwobi__fulham,A. Iwobi,5.7,1,MO,100.0,0,mpg_championship_player_153133,1,0,13,13,13,5.36,ok
-1,Leon Goretzka,Aston Villa,M,8.0,5.0,0,leon_goretzka__aston_villa,L. Goretzka,5.1,1,MD,27.0,0,mpg_championship_player_119090,1,0,11,7,3,4.89,ok
-1,João Pedro,Chelsea,A,29.0,71.0,0,joao_pedro__chelsea,João Pedro,6.3,5,A,46.0,3,mpg_championship_player_475168,1,0,13,6,6,6.55,blesse
-1,Kai Havertz,Arsenal,A,15.0,30.0,0,kai_havertz__arsenal,K. Havertz,5.0,4,A,85.0,1,mpg_championship_player_219847,1,0,13,13,11,5.07,ok
-1,Nicolas Jackson,Aston Villa,A,17.0,18.0,0,nicolas_jackson__aston_villa,N. Jackson,5.6,6,A,86.0,1,mpg_championship_player_517052,2,0,14,12,12,5.65,ok
-1,Chuba Akpom,Ipswich Town,A,8.0,10.0,0,chuba_akpom__ipswich_town,C. Akpom,4.7,1,A,0.0,0,mpg_championship_player_147675,0,0,13,9.0,0,4.54,ok
-2,Gianluigi Donnarumma,Man. City,G,14.0,32.0,0,gianluigi_donnarumma__man_city,G. Donnarumma,5.2,0,G,100.0,0,mpg_championship_player_204936,2,0,13,13,13,5.12,ok
-2,Melker Ellborg,Sunderland,G,7.0,10.0,0,melker_ellborg__sunderland,M. Ellborg,,0,G,0.0,0,mpg_championship_player_515046,0,0,13,0,0,,ok
-2,Nico O'Reilly,Man. City,D,11.0,33.0,0,nico_o_reilly__man_city,N. O'Reilly,4.7,0,DL,38.0,0,mpg_championship_player_472769,1,0,13,11,5,4.93,ok
-2,Maxence Lacroix,Chelsea,D,9.0,30.0,0,maxence_lacroix__chelsea,M. Lacroix,5.0,0,DC,54.0,1,mpg_championship_player_437499,1,0,13,8,7,5.39,blesse
-2,Reece James,Chelsea,D,5.0,25.0,0,reece_james__chelsea,R. James,5.1,0,DL,23.0,0,mpg_championship_player_225796,1,0,13,4,3,5.29,blesse
-2,Nobel Mendy,Hull City,D,11.0,18.0,0,nobel_mendy__hull_city,N. Mendy,5.5,1,DL,77.0,0,mpg_championship_player_606930,4,0,13,10,10,5.7,blesse
-2,Malo Gusto,Chelsea,D,10.0,18.0,0,malo_gusto__chelsea,M. Gusto,5.0,0,DL,31.0,0,mpg_championship_player_482609,0,0,13,9,4,4.95,blesse
-2,Trai Hume,Sunderland,D,11.0,17.0,0,trai_hume__sunderland,T. Hume,5.3,0,DL,77.0,1,mpg_championship_player_487676,2,0,13,12,10,4.89,ok
-2,Andy Robertson,Tottenham,D,11.0,8.0,0,andy_robertson__tottenham,A. Robertson,5.3,0,DL,69.0,3,mpg_championship_player_122798,0,0,13,12,9,5.47,ok
-2,Cole Palmer,Chelsea,M,21.0,55.0,0,cole_palmer__chelsea,C. Palmer,5.8,3,MO,100.0,3,mpg_championship_player_244851,2,1,13,13,13,5.73,ok
-2,Ryan Gravenberch,Liverpool,M,10.0,26.0,0,ryan_gravenberch__liverpool,R. Gravenberch,5.0,0,MD,31.0,1,mpg_championship_player_441266,0,1,13,7,4,4.73,ok
-2,Eberechi Eze,Arsenal,M,9.0,26.0,0,eberechi_eze__arsenal,E. Eze,5.4,2,MO,31.0,0,mpg_championship_player_232413,0,0,13,10,4,4.93,ok
-2,Dango Ouattara,Brentford,M,16.0,21.0,0,dango_ouattara__brentford,D. Ouattara,5.8,2,MO,69.0,3,mpg_championship_player_533463,0,0,13,13,9,5.27,ok
-2,Martín Zubimendi,Arsenal,M,10.0,20.0,0,martin_zubimendi__arsenal,M. Zubimendi,4.8,0,MD,0.0,0,mpg_championship_player_481655,0,0,13,7,0,4.68,ok
-2,Malick Yalcouyé,Brighton,M,9.0,14.0,0,malick_yalcouye__brighton,M. Yalcouyé,5.6,2,MO,23.0,0,mpg_championship_player_611695,0,0,13,10,3,4.99,ok
-2,Pedro Neto,Chelsea,M,14.0,13.0,0,pedro_neto__chelsea,Pedro Neto,5.5,3,MO,85.0,2,mpg_championship_player_247632,4,0,13,13,11,5.54,ok
-2,Alexander Isak,Liverpool,A,27.0,57.0,0,alexander_isak__liverpool,A. Isak,5.5,7,A,92.0,0,mpg_championship_player_219168,1,0,13,12,12,5.64,ok
-2,Viktor Gyökeres,Arsenal,A,14.0,22.0,0,viktor_gyokeres__arsenal,V. Gyökeres,4.8,0,A,15.0,1,mpg_championship_player_224117,1,0,13,10,2,4.82,ok
-2,Dominic Solanke,Tottenham,A,11.0,22.0,0,dominic_solanke__tottenham,D. Solanke,5.0,2,A,54.0,1,mpg_championship_player_154566,1,0,13,12,7,4.89,ok
-2,Ibrahim Mbaye,Aston Villa,A,8.0,8.0,0,ibrahim_mbaye__aston_villa,I. Mbaye,4.7,0,A,0.0,1,mpg_championship_player_638987,0,0,11,10,0,4.61,ok
-3,Lukás Hornícek,Newcastle,G,15.0,25.0,0,lukas_hornicek__newcastle,L. Hornícek,5.6,0,G,100.0,0,mpg_championship_player_470551,1,0,13,13,13,5.6,ok
-3,Zion Suzuki,Aston Villa,G,16.0,24.0,0,zion_suzuki__aston_villa,Z. Suzuki,5.6,0,G,92.0,0,mpg_championship_player_433969,1,0,13,12,12,5.69,ok
-3,Malick Thiaw,Newcastle,D,12.0,22.0,0,malick_thiaw__newcastle,M. Thiaw,5.1,1,DC,85.0,1,mpg_championship_player_465642,1,0,13,12,11,5.4,ok
-3,Josko Gvardiol,Man. City,D,12.0,20.0,0,josko_gvardiol__man_city,J. Gvardiol,5.1,1,DC,77.0,4,mpg_championship_player_477424,2,0,13,13,10,5.85,ok
-3,Micky van de Ven,Tottenham,D,13.0,18.0,0,micky_van_de_ven__tottenham,M. van de Ven,5.4,0,DC,77.0,0,mpg_championship_player_491279,4,0,13,11,10,6.21,ok
-3,Sven Botman,Newcastle,D,8.0,17.0,0,sven_botman__newcastle,S. Botman,5.0,1,DC,54.0,0,mpg_championship_player_220237,2,0,13,8,7,5.33,ok
-3,Matty Cash,Aston Villa,D,8.0,17.0,0,matty_cash__aston_villa,M. Cash,4.7,0,DL,62.0,0,mpg_championship_player_199796,6,0,13,10,8,5.3,ok
-3,Tyrick Mitchell,Crystal Palace,D,11.0,13.0,0,tyrick_mitchell__crystal_palace,T. Mitchell,4.4,2,DL,100.0,0,mpg_championship_player_244723,0,0,13,13,13,5.11,ok
-3,Ethan Ampadu,Leeds,D,12.0,12.0,0,ethan_ampadu__leeds,E. Ampadu,5.3,0,DC,100.0,1,mpg_championship_player_199598,4,0,13,13,13,5.42,ok
-3,Dominik Szoboszlai,Liverpool,M,19.0,46.0,0,dominik_szoboszlai__liverpool,D. Szoboszlai,5.9,3,MO,77.0,1,mpg_championship_player_424876,1,0,13,11,10,5.76,blesse
-3,Jérémy Doku,Man. City,M,13.0,28.0,0,jeremy_doku__man_city,J. Doku,5.6,1,MO,54.0,2,mpg_championship_player_248875,0,0,13,9,7,5.98,ok
-3,Quinten Timber,Crystal Palace,M,9.0,25.0,0,quinten_timber__crystal_palace,Q. Timber,5.2,0,MO,64.0,2,mpg_championship_player_450063,0,0,11,9,7,4.91,blesse
-3,Enzo Le Fée,Sunderland,M,19.0,21.0,0,enzo_le_fee__sunderland,E. Le Fée,5.7,3,MO,92.0,1,mpg_championship_player_484420,1,0,13,12,12,5.16,ok
-3,Víctor Muñoz,Liverpool,M,12.0,21.0,0,victor_munoz__liverpool,V. Muñoz,5.2,3,MO,46.0,1,mpg_championship_player_551499,2,0,13,12,6,5.1,blesse
-3,Emiliano Buendía,Aston Villa,M,11.0,21.0,0,emiliano_buendia__aston_villa,E. Buendía,5.2,1,MO,62.0,1,mpg_championship_player_195546,3,0,13,11,8,5.0,ok
-3,Oscar Bobb,Fulham,M,12.0,14.0,0,oscar_bobb__fulham,O. Bobb,5.5,1,MO,85.0,1,mpg_championship_player_477555,0,0,13,11,11,5.12,ok
-3,Evanilson,Bournemouth,A,18.0,36.0,0,evanilson__bournemouth,Evanilson,6.0,6,A,100.0,5,mpg_championship_player_444102,1,0,13,13,13,5.97,ok
-3,Gonzalo García,Fulham,A,12.0,32.0,0,gonzalo_garcia__fulham,G. García,4.5,1,A,85.0,0,mpg_championship_player_551466,0,0,13,13,11,4.52,ok
-3,Yoane Wissa,Newcastle,A,8.0,31.0,0,yoane_wissa__newcastle,Y. Wissa,4.6,1,A,62.0,1,mpg_championship_player_216646,4,0,13,13,8,4.47,ok
-3,Omar Marmoush,Tottenham,A,10.0,29.0,0,omar_marmoush__tottenham,Omar Marmoush,5.0,1,A,77.0,1,mpg_championship_player_438234,0,0,13,12,10,4.97,ok
-3,Yéremy Pino,Crystal Palace,A,14.0,28.0,0,yeremy_pino__crystal_palace,Y. Pino,5.5,2,A,85.0,1,mpg_championship_player_488024,5,0,13,12,11,5.13,ok
-4,Senne Lammens,Man. United,G,14.0,33.0,0,senne_lammens__man_united,S. Lammens,4.8,0,G,100.0,0,mpg_championship_player_465247,0,0,13,13,13,4.77,ok
-4,Michael Zetterer,Leeds,G,7.0,7.0,0,michael_zetterer__leeds,M. Zetterer,,0,G,0.0,0,mpg_championship_player_155465,0,0,11,0,0,,ok
-4,Karl Darlow,Man. United,G,7.0,7.0,0,karl_darlow__man_united,K. Darlow,,0,G,0.0,0,mpg_championship_player_59735,0,0,13,0,0,,ok
-4,Keane Lewis-Potter,Brentford,D,15.0,21.0,0,keane_lewis_potter__brentford,K. Lewis-Potter,5.7,4,DL,100.0,1,mpg_championship_player_249231,0,0,13,13,13,5.6,ok
-4,Kristoffer Ajer,Brentford,D,15.0,17.0,0,kristoffer_ajer__brentford,K. Ajer,5.7,2,DC,100.0,0,mpg_championship_player_191866,3,0,13,13,13,5.8,ok
-4,Olivier Boscagli,Brighton,D,12.0,17.0,0,olivier_boscagli__brighton,O. Boscagli,5.3,0,DL,92.0,1,mpg_championship_player_204120,5,0,13,12,12,5.38,ok
-4,Thomas Meunier,Sunderland,D,11.0,16.0,0,thomas_meunier__sunderland,T. Meunier,5.0,0,DL,69.0,1,mpg_championship_player_93605,1,1,13,10,9,4.65,ok
-4,Luka Vuskovic,Brighton,D,14.0,11.0,0,luka_vuskovic__brighton,L. Vuskovic,5.4,1,DC,100.0,0,mpg_championship_player_610799,2,0,13,13,13,6.0,ok
-4,Antonee Robinson,Fulham,D,8.0,9.0,0,antonee_robinson__fulham,A. Robinson,4.8,0,DL,77.0,1,mpg_championship_player_169528,1,0,13,12,10,5.2,ok
-4,Harvey Barnes,Newcastle,M,17.0,32.0,0,harvey_barnes__newcastle,H. Barnes,5.8,6,MO,100.0,2,mpg_championship_player_201666,1,0,13,13,13,5.43,ok
-4,Justin Kluivert,Bournemouth,M,12.0,32.0,0,justin_kluivert__bournemouth,J. Kluivert,5.6,3,MO,62.0,2,mpg_championship_player_222683,1,1,13,10,8,5.56,ok
-4,Matheus Cunha,Man. United,M,18.0,23.0,0,matheus_cunha__man_united,Matheus Cunha,5.2,1,MO,69.0,2,mpg_championship_player_430871,0,0,13,13,9,5.24,ok
-4,Daichi Kamada,Crystal Palace,M,9.0,22.0,0,daichi_kamada__crystal_palace,D. Kamada,5.0,1,MO,100.0,3,mpg_championship_player_209400,2,0,13,13,13,4.99,ok
-4,Kobbie Mainoo,Man. United,M,14.0,17.0,0,kobbie_mainoo__man_united,K. Mainoo,5.4,0,MD,69.0,1,mpg_championship_player_516895,1,0,13,11,9,5.63,blesse
-4,Youri Tielemans,Man. United,M,14.0,17.0,0,youri_tielemans__man_united,Y. Tielemans,5.2,1,MD,92.0,1,mpg_championship_player_166989,1,0,13,12,12,5.36,ok
-4,Erling Haaland,Man. City,A,43.0,127.0,0,erling_haaland__man_city,E. Haaland,6.1,11,A,100.0,0,mpg_championship_player_223094,0,0,13,13,13,5.97,ok
-4,Dominic Calvert-Lewin,Leeds,A,24.0,37.0,0,dominic_calvert_lewin__leeds,D. Calvert-Lewin,5.1,6,A,100.0,1,mpg_championship_player_177815,3,0,13,13,13,5.05,ok
-4,Charalampos Kostoulas,Brighton,A,13.0,32.0,0,charalampos_kostoulas__brighton,C. Kostoulas,5.3,3,A,77.0,2,mpg_championship_player_647850,2,0,13,13,10,5.36,ok
-4,Tyrique George,Everton,A,12.0,23.0,0,tyrique_george__everton,T. George,5.3,1,A,62.0,0,mpg_championship_player_550615,1,0,13,13,8,4.8,ok
-5,Jordan Pickford,Everton,G,15.0,41.0,0,jordan_pickford__everton,J. Pickford,5.3,0,G,100.0,0,mpg_championship_player_111234,0,0,13,13,13,5.41,ok
-5,Gerónimo Rulli,Man. City,G,7.0,9.0,0,geronimo_rulli__man_city,G. Rulli,,0,G,0.0,0,mpg_championship_player_106921,0,0,13,0,0,,ok
-5,Harry Maguire,Man. United,D,9.0,47.0,0,harry_maguire__man_united,H. Maguire,4.7,0,DC,85.0,0,mpg_championship_player_95658,5,0,13,12,11,5.09,ok
-5,Virgil van Dijk,Liverpool,D,19.0,38.0,0,virgil_van_dijk__liverpool,V. van Dijk,5.7,0,DC,100.0,0,mpg_championship_player_97032,3,0,13,13,13,6.25,ok
-5,Tarik Muharemovic,Leeds,D,14.0,13.0,0,tarik_muharemovic__leeds,T. Muharemovic,5.6,0,DC,100.0,2,mpg_championship_player_522047,1,0,13,13,13,6.03,ok
-5,Jaka Bijol,Leeds,D,8.0,13.0,0,jaka_bijol__leeds,J. Bijol,5.7,0,DC,23.0,0,mpg_championship_player_434752,0,0,13,5,3,5.29,ok
-5,Lewis Dunk,Brighton,D,14.0,10.0,0,lewis_dunk__brighton,L. Dunk,5.3,1,DC,69.0,0,mpg_championship_player_83299,2,0,13,10,9,6.01,ok
-5,Joachim Andersen,Fulham,D,5.0,8.0,0,joachim_andersen__fulham,J. Andersen,4.5,0,DC,15.0,0,mpg_championship_player_174874,1,0,13,3,2,5.15,ok
-5,Declan Rice,Arsenal,M,23.0,52.0,1,declan_rice__arsenal,D. Rice,5.6,0,MD,85.0,5,mpg_championship_player_204480,2,0,13,12,11,5.86,incertain
-5,Phil Foden,Man. City,M,17.0,41.0,0,phil_foden__man_city,P. Foden,5.4,1,MO,38.0,2,mpg_championship_player_209244,1,1,13,10,5,5.02,ok
-5,Jacob Ramsey,Newcastle,M,11.0,37.0,0,jacob_ramsey__newcastle,J. Ramsey,5.2,1,MO,15.0,0,mpg_championship_player_232653,3,1,13,8,2,4.93,ok
-5,Iliman Ndiaye,Man. City,M,14.0,22.0,0,iliman_ndiaye__man_city,I. Ndiaye,5.6,0,MO,92.0,4,mpg_championship_player_440993,1,0,13,13,12,5.72,ok
-5,Harry Wilson,Leeds,M,11.0,18.0,0,harry_wilson__leeds,H. Wilson,4.7,0,MO,23.0,1,mpg_championship_player_153682,1,0,13,11,3,4.56,ok
-5,Mathias Jensen,Brentford,M,8.0,15.0,0,mathias_jensen__brentford,M. Jensen,5.4,0,MD,31.0,1,mpg_championship_player_207283,0,0,13,9,4,5.27,ok
-5,Marcus Rashford,Man. United,A,8.0,45.0,0,marcus_rashford__man_united,M. Rashford,5.1,0,A,31.0,0,mpg_championship_player_176297,0,0,13,6,4,4.72,blesse
-5,Richarlison,Tottenham,A,1.0,45.0,0,richarlison__tottenham,Richarlison,3.0,0,A,8.0,0,mpg_championship_player_212319,0,0,13,1,1,3.77,ok
-5,Malick Fofana,Sunderland,A,8.0,26.0,0,malick_fofana__sunderland,M. Fofana,4.4,0,A,0.0,0,mpg_championship_player_549940,0,0,11,6,0,4.42,ok
-5,Benjamin Sesko,Man. United,A,7.0,20.0,0,benjamin_sesko__man_united,B. Sesko,4.9,1,A,0.0,0,mpg_championship_player_485711,0,0,13,4,0,4.54,blesse
-6,David Raya,Arsenal,G,17.0,41.0,0,david_raya__arsenal,D. Raya,5.6,0,G,100.0,0,mpg_championship_player_154561,1,0,13,13,13,5.87,ok
-6,Kepa Arrizabalaga,Arsenal,G,7.0,9.0,0,kepa_arrizabalaga__arsenal,K. Arrizabalaga,5.0,0,G,0.0,0,mpg_championship_player_109745,0,0,13,1,0,5.18,ok
-6,Mark Travers,Everton,G,7.0,8.0,0,mark_travers__everton,M. Travers,,0,G,0.0,0,mpg_championship_player_229600,0,0,13,0,0,,ok
-6,James Justin,Leeds,D,14.0,49.0,0,james_justin__leeds,J. Justin,5.6,1,DL,100.0,1,mpg_championship_player_220627,1,0,13,13,13,5.29,ok
-6,Daniel Muñoz,Nottingham Forest,D,11.0,19.0,0,daniel_munoz__nottingham_forest,D. Muñoz,4.8,0,DL,77.0,2,mpg_championship_player_247348,2,0,13,12,10,5.35,ok
-6,Cristhian Mosquera,Arsenal,D,7.0,17.0,0,cristhian_mosquera__arsenal,C. Mosquera,5.5,0,DC,15.0,0,mpg_championship_player_500040,0,0,13,2,2,5.89,ok
-6,Adrien Truffert,Bournemouth,D,12.0,16.0,0,adrien_truffert__bournemouth,A. Truffert,4.9,0,DL,100.0,1,mpg_championship_player_494521,4,0,13,13,13,5.36,ok
-6,John Egan,Hull City,D,11.0,8.0,0,john_egan__hull_city,J. Egan,5.3,0,DC,85.0,0,mpg_championship_player_108416,2,0,13,11,11,5.37,ok
-6,Jacob Greaves,Ipswich Town,D,7.0,8.0,0,jacob_greaves__ipswich_town,J. Greaves,4.3,0,DC,38.0,0,mpg_championship_player_449429,2,0,13,6,5,4.48,ok
-6,Yasin Ayari,Brighton,M,16.0,51.0,0,yasin_ayari__brighton,Y. Ayari,5.9,3,MO,85.0,0,mpg_championship_player_509416,1,0,13,12,11,5.27,ok
-6,James Garner,Everton,M,14.0,51.0,0,james_garner__everton,J. Garner,5.3,0,MD,92.0,0,mpg_championship_player_232928,4,0,13,13,12,5.33,ok
-6,Granit Xhaka,Sunderland,M,12.0,51.0,0,granit_xhaka__sunderland,G. Xhaka,5.3,0,MD,77.0,0,mpg_championship_player_84450,2,0,13,10,10,5.28,ok
-6,Nilson Angulo,Sunderland,M,8.0,18.0,0,nilson_angulo__sunderland,N. Angulo,4.9,1,MO,62.0,1,mpg_championship_player_536661,3,0,13,12,8,4.32,ok
-6,Mamadou Sangaré,Brentford,M,11.0,13.0,0,mamadou_sangare__brentford,M. Sangaré,5.4,0,MD,69.0,1,mpg_championship_player_513545,2,0,13,13,9,5.17,ok
-6,Josh King,Fulham,M,14.0,10.0,0,josh_king__fulham,J. King,5.5,2,MO,100.0,1,mpg_championship_player_577725,3,0,13,13,13,5.12,ok
-6,Florentino,Ipswich Town,M,8.0,5.0,0,florentino__ipswich_town,Florentino,4.8,1,MD,38.0,0,mpg_championship_player_216055,0,0,13,10,5,4.77,ok
-6,Noah Okafor,Leeds,A,16.0,51.0,0,noah_okafor__leeds,N. Okafor,5.3,4,A,69.0,0,mpg_championship_player_435997,1,0,13,12,9,5.21,ok
-6,Igor Thiago,Brentford,A,20.0,40.0,0,igor_thiago__brentford,Igor Thiago,4.8,2,A,77.0,2,mpg_championship_player_502500,4,1,13,10,10,4.98,ok
-6,Brian Brobbey,Sunderland,A,13.0,13.0,0,brian_brobbey__sunderland,B. Brobbey,5.0,3,A,62.0,0,mpg_championship_player_441264,2,0,13,8,8,4.96,ok
-6,Emersonn,Ipswich Town,A,11.0,11.0,0,emersonn__ipswich_town,Emersonn,4.7,3,A,92.0,1,mpg_championship_player_543968,1,0,13,13,12,4.72,ok
-6,Matias Fernandez-Pardo,Newcastle,A,8.0,11.0,0,matias_fernandez_pardo__newcastle,M. Fernandez-Pardo,4.5,0,A,36.0,0,mpg_championship_player_613221,0,0,11,6,4,4.34,ok
-7,James Trafford,Leeds,G,18.0,31.0,0,james_trafford__leeds,J. Trafford,5.8,0,G,100.0,0,mpg_championship_player_432720,0,0,13,13,13,5.84,ok
-7,Emiliano Martínez,Chelsea,G,13.0,15.0,0,emiliano_martinez__chelsea,E. Martínez,5.2,0,G,64.0,0,mpg_championship_player_98980,0,0,14,9,9,5.08,blesse
-7,Jan Paul van Hecke,Tottenham,D,17.0,32.0,0,jan_paul_van_hecke__tottenham,J. van Hecke,5.5,2,DC,100.0,0,mpg_championship_player_469142,3,0,13,13,13,6.3,ok
-7,Leif Davis,Ipswich Town,D,12.0,23.0,0,leif_davis__ipswich_town,L. Davis,4.8,3,DL,100.0,1,mpg_championship_player_455084,2,0,13,13,13,5.24,ok
-7,Jayden Bogle,Leeds,D,12.0,21.0,0,jayden_bogle__leeds,J. Bogle,5.1,1,DL,92.0,0,mpg_championship_player_226182,5,0,13,12,12,5.24,ok
-7,Matteo Ruggeri,Aston Villa,D,7.0,16.0,0,matteo_ruggeri__aston_villa,M. Ruggeri,5.1,0,DL,15.0,0,mpg_championship_player_487992,0,0,13,4,2,5.2,blesse
-7,Nordi Mukiele,Sunderland,D,10.0,13.0,0,nordi_mukiele__sunderland,N. Mukiele,5.3,0,DL,85.0,0,mpg_championship_player_200834,1,0,13,11,11,5.52,ok
-7,Ben Chilwell,Crystal Palace,D,3.0,9.0,0,ben_chilwell__crystal_palace,B. Chilwell,5.3,1,DL,0.0,0,mpg_championship_player_172850,1,0,11,3,0,5.06,ok
-7,Antoine Semenyo,Man. City,M,18.0,66.0,0,antoine_semenyo__man_city,A. Semenyo,5.8,2,MO,46.0,3,mpg_championship_player_437730,0,0,13,8,6,5.93,blesse
-7,Morgan Rogers,Chelsea,M,26.0,56.0,0,morgan_rogers__chelsea,M. Rogers,5.7,5,MO,100.0,2,mpg_championship_player_244850,3,0,13,13,13,5.42,ok
-7,Alexis Mac Allister,Liverpool,M,15.0,41.0,0,alexis_mac_allister__liverpool,A. Mac Allister,5.4,1,MO,77.0,0,mpg_championship_player_243016,4,0,13,13,10,5.44,ok
-7,Enzo Fernández,Man. City,M,21.0,31.0,0,enzo_fernandez__man_city,E. Fernández,5.3,3,MD,69.0,0,mpg_championship_player_448047,2,0,13,12,9,5.21,ok
-7,Fabio Fábio Carvalho,Brentford,M,1.0,5.0,0,fabio_fabio_carvalho__brentford,F. Fábio Carvalho,5.9,2,MO,0.0,1,mpg_championship_player_244858,2,0,13,4,0,5.52,blesse
-7,Sávio,Tottenham,M,3.0,4.0,0,savio__tottenham,Sávio,5.6,0,MO,31.0,0,mpg_championship_player_510281,0,0,13,5,4,4.92,blesse
-7,Jørgen Strand Larsen,Crystal Palace,A,10.0,43.0,0,j_rgen_strand_larsen__crystal_palace,J. Strand Larsen,5.0,3,A,62.0,1,mpg_championship_player_247412,1,0,13,11,8,4.87,blesse
-7,Liam Delap,Nottingham Forest,A,13.0,42.0,0,liam_delap__nottingham_forest,L. Delap,4.6,3,A,85.0,0,mpg_championship_player_463034,5,0,13,12,11,4.79,ok
-7,Igor Jesus,Nottingham Forest,A,8.0,36.0,0,igor_jesus__nottingham_forest,Igor Jesus,4.9,2,A,31.0,0,mpg_championship_player_482973,2,0,13,9,4,4.89,blesse
-7,Junior Kroupi,Bournemouth,A,9.0,16.0,0,junior_kroupi__bournemouth,J. Kroupi,4.7,0,A,15.0,1,mpg_championship_player_560262,1,0,13,6,2,4.35,ok
-8,Alisson Becker,Liverpool,G,16.0,37.0,0,alisson_becker__liverpool,Alisson Becker,5.4,0,G,100.0,0,mpg_championship_player_116535,1,0,13,13,13,5.37,ok
-8,Bart Verbruggen,Brighton,G,18.0,14.0,0,bart_verbruggen__brighton,B. Verbruggen,5.9,0,G,100.0,0,mpg_championship_player_489639,0,0,13,13,13,5.78,ok
-8,Luke Shaw,Man. United,D,5.0,31.0,0,luke_shaw__man_united,L. Shaw,4.8,1,DL,46.0,1,mpg_championship_player_106760,2,0,13,7,6,5.57,blesse
-8,Gabriel Magalhães,Arsenal,D,23.0,28.0,0,gabriel_magalhaes__arsenal,Gabriel Magalhães,5.5,1,DC,100.0,0,mpg_championship_player_226597,2,0,13,13,13,5.87,ok
-8,Semi Ajayi,Hull City,D,13.0,27.0,0,semi_ajayi__hull_city,S. Ajayi,5.2,1,DC,100.0,0,mpg_championship_player_146426,2,0,13,13,13,5.25,ok
-8,Ferdi Kadıoğlu,Brighton,D,12.0,12.0,0,ferdi_kadioglu__brighton,F. Kadıoğlu,5.3,0,DL,69.0,0,mpg_championship_player_231416,1,0,13,10,9,5.3,blesse
-8,Ainsley Maitland-Niles,Everton,D,9.0,8.0,0,ainsley_maitland_niles__everton,A. Maitland-Niles,5.2,1,DL,45.0,1,mpg_championship_player_154043,0,0,11,6,5,5.18,ok
-8,William Saliba,Arsenal,D,1.0,5.0,0,william_saliba__arsenal,W. Saliba,5.5,0,DC,8.0,0,mpg_championship_player_462424,1,0,13,1,1,5.05,blesse
-8,Florian Wirtz,Liverpool,M,17.0,41.0,0,florian_wirtz__liverpool,F. Wirtz,6.1,3,MO,100.0,5,mpg_championship_player_494595,1,0,13,13,13,6.33,ok
-8,Kiernan Dewsbury-Hall,Everton,M,22.0,39.0,0,kiernan_dewsbury_hall__everton,K. Dewsbury-Hall,5.8,3,MO,100.0,1,mpg_championship_player_215413,2,0,13,13,13,5.57,ok
-8,Alex Scott,Bournemouth,M,10.0,34.0,0,alex_scott__bournemouth,A. Scott,5.8,1,MD,46.0,1,mpg_championship_player_503139,2,0,13,8,6,5.69,blesse
-8,Bruno Guimarães,Arsenal,M,17.0,32.0,0,bruno_guimaraes__arsenal,Bruno Guimarães,5.4,2,MD,54.0,0,mpg_championship_player_208706,2,0,13,11,7,5.36,ok
-8,Johan Manzambi,Aston Villa,M,13.0,29.0,0,johan_manzambi__aston_villa,J. Manzambi,6.3,2,MO,69.0,4,mpg_championship_player_614071,1,0,13,10,9,6.05,ok
-8,Jack Hinshelwood,Brighton,M,13.0,19.0,0,jack_hinshelwood__brighton,J. Hinshelwood,5.5,3,MO,15.0,0,mpg_championship_player_532529,0,0,13,7,2,4.97,ok
-8,William Osula,Newcastle,A,11.0,40.0,0,william_osula__newcastle,W. Osula,4.8,1,A,54.0,2,mpg_championship_player_538207,2,0,13,9,7,4.78,ok
-8,Jean-Philippe Mateta,Crystal Palace,A,8.0,37.0,0,jean_philippe_mateta__crystal_palace,J. Mateta,4.2,1,A,31.0,0,mpg_championship_player_231747,0,1,13,5,4,3.92,ok
-8,Arnaud Kalimuendo,Nottingham Forest,A,4.0,36.0,0,arnaud_kalimuendo__nottingham_forest,A. Kalimuendo,4.4,0,A,0.0,0,mpg_championship_player_465680,0,0,13,5,0,4.12,ok
-8,Bradley Barcola,Liverpool,A,16.0,31.0,0,bradley_barcola__liverpool,B. Barcola,5.5,1,A,82.0,4,mpg_championship_player_482616,4,0,11,11,9,5.25,ok
-9,Walter Benítez,Crystal Palace,G,7.0,20.0,0,walter_benitez__crystal_palace,W. Benítez,4.7,0,G,38.0,0,mpg_championship_player_121709,0,0,13,5,5,4.8,ok
-9,Konstantinos Tzolakis,Hull City,G,17.0,16.0,0,konstantinos_tzolakis__hull_city,K. Tzolakis,6.0,0,G,100.0,0,mpg_championship_player_473284,1,0,13,13,13,5.93,ok
-9,Jérémy Jacquet,Liverpool,D,14.0,27.0,0,jeremy_jacquet__liverpool,J. Jacquet,5.4,0,DC,100.0,0,mpg_championship_player_606702,2,0,13,13,13,5.69,ok
-9,Neco Williams,Nottingham Forest,D,14.0,27.0,0,neco_williams__nottingham_forest,N. Williams,4.9,1,DL,100.0,0,mpg_championship_player_215136,1,0,13,13,13,5.3,blesse
-9,Michael Kayode,Brentford,D,12.0,27.0,0,michael_kayode__brentford,M. Kayode,5.2,1,DL,92.0,1,mpg_championship_player_607464,2,0,13,13,12,5.45,ok
-9,Ben White,Arsenal,D,9.0,22.0,0,ben_white__arsenal,B. White,5.8,0,DC,62.0,3,mpg_championship_player_198869,0,0,13,8,8,6.09,ok
-9,Rúben Dias,Man. City,D,14.0,17.0,0,ruben_dias__man_city,Rúben Dias,4.8,0,DC,85.0,0,mpg_championship_player_171314,0,0,13,11,11,5.62,ok
-9,Piero Hincapié,Arsenal,D,8.0,14.0,0,piero_hincapie__arsenal,P. Hincapié,4.9,0,DC,8.0,0,mpg_championship_player_448104,0,0,13,7,1,4.82,ok
-9,Ola Aina,Nottingham Forest,D,7.0,9.0,0,ola_aina__nottingham_forest,O. Aina,4.6,0,DL,46.0,0,mpg_championship_player_159506,3,0,13,7,6,4.74,ok
-9,Rayan Cherki,Man. City,M,27.0,67.0,0,rayan_cherki__man_city,R. Cherki,6.1,5,MO,54.0,2,mpg_championship_player_466052,2,0,13,10,7,6.24,ok
-9,Bukayo Saka,Arsenal,M,19.0,58.0,0,bukayo_saka__arsenal,B. Saka,6.1,3,MO,54.0,0,mpg_championship_player_223340,0,0,13,7,7,5.68,blesse
-9,Elliot Anderson,Man. City,M,15.0,38.0,0,elliot_anderson__man_city,E. Anderson,5.6,1,MD,92.0,1,mpg_championship_player_215379,2,0,13,13,12,5.93,ok
-9,Diego Gómez,Brighton,M,22.0,23.0,0,diego_gomez__brighton,D. Gómez,6.1,2,MO,100.0,2,mpg_championship_player_514254,0,0,13,13,13,5.45,ok
-9,Mohamed Belloumi,Hull City,M,19.0,22.0,0,mohamed_belloumi__hull_city,M. Belloumi,6.0,3,MO,85.0,3,mpg_championship_player_540324,1,0,13,12,11,5.53,ok
-9,Vitaly Janelt,Brentford,M,15.0,22.0,0,vitaly_janelt__brentford,V. Janelt,6.0,3,MD,92.0,0,mpg_championship_player_204580,4,1,13,12,12,5.56,ok
-9,Oliver McBurnie,Hull City,A,13.0,27.0,0,oliver_mcburnie__hull_city,O. McBurnie,5.5,6,A,100.0,3,mpg_championship_player_169432,5,0,13,13,13,5.5,ok
-9,Cody Gakpo,Liverpool,A,15.0,20.0,0,cody_gakpo__liverpool,C. Gakpo,5.8,1,A,54.0,3,mpg_championship_player_243298,0,0,13,8,7,5.51,ok
-9,Thierno Barry,Everton,A,22.0,16.0,0,thierno_barry__everton,T. Barry,5.3,6,A,100.0,2,mpg_championship_player_586309,0,0,13,13,13,5.14,ok
-9,Eddie Nketiah,Crystal Palace,A,10.0,8.0,0,eddie_nketiah__crystal_palace,E. Nketiah,4.5,1,A,23.0,1,mpg_championship_player_205533,0,0,13,11,3,4.36,ok
-9,Mathys Tel,Tottenham,A,10.0,8.0,0,mathys_tel__tottenham,M. Tel,5.0,1,A,46.0,0,mpg_championship_player_511499,0,0,13,8,6,4.95,ok
-9,Ellis Simms,Coventry City,A,8.0,7.0,0,ellis_simms__coventry_city,E. Simms,4.6,1,A,8.0,0,mpg_championship_player_218997,0,0,13,5,1,4.42,ok
+0,Caoimhín Kelleher,Brentford,G,17.0,20.0,0,caoimhin_kelleher__brentford,C. Kelleher,6.1,0,G,100.0,0,mpg_championship_player_200720,0,0,14,14,14,6.09,ok
+0,Alex Cairns,Leeds,G,3.0,3.0,0,alex_cairns__leeds,A. Cairns,,0,G,0.0,0,mpg_championship_player_97846,0,0,14,0,0,,ok
+0,Maxim De Cuyper,Brighton,D,19.0,30.0,0,maxim_de_cuyper__brighton,M. De Cuyper,5.9,2,DL,100.0,3,mpg_championship_player_465730,4,0,14,14,14,5.5,ok
+0,Lewis Hall,Newcastle,D,12.0,27.0,0,lewis_hall__newcastle,L. Hall,4.8,1,DL,100.0,1,mpg_championship_player_487838,2,0,14,14,14,5.61,ok
+0,Marc Guéhi,Man. City,D,17.0,24.0,0,marc_guehi__man_city,M. Guéhi,5.3,1,DC,93.0,1,mpg_championship_player_209036,2,0,14,13,13,5.85,ok
+0,Ryan Giles,Hull City,D,12.0,14.0,0,ryan_giles__hull_city,R. Giles,5.1,0,DL,64.0,1,mpg_championship_player_232351,1,0,14,14,9,4.89,ok
+0,Jannik Schuster,Brentford,D,7.0,5.0,0,jannik_schuster__brentford,J. Schuster,6.0,0,DC,21.0,1,mpg_championship_player_513086,0,0,14,4,3,6.03,ok
+0,Conor Bradley,Liverpool,D,1.0,1.0,0,conor_bradley__liverpool,C. Bradley,,0,DL,0.0,,mpg_championship_player_492777,,,14,,,,blesse
+0,Bruno Fernandes,Man. United,M,27.0,100.0,0,bruno_fernandes__man_united,Bruno Fernandes,5.8,5,MO,93.0,4,mpg_championship_player_141746,3,0,14,13,13,5.8,ok
+0,Pascal Groß,Brighton,M,24.0,46.0,0,pascal_gro__brighton,P. Groß,5.8,4,MO,100.0,4,mpg_championship_player_60307,4,0,14,14,14,5.61,ok
+0,Marcus Tavernier,Bournemouth,M,27.0,36.0,0,marcus_tavernier__bournemouth,M. Tavernier,6.0,6,MO,93.0,1,mpg_championship_player_201658,4,0,14,14,13,5.67,ok
+0,John McGinn,Aston Villa,M,14.0,22.0,0,john_mcginn__aston_villa,J. McGinn,5.6,2,MO,86.0,4,mpg_championship_player_122806,3,0,14,14,12,5.35,ok
+0,Joe Willock,Newcastle,M,10.0,14.0,0,joe_willock__newcastle,J. Willock,5.4,2,MO,79.0,1,mpg_championship_player_200089,0,0,14,14,11,5.07,ok
+0,Matt O'Riley,Brighton,M,1.0,1.0,0,matt_o_riley__brighton,M. O'Riley,5.0,0,MD,0.0,0,mpg_championship_player_219249,0,0,14,2,0,4.38,ok
+0,Bryan Mbeumo,Man. United,A,23.0,69.0,0,bryan_mbeumo__man_united,B. Mbeumo,5.3,4,A,86.0,1,mpg_championship_player_446008,2,0,14,14,12,5.17,ok
+0,Anthony Elanga,Newcastle,A,9.0,48.0,0,anthony_elanga__newcastle,A. Elanga,5.4,2,A,50.0,1,mpg_championship_player_449434,2,0,14,10,7,4.99,ok
+0,Kevin Schade,Brentford,A,16.0,37.0,0,kevin_schade__brentford,K. Schade,5.4,4,A,71.0,0,mpg_championship_player_513418,2,0,14,14,10,5.1,ok
+0,Hugo Ekitiké,Liverpool,A,1.0,2.0,0,hugo_ekitike__liverpool,H. Ekitiké,,0,A,0.0,,mpg_championship_player_510663,,,14,,,,blesse
+0,Brian Madjo,Aston Villa,A,4.0,1.0,0,brian_madjo__aston_villa,B. Madjo,5.0,2,A,0.0,0,mpg_championship_player_690838,1,0,14,6,0,4.85,ok
+1,Matz Sels,Nottingham Forest,G,13.0,25.0,0,matz_sels__nottingham_forest,M. Sels,5.1,0,G,100.0,0,mpg_championship_player_85633,0,0,14,14,14,5.35,ok
+1,John Victor,Nottingham Forest,G,7.0,10.0,0,john_victor__nottingham_forest,John Victor,,0,G,0.0,0,mpg_championship_player_221389,0,0,14,0,0,,ok
+1,Ezri Konsa,Arsenal,D,15.0,32.0,0,ezri_konsa__arsenal,E. Konsa,5.7,1,DC,79.0,0,mpg_championship_player_199798,1,0,14,12,11,5.96,ok
+1,James Tarkowski,Everton,D,17.0,28.0,0,james_tarkowski__everton,J. Tarkowski,5.5,1,DC,79.0,1,mpg_championship_player_17761,2,1,14,11,11,5.44,ok
+1,Riccardo Calafiori,Arsenal,D,16.0,24.0,0,riccardo_calafiori__arsenal,R. Calafiori,5.2,1,DL,86.0,2,mpg_championship_player_466075,1,0,14,13,12,5.49,ok
+1,Nathan Collins,Brentford,D,11.0,24.0,0,nathan_collins__brentford,N. Collins,5.6,0,DC,21.0,0,mpg_championship_player_432830,1,0,14,4,3,5.72,ok
+1,Jarrad Branthwaite,Everton,D,12.0,16.0,0,jarrad_branthwaite__everton,J. Branthwaite,5.3,0,DC,93.0,0,mpg_championship_player_480455,1,0,14,13,13,5.71,ok
+1,Vitalii Mykolenko,Everton,D,12.0,16.0,0,vitalii_mykolenko__everton,V. Mykolenko,5.0,0,DL,93.0,1,mpg_championship_player_224967,4,0,14,13,13,5.49,ok
+1,Dan Ballard,Sunderland,D,6.0,10.0,0,dan_ballard__sunderland,D. Ballard,4.5,0,DC,36.0,0,mpg_championship_player_223827,2,0,14,5,5,5.15,blesse
+1,Morgan Gibbs-White,Nottingham Forest,M,21.0,41.0,0,morgan_gibbs_white__nottingham_forest,M. Gibbs-White,5.8,3,MO,93.0,4,mpg_championship_player_222531,0,0,14,13,13,5.52,ok
+1,Martin Ødegaard,Arsenal,M,18.0,28.0,0,martin_degaard__arsenal,M. Ødegaard,5.6,3,MO,100.0,1,mpg_championship_player_184029,1,0,14,14,14,5.74,ok
+1,Rayan,Bournemouth,M,16.0,28.0,0,rayan__bournemouth,Rayan,5.3,1,MO,100.0,0,mpg_championship_player_499604,0,0,14,14,14,4.56,ok
+1,Christos Tzolis,Arsenal,M,13.0,27.0,0,christos_tzolis__arsenal,C. Tzolis,5.4,0,MO,57.0,1,mpg_championship_player_439509,2,0,14,10,8,4.82,ok
+1,Tyler Adams,Bournemouth,M,14.0,22.0,0,tyler_adams__bournemouth,T. Adams,5.3,0,MD,86.0,0,mpg_championship_player_200785,4,0,14,14,12,5.09,ok
+1,Myles Lewis-Skelly,Arsenal,M,9.0,22.0,0,myles_lewis_skelly__arsenal,M. Lewis-Skelly,5.0,0,MD,43.0,0,mpg_championship_player_499169,2,0,14,11,6,5.17,ok
+1,Alex Iwobi,Fulham,M,16.0,13.0,0,alex_iwobi__fulham,A. Iwobi,5.6,1,MO,93.0,0,mpg_championship_player_153133,1,0,14,14,13,5.34,ok
+1,Leon Goretzka,Aston Villa,M,8.0,5.0,0,leon_goretzka__aston_villa,L. Goretzka,5.1,1,MD,25.0,0,mpg_championship_player_119090,1,0,12,8,3,4.97,ok
+1,João Pedro,Chelsea,A,29.0,71.0,0,joao_pedro__chelsea,João Pedro,6.3,5,A,43.0,3,mpg_championship_player_475168,1,0,14,6,6,6.55,blesse
+1,Kai Havertz,Arsenal,A,15.0,30.0,0,kai_havertz__arsenal,K. Havertz,5.0,4,A,86.0,1,mpg_championship_player_219847,1,0,14,14,12,5.01,ok
+1,Nicolas Jackson,Aston Villa,A,17.0,18.0,0,nicolas_jackson__aston_villa,N. Jackson,5.5,6,A,87.0,1,mpg_championship_player_517052,2,0,15,13,13,5.51,ok
+1,Chuba Akpom,Ipswich Town,A,8.0,10.0,0,chuba_akpom__ipswich_town,C. Akpom,4.7,1,A,0.0,0,mpg_championship_player_147675,0,0,14,9.0,0,4.54,ok
+2,Gianluigi Donnarumma,Man. City,G,14.0,32.0,0,gianluigi_donnarumma__man_city,G. Donnarumma,5.2,0,G,100.0,0,mpg_championship_player_204936,2,0,14,14,14,5.17,ok
+2,Melker Ellborg,Sunderland,G,7.0,10.0,0,melker_ellborg__sunderland,M. Ellborg,,0,G,0.0,0,mpg_championship_player_515046,0,0,14,0,0,,ok
+2,Nico O'Reilly,Man. City,D,11.0,33.0,0,nico_o_reilly__man_city,N. O'Reilly,4.8,0,DL,43.0,0,mpg_championship_player_472769,1,0,14,12,6,5.02,ok
+2,Maxence Lacroix,Chelsea,D,9.0,30.0,0,maxence_lacroix__chelsea,M. Lacroix,5.0,0,DC,50.0,1,mpg_championship_player_437499,1,0,14,8,7,5.39,blesse
+2,Reece James,Chelsea,D,5.0,25.0,0,reece_james__chelsea,R. James,5.1,0,DL,21.0,0,mpg_championship_player_225796,1,0,14,4,3,5.29,blesse
+2,Nobel Mendy,Hull City,D,11.0,18.0,0,nobel_mendy__hull_city,N. Mendy,5.5,1,DL,79.0,0,mpg_championship_player_606930,4,0,14,11,11,5.77,ok
+2,Malo Gusto,Chelsea,D,10.0,18.0,0,malo_gusto__chelsea,M. Gusto,5.0,0,DL,29.0,0,mpg_championship_player_482609,0,0,14,10,4,4.99,ok
+2,Trai Hume,Sunderland,D,11.0,17.0,0,trai_hume__sunderland,T. Hume,5.4,1,DL,79.0,1,mpg_championship_player_487676,3,0,14,13,11,4.97,ok
+2,Andy Robertson,Tottenham,D,11.0,8.0,0,andy_robertson__tottenham,A. Robertson,5.4,0,DL,71.0,4,mpg_championship_player_122798,0,0,14,13,10,5.58,ok
+2,Cole Palmer,Chelsea,M,21.0,55.0,0,cole_palmer__chelsea,C. Palmer,5.8,3,MO,100.0,3,mpg_championship_player_244851,3,1,14,14,14,5.73,ok
+2,Ryan Gravenberch,Liverpool,M,10.0,26.0,0,ryan_gravenberch__liverpool,R. Gravenberch,5.0,0,MD,29.0,1,mpg_championship_player_441266,0,1,14,7,4,4.73,blesse
+2,Eberechi Eze,Arsenal,M,9.0,26.0,0,eberechi_eze__arsenal,E. Eze,5.5,2,MO,36.0,0,mpg_championship_player_232413,0,0,14,11,5,4.99,ok
+2,Dango Ouattara,Brentford,M,16.0,21.0,0,dango_ouattara__brentford,D. Ouattara,5.7,2,MO,71.0,3,mpg_championship_player_533463,0,0,14,14,10,5.19,ok
+2,Martín Zubimendi,Arsenal,M,10.0,20.0,0,martin_zubimendi__arsenal,M. Zubimendi,4.8,0,MD,0.0,0,mpg_championship_player_481655,0,0,14,7,0,4.68,ok
+2,Malick Yalcouyé,Brighton,M,9.0,14.0,0,malick_yalcouye__brighton,M. Yalcouyé,5.6,2,MO,21.0,0,mpg_championship_player_611695,0,0,14,10,3,4.99,ok
+2,Pedro Neto,Chelsea,M,14.0,13.0,0,pedro_neto__chelsea,Pedro Neto,5.6,3,MO,86.0,3,mpg_championship_player_247632,4,0,14,14,12,5.61,ok
+2,Alexander Isak,Liverpool,A,27.0,57.0,0,alexander_isak__liverpool,A. Isak,5.5,7,A,93.0,0,mpg_championship_player_219168,1,0,14,13,13,5.59,ok
+2,Viktor Gyökeres,Arsenal,A,14.0,22.0,0,viktor_gyokeres__arsenal,V. Gyökeres,4.7,0,A,14.0,1,mpg_championship_player_224117,1,0,14,11,2,4.81,ok
+2,Dominic Solanke,Tottenham,A,11.0,22.0,0,dominic_solanke__tottenham,D. Solanke,5.0,2,A,57.0,1,mpg_championship_player_154566,1,0,14,13,8,4.87,ok
+2,Ibrahim Mbaye,Aston Villa,A,8.0,8.0,0,ibrahim_mbaye__aston_villa,I. Mbaye,4.9,1,A,0.0,2,mpg_championship_player_638987,0,0,12,11,0,4.96,ok
+3,Lukás Hornícek,Newcastle,G,15.0,25.0,0,lukas_hornicek__newcastle,L. Hornícek,5.6,0,G,100.0,0,mpg_championship_player_470551,1,0,14,14,14,5.58,ok
+3,Zion Suzuki,Aston Villa,G,16.0,24.0,0,zion_suzuki__aston_villa,Z. Suzuki,5.5,0,G,93.0,0,mpg_championship_player_433969,1,0,14,13,13,5.56,ok
+3,Malick Thiaw,Newcastle,D,12.0,22.0,0,malick_thiaw__newcastle,M. Thiaw,5.2,1,DC,86.0,1,mpg_championship_player_465642,1,0,14,13,12,5.41,ok
+3,Josko Gvardiol,Man. City,D,12.0,20.0,0,josko_gvardiol__man_city,J. Gvardiol,5.1,1,DC,71.0,4,mpg_championship_player_477424,2,0,14,14,10,5.74,ok
+3,Micky van de Ven,Tottenham,D,13.0,18.0,0,micky_van_de_ven__tottenham,M. van de Ven,5.4,0,DC,79.0,0,mpg_championship_player_491279,4,0,14,12,11,6.17,ok
+3,Sven Botman,Newcastle,D,8.0,17.0,0,sven_botman__newcastle,S. Botman,5.0,1,DC,50.0,0,mpg_championship_player_220237,2,0,14,8,7,5.33,ok
+3,Matty Cash,Aston Villa,D,8.0,17.0,0,matty_cash__aston_villa,M. Cash,4.6,0,DL,64.0,0,mpg_championship_player_199796,6,0,14,11,9,5.25,suspendu
+3,Tyrick Mitchell,Crystal Palace,D,11.0,13.0,0,tyrick_mitchell__crystal_palace,T. Mitchell,4.4,2,DL,93.0,0,mpg_championship_player_244723,0,0,14,13,13,5.11,ok
+3,Ethan Ampadu,Leeds,D,12.0,12.0,0,ethan_ampadu__leeds,E. Ampadu,5.2,0,DC,100.0,1,mpg_championship_player_199598,4,0,14,14,14,5.39,ok
+3,Dominik Szoboszlai,Liverpool,M,19.0,46.0,0,dominik_szoboszlai__liverpool,D. Szoboszlai,5.8,3,MO,79.0,1,mpg_championship_player_424876,1,0,14,12,11,5.66,ok
+3,Jérémy Doku,Man. City,M,13.0,28.0,0,jeremy_doku__man_city,J. Doku,5.5,1,MO,50.0,2,mpg_championship_player_248875,0,0,14,10,7,5.77,ok
+3,Quinten Timber,Crystal Palace,M,9.0,25.0,0,quinten_timber__crystal_palace,Q. Timber,5.2,0,MO,58.0,2,mpg_championship_player_450063,0,0,12,10,7,4.77,ok
+3,Enzo Le Fée,Sunderland,M,19.0,21.0,0,enzo_le_fee__sunderland,E. Le Fée,5.7,3,MO,86.0,1,mpg_championship_player_484420,1,0,14,12,12,5.16,ok
+3,Víctor Muñoz,Liverpool,M,12.0,21.0,0,victor_munoz__liverpool,V. Muñoz,5.1,3,MO,50.0,1,mpg_championship_player_551499,3,0,14,13,7,5.06,ok
+3,Emiliano Buendía,Aston Villa,M,11.0,21.0,0,emiliano_buendia__aston_villa,E. Buendía,5.3,1,MO,64.0,1,mpg_championship_player_195546,3,0,14,12,9,5.03,ok
+3,Oscar Bobb,Fulham,M,12.0,14.0,0,oscar_bobb__fulham,O. Bobb,5.5,1,MO,79.0,1,mpg_championship_player_477555,0,0,14,11,11,5.12,ok
+3,Evanilson,Bournemouth,A,18.0,36.0,0,evanilson__bournemouth,Evanilson,5.9,6,A,100.0,5,mpg_championship_player_444102,1,0,14,14,14,5.89,ok
+3,Gonzalo García,Fulham,A,12.0,32.0,0,gonzalo_garcia__fulham,G. García,4.5,1,A,79.0,0,mpg_championship_player_551466,0,0,14,13,11,4.52,ok
+3,Yoane Wissa,Newcastle,A,8.0,31.0,0,yoane_wissa__newcastle,Y. Wissa,4.6,1,A,57.0,1,mpg_championship_player_216646,4,0,14,13,8,4.47,ok
+3,Omar Marmoush,Tottenham,A,10.0,29.0,0,omar_marmoush__tottenham,Omar Marmoush,5.0,1,A,71.0,1,mpg_championship_player_438234,0,0,14,13,10,4.91,ok
+3,Yéremy Pino,Crystal Palace,A,14.0,28.0,0,yeremy_pino__crystal_palace,Y. Pino,5.7,3,A,86.0,2,mpg_championship_player_488024,6,0,14,13,12,5.33,ok
+4,Senne Lammens,Man. United,G,14.0,33.0,0,senne_lammens__man_united,S. Lammens,4.9,0,G,100.0,0,mpg_championship_player_465247,0,0,14,14,14,4.92,ok
+4,Michael Zetterer,Leeds,G,7.0,7.0,0,michael_zetterer__leeds,M. Zetterer,,0,G,0.0,0,mpg_championship_player_155465,0,0,12,0,0,,ok
+4,Karl Darlow,Man. United,G,7.0,7.0,0,karl_darlow__man_united,K. Darlow,,0,G,0.0,0,mpg_championship_player_59735,0,0,14,0,0,,ok
+4,Keane Lewis-Potter,Brentford,D,15.0,21.0,0,keane_lewis_potter__brentford,K. Lewis-Potter,5.7,4,DL,100.0,1,mpg_championship_player_249231,0,0,14,14,14,5.57,ok
+4,Kristoffer Ajer,Brentford,D,15.0,17.0,0,kristoffer_ajer__brentford,K. Ajer,5.8,2,DC,100.0,0,mpg_championship_player_191866,3,0,14,14,14,5.82,ok
+4,Olivier Boscagli,Brighton,D,12.0,17.0,0,olivier_boscagli__brighton,O. Boscagli,5.3,0,DL,86.0,1,mpg_championship_player_204120,5,0,14,12,12,5.38,ok
+4,Thomas Meunier,Sunderland,D,11.0,16.0,0,thomas_meunier__sunderland,T. Meunier,5.0,0,DL,64.0,1,mpg_championship_player_93605,1,1,14,10,9,4.65,ok
+4,Luka Vuskovic,Brighton,D,14.0,11.0,0,luka_vuskovic__brighton,L. Vuskovic,5.5,1,DC,100.0,0,mpg_championship_player_610799,2,0,14,14,14,6.02,ok
+4,Antonee Robinson,Fulham,D,8.0,9.0,0,antonee_robinson__fulham,A. Robinson,4.8,0,DL,79.0,1,mpg_championship_player_169528,1,0,14,13,11,5.22,ok
+4,Harvey Barnes,Newcastle,M,17.0,32.0,0,harvey_barnes__newcastle,H. Barnes,5.9,6,MO,100.0,2,mpg_championship_player_201666,1,0,14,14,14,5.44,ok
+4,Justin Kluivert,Bournemouth,M,12.0,32.0,0,justin_kluivert__bournemouth,J. Kluivert,5.5,3,MO,64.0,2,mpg_championship_player_222683,1,1,14,11,9,5.41,ok
+4,Matheus Cunha,Man. United,M,18.0,23.0,0,matheus_cunha__man_united,Matheus Cunha,5.4,3,MO,71.0,2,mpg_championship_player_430871,0,0,14,14,10,5.41,ok
+4,Daichi Kamada,Crystal Palace,M,9.0,22.0,0,daichi_kamada__crystal_palace,D. Kamada,5.0,1,MO,100.0,3,mpg_championship_player_209400,2,0,14,14,14,4.97,ok
+4,Kobbie Mainoo,Man. United,M,14.0,17.0,0,kobbie_mainoo__man_united,K. Mainoo,5.4,0,MD,64.0,1,mpg_championship_player_516895,1,0,14,11,9,5.63,ok
+4,Youri Tielemans,Man. United,M,14.0,17.0,0,youri_tielemans__man_united,Y. Tielemans,5.2,1,MD,93.0,1,mpg_championship_player_166989,1,0,14,13,13,5.41,ok
+4,Erling Haaland,Man. City,A,43.0,127.0,0,erling_haaland__man_city,E. Haaland,6.1,12,A,100.0,0,mpg_championship_player_223094,0,0,14,14,14,5.93,ok
+4,Dominic Calvert-Lewin,Leeds,A,24.0,37.0,0,dominic_calvert_lewin__leeds,D. Calvert-Lewin,5.2,8,A,100.0,1,mpg_championship_player_177815,3,0,14,14,14,5.16,blesse
+4,Charalampos Kostoulas,Brighton,A,13.0,32.0,0,charalampos_kostoulas__brighton,C. Kostoulas,5.3,3,A,71.0,2,mpg_championship_player_647850,2,0,14,14,10,5.28,ok
+4,Tyrique George,Everton,A,12.0,23.0,0,tyrique_george__everton,T. George,5.3,1,A,57.0,0,mpg_championship_player_550615,1,0,14,14,8,4.76,ok
+5,Jordan Pickford,Everton,G,15.0,41.0,0,jordan_pickford__everton,J. Pickford,5.3,0,G,100.0,0,mpg_championship_player_111234,0,0,14,14,14,5.37,ok
+5,Gerónimo Rulli,Man. City,G,7.0,9.0,0,geronimo_rulli__man_city,G. Rulli,,0,G,0.0,0,mpg_championship_player_106921,0,0,14,0,0,,ok
+5,Harry Maguire,Man. United,D,9.0,47.0,0,harry_maguire__man_united,H. Maguire,4.8,0,DC,86.0,0,mpg_championship_player_95658,5,0,14,13,12,5.14,ok
+5,Virgil van Dijk,Liverpool,D,19.0,38.0,0,virgil_van_dijk__liverpool,V. van Dijk,5.6,0,DC,100.0,0,mpg_championship_player_97032,3,0,14,14,14,6.18,ok
+5,Tarik Muharemovic,Leeds,D,14.0,13.0,0,tarik_muharemovic__leeds,T. Muharemovic,5.6,0,DC,100.0,2,mpg_championship_player_522047,1,0,14,14,14,6.07,ok
+5,Jaka Bijol,Leeds,D,8.0,13.0,0,jaka_bijol__leeds,J. Bijol,5.6,0,DC,21.0,0,mpg_championship_player_434752,0,0,14,6,3,5.21,ok
+5,Lewis Dunk,Brighton,D,14.0,10.0,0,lewis_dunk__brighton,L. Dunk,5.3,1,DC,64.0,0,mpg_championship_player_83299,2,0,14,10,9,6.01,ok
+5,Joachim Andersen,Fulham,D,5.0,8.0,0,joachim_andersen__fulham,J. Andersen,4.5,0,DC,14.0,0,mpg_championship_player_174874,1,0,14,3,2,5.15,ok
+5,Declan Rice,Arsenal,M,23.0,52.0,0,declan_rice__arsenal,D. Rice,5.7,0,MD,86.0,6,mpg_championship_player_204480,2,0,14,13,12,5.96,ok
+5,Phil Foden,Man. City,M,17.0,41.0,0,phil_foden__man_city,P. Foden,5.4,1,MO,36.0,2,mpg_championship_player_209244,1,1,14,11,5,4.95,ok
+5,Jacob Ramsey,Newcastle,M,11.0,37.0,0,jacob_ramsey__newcastle,J. Ramsey,5.1,1,MO,21.0,0,mpg_championship_player_232653,3,1,14,9,3,4.95,suspendu
+5,Iliman Ndiaye,Man. City,M,14.0,22.0,0,iliman_ndiaye__man_city,I. Ndiaye,5.6,0,MO,93.0,4,mpg_championship_player_440993,1,0,14,14,13,5.67,ok
+5,Harry Wilson,Leeds,M,11.0,18.0,0,harry_wilson__leeds,H. Wilson,4.6,0,MO,21.0,1,mpg_championship_player_153682,2,0,14,12,3,4.57,ok
+5,Mathias Jensen,Brentford,M,8.0,15.0,0,mathias_jensen__brentford,M. Jensen,5.3,0,MD,29.0,1,mpg_championship_player_207283,0,0,14,10,4,5.25,ok
+5,Marcus Rashford,Man. United,A,8.0,45.0,0,marcus_rashford__man_united,M. Rashford,5.1,0,A,29.0,0,mpg_championship_player_176297,0,0,14,6,4,4.72,blesse
+5,Richarlison,Tottenham,A,1.0,45.0,0,richarlison__tottenham,Richarlison,3.0,0,A,7.0,0,mpg_championship_player_212319,0,0,14,1,1,3.77,ok
+5,Malick Fofana,Sunderland,A,8.0,26.0,0,malick_fofana__sunderland,M. Fofana,4.4,0,A,0.0,0,mpg_championship_player_549940,0,0,12,6,0,4.42,ok
+5,Benjamin Sesko,Man. United,A,7.0,20.0,0,benjamin_sesko__man_united,B. Sesko,4.9,1,A,0.0,0,mpg_championship_player_485711,0,0,14,4,0,4.54,blesse
+6,David Raya,Arsenal,G,17.0,41.0,0,david_raya__arsenal,D. Raya,5.6,0,G,100.0,0,mpg_championship_player_154561,1,0,14,14,14,5.86,ok
+6,Kepa Arrizabalaga,Arsenal,G,7.0,9.0,0,kepa_arrizabalaga__arsenal,K. Arrizabalaga,5.0,0,G,0.0,0,mpg_championship_player_109745,0,0,14,1,0,5.18,ok
+6,Mark Travers,Everton,G,7.0,8.0,0,mark_travers__everton,M. Travers,,0,G,0.0,0,mpg_championship_player_229600,0,0,14,0,0,,ok
+6,James Justin,Leeds,D,14.0,49.0,0,james_justin__leeds,J. Justin,5.5,1,DL,100.0,1,mpg_championship_player_220627,2,0,14,14,14,5.27,ok
+6,Daniel Muñoz,Nottingham Forest,D,11.0,19.0,0,daniel_munoz__nottingham_forest,D. Muñoz,4.8,0,DL,79.0,2,mpg_championship_player_247348,2,0,14,13,11,5.35,ok
+6,Cristhian Mosquera,Arsenal,D,7.0,17.0,0,cristhian_mosquera__arsenal,C. Mosquera,5.5,0,DC,14.0,0,mpg_championship_player_500040,0,0,14,2,2,5.89,ok
+6,Adrien Truffert,Bournemouth,D,12.0,16.0,0,adrien_truffert__bournemouth,A. Truffert,4.8,0,DL,100.0,1,mpg_championship_player_494521,4,0,14,14,14,5.32,ok
+6,John Egan,Hull City,D,11.0,8.0,0,john_egan__hull_city,J. Egan,5.4,0,DC,86.0,0,mpg_championship_player_108416,2,0,14,12,12,5.43,ok
+6,Jacob Greaves,Ipswich Town,D,7.0,8.0,0,jacob_greaves__ipswich_town,J. Greaves,4.3,0,DC,43.0,0,mpg_championship_player_449429,2,0,14,7,6,4.56,ok
+6,Yasin Ayari,Brighton,M,16.0,51.0,0,yasin_ayari__brighton,Y. Ayari,5.9,3,MO,86.0,0,mpg_championship_player_509416,1,0,14,13,12,5.25,ok
+6,James Garner,Everton,M,14.0,51.0,0,james_garner__everton,J. Garner,5.4,0,MD,93.0,0,mpg_championship_player_232928,4,0,14,14,13,5.34,ok
+6,Granit Xhaka,Sunderland,M,12.0,51.0,0,granit_xhaka__sunderland,G. Xhaka,5.3,0,MD,71.0,0,mpg_championship_player_84450,2,0,14,10,10,5.28,ok
+6,Nilson Angulo,Sunderland,M,8.0,18.0,0,nilson_angulo__sunderland,N. Angulo,4.8,1,MO,57.0,1,mpg_championship_player_536661,3,0,14,13,8,4.33,ok
+6,Mamadou Sangaré,Brentford,M,11.0,13.0,0,mamadou_sangare__brentford,M. Sangaré,5.4,0,MD,71.0,1,mpg_championship_player_513545,2,0,14,14,10,5.14,ok
+6,Josh King,Fulham,M,14.0,10.0,0,josh_king__fulham,J. King,5.5,2,MO,93.0,1,mpg_championship_player_577725,3,0,14,14,13,5.04,ok
+6,Florentino,Ipswich Town,M,8.0,5.0,0,florentino__ipswich_town,Florentino,4.9,2,MD,43.0,0,mpg_championship_player_216055,0,0,14,11,6,4.82,ok
+6,Noah Okafor,Leeds,A,16.0,51.0,0,noah_okafor__leeds,N. Okafor,5.3,4,A,71.0,0,mpg_championship_player_435997,1,0,14,13,10,5.14,blesse
+6,Igor Thiago,Brentford,A,20.0,40.0,0,igor_thiago__brentford,Igor Thiago,5.0,3,A,79.0,2,mpg_championship_player_502500,4,1,14,11,11,5.07,ok
+6,Brian Brobbey,Sunderland,A,13.0,13.0,0,brian_brobbey__sunderland,B. Brobbey,5.0,3,A,57.0,0,mpg_championship_player_441264,2,0,14,8,8,4.96,ok
+6,Emersonn,Ipswich Town,A,11.0,11.0,0,emersonn__ipswich_town,Emersonn,4.5,3,A,93.0,1,mpg_championship_player_543968,1,0,14,14,13,4.64,ok
+6,Matias Fernandez-Pardo,Newcastle,A,8.0,11.0,0,matias_fernandez_pardo__newcastle,M. Fernandez-Pardo,4.5,0,A,33.0,0,mpg_championship_player_613221,0,0,12,7,4,4.39,ok
+7,James Trafford,Leeds,G,18.0,31.0,0,james_trafford__leeds,J. Trafford,5.8,0,G,100.0,0,mpg_championship_player_432720,0,0,14,14,14,5.77,ok
+7,Emiliano Martínez,Chelsea,G,13.0,15.0,0,emiliano_martinez__chelsea,E. Martínez,5.3,0,G,67.0,0,mpg_championship_player_98980,1,0,15,10,10,5.18,blesse
+7,Jan Paul van Hecke,Tottenham,D,17.0,32.0,0,jan_paul_van_hecke__tottenham,J. van Hecke,5.5,2,DC,100.0,0,mpg_championship_player_469142,3,0,14,14,14,6.23,ok
+7,Leif Davis,Ipswich Town,D,12.0,23.0,0,leif_davis__ipswich_town,L. Davis,4.8,3,DL,100.0,1,mpg_championship_player_455084,2,0,14,14,14,5.21,ok
+7,Jayden Bogle,Leeds,D,12.0,21.0,0,jayden_bogle__leeds,J. Bogle,5.1,1,DL,93.0,0,mpg_championship_player_226182,5,0,14,13,13,5.26,ok
+7,Matteo Ruggeri,Aston Villa,D,7.0,16.0,0,matteo_ruggeri__aston_villa,M. Ruggeri,5.1,0,DL,14.0,0,mpg_championship_player_487992,0,0,14,4,2,5.2,blesse
+7,Nordi Mukiele,Sunderland,D,10.0,13.0,0,nordi_mukiele__sunderland,N. Mukiele,5.3,0,DL,86.0,0,mpg_championship_player_200834,2,0,14,12,12,5.58,blesse
+7,Ben Chilwell,Crystal Palace,D,3.0,9.0,0,ben_chilwell__crystal_palace,B. Chilwell,5.3,1,DL,8.0,0,mpg_championship_player_172850,2,0,12,4,1,5.1,ok
+7,Antoine Semenyo,Man. City,M,18.0,66.0,0,antoine_semenyo__man_city,A. Semenyo,5.8,2,MO,50.0,3,mpg_championship_player_437730,0,0,14,9,7,5.86,blesse
+7,Morgan Rogers,Chelsea,M,26.0,56.0,0,morgan_rogers__chelsea,M. Rogers,5.7,5,MO,100.0,2,mpg_championship_player_244850,3,0,14,14,14,5.4,ok
+7,Alexis Mac Allister,Liverpool,M,15.0,41.0,0,alexis_mac_allister__liverpool,A. Mac Allister,5.4,1,MO,79.0,0,mpg_championship_player_243016,5,0,14,14,11,5.39,ok
+7,Enzo Fernández,Man. City,M,21.0,31.0,0,enzo_fernandez__man_city,E. Fernández,5.3,3,MD,71.0,0,mpg_championship_player_448047,2,0,14,13,10,5.19,ok
+7,Fabio Fábio Carvalho,Brentford,M,1.0,5.0,0,fabio_fabio_carvalho__brentford,F. Fábio Carvalho,5.7,2,MO,0.0,1,mpg_championship_player_244858,2,0,14,5,0,5.38,blesse
+7,Sávio,Tottenham,M,3.0,4.0,0,savio__tottenham,Sávio,5.6,0,MO,29.0,0,mpg_championship_player_510281,0,0,14,5,4,4.92,blesse
+7,Jørgen Strand Larsen,Crystal Palace,A,10.0,43.0,0,j_rgen_strand_larsen__crystal_palace,J. Strand Larsen,4.9,3,A,57.0,1,mpg_championship_player_247412,1,0,14,12,8,4.76,ok
+7,Liam Delap,Nottingham Forest,A,13.0,42.0,0,liam_delap__nottingham_forest,L. Delap,4.6,3,A,79.0,0,mpg_championship_player_463034,5,0,14,12,11,4.79,ok
+7,Igor Jesus,Nottingham Forest,A,8.0,36.0,0,igor_jesus__nottingham_forest,Igor Jesus,4.9,2,A,36.0,0,mpg_championship_player_482973,2,0,14,10,5,4.87,blesse
+7,Junior Kroupi,Bournemouth,A,9.0,16.0,0,junior_kroupi__bournemouth,J. Kroupi,4.6,0,A,14.0,1,mpg_championship_player_560262,1,0,14,7,2,4.35,ok
+8,Alisson Becker,Liverpool,G,16.0,37.0,0,alisson_becker__liverpool,Alisson Becker,5.4,0,G,100.0,0,mpg_championship_player_116535,1,0,14,14,14,5.4,ok
+8,Bart Verbruggen,Brighton,G,18.0,14.0,0,bart_verbruggen__brighton,B. Verbruggen,5.9,0,G,100.0,0,mpg_championship_player_489639,0,0,14,14,14,5.78,ok
+8,Luke Shaw,Man. United,D,5.0,31.0,0,luke_shaw__man_united,L. Shaw,4.8,1,DL,50.0,1,mpg_championship_player_106760,2,0,14,8,7,5.52,blesse
+8,Gabriel Magalhães,Arsenal,D,23.0,28.0,0,gabriel_magalhaes__arsenal,Gabriel Magalhães,5.5,2,DC,100.0,0,mpg_championship_player_226597,2,0,14,14,14,5.95,ok
+8,Semi Ajayi,Hull City,D,13.0,27.0,0,semi_ajayi__hull_city,S. Ajayi,5.3,1,DC,100.0,0,mpg_championship_player_146426,2,0,14,14,14,5.34,ok
+8,Ferdi Kadıoğlu,Brighton,D,12.0,12.0,0,ferdi_kadioglu__brighton,F. Kadıoğlu,5.2,0,DL,71.0,0,mpg_championship_player_231416,1,0,14,11,10,5.28,blesse
+8,Ainsley Maitland-Niles,Everton,D,9.0,8.0,0,ainsley_maitland_niles__everton,A. Maitland-Niles,5.2,1,DL,42.0,1,mpg_championship_player_154043,0,0,12,6,5,5.18,ok
+8,William Saliba,Arsenal,D,1.0,5.0,0,william_saliba__arsenal,W. Saliba,5.5,0,DC,7.0,0,mpg_championship_player_462424,1,0,14,1,1,5.05,ok
+8,Florian Wirtz,Liverpool,M,17.0,41.0,0,florian_wirtz__liverpool,F. Wirtz,5.9,3,MO,100.0,5,mpg_championship_player_494595,1,0,14,14,14,6.18,ok
+8,Kiernan Dewsbury-Hall,Everton,M,22.0,39.0,0,kiernan_dewsbury_hall__everton,K. Dewsbury-Hall,5.9,4,MO,100.0,1,mpg_championship_player_215413,2,0,14,14,14,5.63,ok
+8,Alex Scott,Bournemouth,M,10.0,34.0,0,alex_scott__bournemouth,A. Scott,5.7,1,MD,50.0,1,mpg_championship_player_503139,3,0,14,9,7,5.65,blesse
+8,Bruno Guimarães,Arsenal,M,17.0,32.0,0,bruno_guimaraes__arsenal,Bruno Guimarães,5.3,2,MD,57.0,0,mpg_championship_player_208706,2,0,14,12,8,5.31,ok
+8,Johan Manzambi,Aston Villa,M,13.0,29.0,0,johan_manzambi__aston_villa,J. Manzambi,6.2,2,MO,71.0,4,mpg_championship_player_614071,1,0,14,11,10,5.85,ok
+8,Jack Hinshelwood,Brighton,M,13.0,19.0,0,jack_hinshelwood__brighton,J. Hinshelwood,5.4,3,MO,14.0,0,mpg_championship_player_532529,0,0,14,8,2,4.9,ok
+8,William Osula,Newcastle,A,11.0,40.0,0,william_osula__newcastle,W. Osula,4.8,1,A,57.0,2,mpg_championship_player_538207,2,0,14,10,8,4.77,ok
+8,Jean-Philippe Mateta,Crystal Palace,A,8.0,37.0,0,jean_philippe_mateta__crystal_palace,J. Mateta,4.8,3,A,36.0,0,mpg_championship_player_231747,0,1,14,6,5,4.5,suspendu
+8,Arnaud Kalimuendo,Nottingham Forest,A,4.0,36.0,0,arnaud_kalimuendo__nottingham_forest,A. Kalimuendo,4.4,0,A,0.0,0,mpg_championship_player_465680,0,0,14,5,0,4.12,ok
+8,Bradley Barcola,Liverpool,A,16.0,31.0,0,bradley_barcola__liverpool,B. Barcola,5.3,1,A,83.0,4,mpg_championship_player_482616,4,1,12,12,10,5.03,ok
+9,Walter Benítez,Crystal Palace,G,7.0,20.0,0,walter_benitez__crystal_palace,W. Benítez,4.7,0,G,36.0,0,mpg_championship_player_121709,0,0,14,5,5,4.8,ok
+9,Konstantinos Tzolakis,Hull City,G,17.0,16.0,0,konstantinos_tzolakis__hull_city,K. Tzolakis,6.2,0,G,100.0,0,mpg_championship_player_473284,1,0,14,14,14,6.13,ok
+9,Jérémy Jacquet,Liverpool,D,14.0,27.0,0,jeremy_jacquet__liverpool,J. Jacquet,5.3,0,DC,100.0,0,mpg_championship_player_606702,2,0,14,14,14,5.6,ok
+9,Neco Williams,Nottingham Forest,D,14.0,27.0,0,neco_williams__nottingham_forest,N. Williams,5.0,1,DL,100.0,0,mpg_championship_player_215136,1,0,14,14,14,5.33,ok
+9,Michael Kayode,Brentford,D,12.0,27.0,0,michael_kayode__brentford,M. Kayode,5.2,1,DL,93.0,1,mpg_championship_player_607464,2,0,14,14,13,5.44,ok
+9,Ben White,Arsenal,D,9.0,22.0,0,ben_white__arsenal,B. White,5.8,0,DC,57.0,3,mpg_championship_player_198869,0,0,14,8,8,6.09,ok
+9,Rúben Dias,Man. City,D,14.0,17.0,0,ruben_dias__man_city,Rúben Dias,4.9,0,DC,86.0,0,mpg_championship_player_171314,0,0,14,12,12,5.64,ok
+9,Piero Hincapié,Arsenal,D,8.0,14.0,0,piero_hincapie__arsenal,P. Hincapié,4.9,0,DC,7.0,0,mpg_championship_player_448104,0,0,14,8,1,4.9,ok
+9,Ola Aina,Nottingham Forest,D,7.0,9.0,0,ola_aina__nottingham_forest,O. Aina,4.6,0,DL,43.0,0,mpg_championship_player_159506,3,0,14,7,6,4.74,ok
+9,Rayan Cherki,Man. City,M,27.0,67.0,0,rayan_cherki__man_city,R. Cherki,6.0,5,MO,50.0,2,mpg_championship_player_466052,2,0,14,11,7,6.04,ok
+9,Bukayo Saka,Arsenal,M,19.0,58.0,0,bukayo_saka__arsenal,B. Saka,6.1,3,MO,50.0,0,mpg_championship_player_223340,0,0,14,7,7,5.68,blesse
+9,Elliot Anderson,Man. City,M,15.0,38.0,0,elliot_anderson__man_city,E. Anderson,5.6,1,MD,93.0,1,mpg_championship_player_215379,3,0,14,14,13,5.9,ok
+9,Diego Gómez,Brighton,M,22.0,23.0,0,diego_gomez__brighton,D. Gómez,6.0,2,MO,100.0,2,mpg_championship_player_514254,0,0,14,14,14,5.39,ok
+9,Mohamed Belloumi,Hull City,M,19.0,22.0,0,mohamed_belloumi__hull_city,M. Belloumi,6.1,4,MO,79.0,3,mpg_championship_player_540324,1,0,14,13,11,5.57,ok
+9,Vitaly Janelt,Brentford,M,15.0,22.0,0,vitaly_janelt__brentford,V. Janelt,5.9,3,MD,93.0,0,mpg_championship_player_204580,4,1,14,13,13,5.49,ok
+9,Oliver McBurnie,Hull City,A,13.0,27.0,0,oliver_mcburnie__hull_city,O. McBurnie,5.5,6,A,93.0,3,mpg_championship_player_169432,5,0,14,13,13,5.5,ok
+9,Cody Gakpo,Liverpool,A,15.0,20.0,0,cody_gakpo__liverpool,C. Gakpo,5.8,1,A,50.0,3,mpg_championship_player_243298,0,0,14,8,7,5.51,ok
+9,Thierno Barry,Everton,A,22.0,16.0,0,thierno_barry__everton,T. Barry,5.4,7,A,100.0,2,mpg_championship_player_586309,0,0,14,14,14,5.16,ok
+9,Eddie Nketiah,Crystal Palace,A,10.0,8.0,0,eddie_nketiah__crystal_palace,E. Nketiah,4.5,1,A,21.0,1,mpg_championship_player_205533,0,0,14,11,3,4.36,ok
+9,Mathys Tel,Tottenham,A,10.0,8.0,0,mathys_tel__tottenham,M. Tel,5.0,1,A,43.0,0,mpg_championship_player_511499,0,0,14,8,6,4.95,ok
+9,Ellis Simms,Coventry City,A,8.0,7.0,0,ellis_simms__coventry_city,E. Simms,4.6,1,A,7.0,0,mpg_championship_player_218997,0,0,14,5,1,4.42,ok

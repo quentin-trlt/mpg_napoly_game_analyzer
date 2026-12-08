@@ -1,44 +1,44 @@
 categorie,rang,joueur,club,poste,equipe_abrev,achat,buts,valeur,team_id,player_key
-ratio_achat_par_but,1,Fabio Fábio Carvalho,Brentford,MO,EDF,5.0,2,2.5,7,fabio_fabio_carvalho__brentford
-ratio_achat_par_but,2,Nicolas Jackson,Aston Villa,A,LSN,18.0,5,3.6,1,nicolas_jackson__aston_villa
-ratio_achat_par_but,3,Thierno Barry,Everton,A,UPL,16.0,4,4.0,9,thierno_barry__everton
-ratio_achat_par_but,4,Pedro Neto,Chelsea,MO,SOU,13.0,3,4.33,2,pedro_neto__chelsea
-ratio_achat_par_but,5,Josh King,Fulham,MO,L69,10.0,2,5.0,6,josh_king__fulham
-ratio_achat_par_but,6,Leon Goretzka,Aston Villa,MD,LSN,5.0,1,5.0,1,leon_goretzka__aston_villa
-ratio_achat_par_but,7,Oliver McBurnie,Hull City,A,UPL,27.0,5,5.4,9,oliver_mcburnie__hull_city
-ratio_achat_par_but,8,Dango Ouattara,Brentford,MO,SOU,21.0,3,7.0,2,dango_ouattara__brentford
-ratio_achat_par_but,9,Keane Lewis-Potter,Brentford,DL,FCP,21.0,3,7.0,4,keane_lewis_potter__brentford
-ratio_achat_par_but,10,Evanilson,Bournemouth,A,PFC,36.0,5,7.2,3,evanilson__bournemouth
+ratio_achat_par_but,1,Brian Madjo,Aston Villa,A,FCR,1.0,1,1.0,0,brian_madjo__aston_villa
+ratio_achat_par_but,2,Fabio Fábio Carvalho,Brentford,MO,EDF,5.0,2,2.5,7,fabio_fabio_carvalho__brentford
+ratio_achat_par_but,3,Thierno Barry,Everton,A,UPL,16.0,5,3.2,9,thierno_barry__everton
+ratio_achat_par_but,4,Nicolas Jackson,Aston Villa,A,LSN,18.0,5,3.6,1,nicolas_jackson__aston_villa
+ratio_achat_par_but,5,Pedro Neto,Chelsea,MO,SOU,13.0,3,4.33,2,pedro_neto__chelsea
+ratio_achat_par_but,6,Josh King,Fulham,MO,L69,10.0,2,5.0,6,josh_king__fulham
+ratio_achat_par_but,7,Leon Goretzka,Aston Villa,MD,LSN,5.0,1,5.0,1,leon_goretzka__aston_villa
+ratio_achat_par_but,8,Oliver McBurnie,Hull City,A,UPL,27.0,5,5.4,9,oliver_mcburnie__hull_city
+ratio_achat_par_but,9,Dango Ouattara,Brentford,MO,SOU,21.0,3,7.0,2,dango_ouattara__brentford
+ratio_achat_par_but,10,Keane Lewis-Potter,Brentford,DL,FCP,21.0,3,7.0,4,keane_lewis_potter__brentford
 meilleurs_gardiens,1,Emiliano Martínez,Chelsea,G,EDF,15.0,,6.5,7,emiliano_martinez__chelsea
-meilleurs_gardiens,2,Lukás Hornícek,Newcastle,G,PFC,25.0,,6.0,3,lukas_hornicek__newcastle
-meilleurs_gardiens,3,Caoimhín Kelleher,Brentford,G,FCR,20.0,,5.94,0,caoimhin_kelleher__brentford
-meilleurs_defenseurs,1,Ezri Konsa,Arsenal,DC,LSN,32.0,,6.14,1,ezri_konsa__arsenal
+meilleurs_gardiens,2,Caoimhín Kelleher,Brentford,G,FCR,20.0,,6.06,0,caoimhin_kelleher__brentford
+meilleurs_gardiens,3,Konstantinos Tzolakis,Hull City,G,UPL,16.0,,6.0,9,konstantinos_tzolakis__hull_city
+meilleurs_defenseurs,1,Ezri Konsa,Arsenal,DC,LSN,32.0,,6.06,1,ezri_konsa__arsenal
 meilleurs_defenseurs,2,Kristoffer Ajer,Brentford,DC,FCP,17.0,,6.0,4,kristoffer_ajer__brentford
-meilleurs_defenseurs,3,Keane Lewis-Potter,Brentford,DL,FCP,21.0,,5.94,4,keane_lewis_potter__brentford
-meilleurs_defenseurs,4,Virgil van Dijk,Liverpool,DC,IOO,38.0,,5.75,5,virgil_van_dijk__liverpool
-meilleurs_defenseurs,5,Jan Paul van Hecke,Tottenham,DC,EDF,32.0,,5.75,7,jan_paul_van_hecke__tottenham
-meilleurs_defenseurs,6,Micky van de Ven,Tottenham,DC,PFC,18.0,,5.75,3,micky_van_de_ven__tottenham
-meilleurs_defenseurs,7,Andy Robertson,Tottenham,DL,SOU,8.0,,5.64,2,andy_robertson__tottenham
-meilleurs_defenseurs,8,Maxim De Cuyper,Brighton,DL,FCR,30.0,,5.56,0,maxim_de_cuyper__brighton
-meilleurs_defenseurs,9,Gabriel Magalhães,Arsenal,DC,TFS,28.0,,5.56,8,gabriel_magalhaes__arsenal
-meilleurs_defenseurs,10,Jaka Bijol,Leeds,DC,IOO,13.0,,5.5,5,jaka_bijol__leeds
-meilleurs_milieux,1,Florian Wirtz,Liverpool,MO,TFS,41.0,,6.75,8,florian_wirtz__liverpool
-meilleurs_milieux,2,Johan Manzambi,Aston Villa,MO,TFS,29.0,,6.31,8,johan_manzambi__aston_villa
-meilleurs_milieux,3,Dominik Szoboszlai,Liverpool,MO,PFC,46.0,,6.3,3,dominik_szoboszlai__liverpool
-meilleurs_milieux,4,Dango Ouattara,Brentford,MO,SOU,21.0,,6.25,2,dango_ouattara__brentford
-meilleurs_milieux,5,Yasin Ayari,Brighton,MO,L69,51.0,,6.2,6,yasin_ayari__brighton
-meilleurs_milieux,6,John McGinn,Aston Villa,MO,FCR,22.0,,6.13,0,john_mcginn__aston_villa
-meilleurs_milieux,7,Marcus Tavernier,Bournemouth,MO,FCR,36.0,,6.06,0,marcus_tavernier__bournemouth
-meilleurs_milieux,8,Diego Gómez,Brighton,MO,UPL,23.0,,6.06,9,diego_gomez__brighton
-meilleurs_milieux,9,Rayan,Bournemouth,MO,LSN,28.0,,6.0,1,rayan__bournemouth
-meilleurs_milieux,10,Leon Goretzka,Aston Villa,MD,LSN,5.0,,6.0,1,leon_goretzka__aston_villa
+meilleurs_defenseurs,3,Keane Lewis-Potter,Brentford,DL,FCP,21.0,,5.89,4,keane_lewis_potter__brentford
+meilleurs_defenseurs,4,Micky van de Ven,Tottenham,DC,PFC,18.0,,5.7,3,micky_van_de_ven__tottenham
+meilleurs_defenseurs,5,Andy Robertson,Tottenham,DL,SOU,8.0,,5.69,2,andy_robertson__tottenham
+meilleurs_defenseurs,6,Jan Paul van Hecke,Tottenham,DC,EDF,32.0,,5.67,7,jan_paul_van_hecke__tottenham
+meilleurs_defenseurs,7,Gabriel Magalhães,Arsenal,DC,TFS,28.0,,5.67,8,gabriel_magalhaes__arsenal
+meilleurs_defenseurs,8,Virgil van Dijk,Liverpool,DC,IOO,38.0,,5.56,5,virgil_van_dijk__liverpool
+meilleurs_defenseurs,9,Tarik Muharemovic,Leeds,DC,IOO,13.0,,5.56,5,tarik_muharemovic__leeds
+meilleurs_defenseurs,10,Maxim De Cuyper,Brighton,DL,FCR,30.0,,5.5,0,maxim_de_cuyper__brighton
+meilleurs_milieux,1,Yasin Ayari,Brighton,MO,L69,51.0,,6.17,6,yasin_ayari__brighton
+meilleurs_milieux,2,Johan Manzambi,Aston Villa,MO,TFS,29.0,,6.17,8,johan_manzambi__aston_villa
+meilleurs_milieux,3,Kiernan Dewsbury-Hall,Everton,MO,TFS,39.0,,6.14,8,kiernan_dewsbury_hall__everton
+meilleurs_milieux,4,Florian Wirtz,Liverpool,MO,TFS,41.0,,6.1,8,florian_wirtz__liverpool
+meilleurs_milieux,5,Dango Ouattara,Brentford,MO,SOU,21.0,,6.07,2,dango_ouattara__brentford
+meilleurs_milieux,6,John McGinn,Aston Villa,MO,FCR,22.0,,6.06,0,john_mcginn__aston_villa
+meilleurs_milieux,7,Pedro Neto,Chelsea,MO,SOU,13.0,,6.06,2,pedro_neto__chelsea
+meilleurs_milieux,8,Quinten Timber,Crystal Palace,MO,PFC,25.0,,6.0,3,quinten_timber__crystal_palace
+meilleurs_milieux,9,Diego Gómez,Brighton,MO,UPL,23.0,,6.0,9,diego_gomez__brighton
+meilleurs_milieux,10,Sávio,Tottenham,MO,EDF,4.0,,6.0,7,savio__tottenham
 meilleurs_attaquants,1,João Pedro,Chelsea,A,LSN,71.0,,8.0,1,joao_pedro__chelsea
-meilleurs_attaquants,2,Alexander Isak,Liverpool,A,SOU,57.0,,6.38,2,alexander_isak__liverpool
-meilleurs_attaquants,3,Evanilson,Bournemouth,A,PFC,36.0,,6.17,3,evanilson__bournemouth
-meilleurs_attaquants,4,Dominic Solanke,Tottenham,A,SOU,22.0,,6.0,2,dominic_solanke__tottenham
-meilleurs_attaquants,5,Nicolas Jackson,Aston Villa,A,LSN,18.0,,6.0,1,nicolas_jackson__aston_villa
-meilleurs_attaquants,6,Erling Haaland,Man. City,A,FCP,127.0,,5.94,4,erling_haaland__man_city
-meilleurs_attaquants,7,Oliver McBurnie,Hull City,A,UPL,27.0,,5.86,9,oliver_mcburnie__hull_city
-meilleurs_attaquants,8,Bradley Barcola,Liverpool,A,TFS,31.0,,5.63,8,bradley_barcola__liverpool
-meilleurs_attaquants,9,Yéremy Pino,Crystal Palace,A,PFC,28.0,,5.6,3,yeremy_pino__crystal_palace
-meilleurs_attaquants,10,Cody Gakpo,Liverpool,A,UPL,20.0,,5.5,9,cody_gakpo__liverpool
+meilleurs_attaquants,2,Alexander Isak,Liverpool,A,SOU,57.0,,6.1,2,alexander_isak__liverpool
+meilleurs_attaquants,3,Dominic Solanke,Tottenham,A,SOU,22.0,,6.0,2,dominic_solanke__tottenham
+meilleurs_attaquants,4,Brian Madjo,Aston Villa,A,FCR,1.0,,6.0,0,brian_madjo__aston_villa
+meilleurs_attaquants,5,Evanilson,Bournemouth,A,PFC,36.0,,5.93,3,evanilson__bournemouth
+meilleurs_attaquants,6,Yéremy Pino,Crystal Palace,A,PFC,28.0,,5.92,3,yeremy_pino__crystal_palace
+meilleurs_attaquants,7,Erling Haaland,Man. City,A,FCP,127.0,,5.89,4,erling_haaland__man_city
+meilleurs_attaquants,8,Oliver McBurnie,Hull City,A,UPL,27.0,,5.86,9,oliver_mcburnie__hull_city
+meilleurs_attaquants,9,Nicolas Jackson,Aston Villa,A,LSN,18.0,,5.83,1,nicolas_jackson__aston_villa
+meilleurs_attaquants,10,Jean-Philippe Mateta,Crystal Palace,A,TFS,37.0,,5.75,8,jean_philippe_mateta__crystal_palace

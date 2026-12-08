@@ -12,6 +12,7 @@ caoimhin_kelleher__brentford,mpg_championship_player_200720,10,mpg_championship_
 caoimhin_kelleher__brentford,mpg_championship_player_200720,11,mpg_championship_match_2645297,Brentford,6,1,1,95,0,0,0,,,
 caoimhin_kelleher__brentford,mpg_championship_player_200720,12,mpg_championship_match_2645312,Brentford,7.5,1,1,95,0,0,0,,,
 caoimhin_kelleher__brentford,mpg_championship_player_200720,13,mpg_championship_match_2645317,Brentford,6,1,1,95,0,0,0,,,
+caoimhin_kelleher__brentford,mpg_championship_player_200720,14,mpg_championship_match_2645327,Brentford,7,1,1,97,0,0,0,,,
 alex_cairns__leeds,mpg_championship_player_97846,1,mpg_championship_match_2645200,Leeds,,0,0,,0,0,0,,,non_convoque
 alex_cairns__leeds,mpg_championship_player_97846,2,mpg_championship_match_2645210,Leeds,,0,0,,0,0,0,,,non_entre
 alex_cairns__leeds,mpg_championship_player_97846,3,mpg_championship_match_2645217,Leeds,,0,0,,0,0,0,,,non_convoque
@@ -25,6 +26,7 @@ alex_cairns__leeds,mpg_championship_player_97846,10,mpg_championship_match_26452
 alex_cairns__leeds,mpg_championship_player_97846,11,mpg_championship_match_2645298,Leeds,,0,0,,0,0,0,,,non_convoque
 alex_cairns__leeds,mpg_championship_player_97846,12,mpg_championship_match_2645311,Leeds,,0,0,,0,0,0,,,non_convoque
 alex_cairns__leeds,mpg_championship_player_97846,13,mpg_championship_match_2645322,Leeds,,0,0,,0,0,0,,,non_convoque
+alex_cairns__leeds,mpg_championship_player_97846,14,mpg_championship_match_2645330,Leeds,,0,0,,0,0,0,,,non_convoque
 maxim_de_cuyper__brighton,mpg_championship_player_465730,1,mpg_championship_match_2645201,Brighton,8,1,1,95,1,0,0,,,
 maxim_de_cuyper__brighton,mpg_championship_player_465730,2,mpg_championship_match_2645207,Brighton,4.5,1,1,96,0,0,0,,,
 maxim_de_cuyper__brighton,mpg_championship_player_465730,3,mpg_championship_match_2645217,Brighton,6,1,1,77,0,1,0,,,
@@ -38,6 +40,7 @@ maxim_de_cuyper__brighton,mpg_championship_player_465730,10,mpg_championship_mat
 maxim_de_cuyper__brighton,mpg_championship_player_465730,11,mpg_championship_match_2645300,Brighton,4,1,1,96,0,0,0,,,
 maxim_de_cuyper__brighton,mpg_championship_player_465730,12,mpg_championship_match_2645306,Brighton,4.5,1,1,96,0,0,0,,,
 maxim_de_cuyper__brighton,mpg_championship_player_465730,13,mpg_championship_match_2645315,Brighton,5.5,1,1,70,0,0,0,,,
+maxim_de_cuyper__brighton,mpg_championship_player_465730,14,mpg_championship_match_2645333,Brighton,5,1,1,68,0,0,0,,,
 lewis_hall__newcastle,mpg_championship_player_487838,1,mpg_championship_match_2645203,Newcastle,4.5,1,1,100,0,0,0,,,
 lewis_hall__newcastle,mpg_championship_player_487838,2,mpg_championship_match_2645214,Newcastle,8,1,1,95,0,0,0,,,
 lewis_hall__newcastle,mpg_championship_player_487838,3,mpg_championship_match_2645223,Newcastle,5,1,1,97,0,1,0,,,
@@ -51,6 +54,7 @@ lewis_hall__newcastle,mpg_championship_player_487838,10,mpg_championship_match_2
 lewis_hall__newcastle,mpg_championship_player_487838,11,mpg_championship_match_2645303,Newcastle,3,1,1,92,0,0,0,,,
 lewis_hall__newcastle,mpg_championship_player_487838,12,mpg_championship_match_2645306,Newcastle,5.5,1,1,96,0,0,0,,,
 lewis_hall__newcastle,mpg_championship_player_487838,13,mpg_championship_match_2645323,Newcastle,4.5,1,1,92,0,0,0,,,
+lewis_hall__newcastle,mpg_championship_player_487838,14,mpg_championship_match_2645332,Newcastle,5,1,1,94,0,0,0,,,
 marc_guehi__man_city,mpg_championship_player_209036,1,mpg_championship_match_2645202,Man. City,6.5,1,1,96,1,0,0,,,
 marc_guehi__man_city,mpg_championship_player_209036,2,mpg_championship_match_2645209,Man. City,6,1,1,96,0,0,0,,,
 marc_guehi__man_city,mpg_championship_player_209036,3,mpg_championship_match_2645222,Man. City,6,1,1,96,0,0,0,,,
@@ -64,6 +68,7 @@ marc_guehi__man_city,mpg_championship_player_209036,10,mpg_championship_match_26
 marc_guehi__man_city,mpg_championship_player_209036,11,mpg_championship_match_2645302,Man. City,5,1,1,94,0,0,0,,,
 marc_guehi__man_city,mpg_championship_player_209036,12,mpg_championship_match_2645305,Man. City,4.5,1,1,98,0,0,0,,,
 marc_guehi__man_city,mpg_championship_player_209036,13,mpg_championship_match_2645322,Man. City,6,1,1,94,0,0,0,,,
+marc_guehi__man_city,mpg_championship_player_209036,14,mpg_championship_match_2645327,Man. City,4.5,1,1,97,0,0,0,,,
 ryan_giles__hull_city,mpg_championship_player_232351,1,mpg_championship_match_2645198,Hull City,6.5,1,1,97,0,0,0,,,
 ryan_giles__hull_city,mpg_championship_player_232351,2,mpg_championship_match_2645208,Hull City,5.5,1,1,96,0,0,0,,,
 ryan_giles__hull_city,mpg_championship_player_232351,3,mpg_championship_match_2645220,Hull City,6.5,1,1,94,0,0,0,,,
@@ -77,6 +82,7 @@ ryan_giles__hull_city,mpg_championship_player_232351,10,mpg_championship_match_2
 ryan_giles__hull_city,mpg_championship_player_232351,11,mpg_championship_match_2645300,Hull City,5,1,0,29,0,0,0,,,
 ryan_giles__hull_city,mpg_championship_player_232351,12,mpg_championship_match_2645307,Hull City,4,1,0,20,0,0,0,,,
 ryan_giles__hull_city,mpg_championship_player_232351,13,mpg_championship_match_2645320,Hull City,5,1,0,51,0,0,0,,,
+ryan_giles__hull_city,mpg_championship_player_232351,14,mpg_championship_match_2645325,Hull City,6,1,1,89,0,0,0,,,
 jannik_schuster__brentford,mpg_championship_player_513086,1,mpg_championship_match_2645196,Brentford,,0,0,,0,0,0,,,non_entre
 jannik_schuster__brentford,mpg_championship_player_513086,2,mpg_championship_match_2645210,Brentford,,0,0,,0,0,0,,,non_entre
 jannik_schuster__brentford,mpg_championship_player_513086,3,mpg_championship_match_2645216,Brentford,6,1,0,80,0,0,0,,,
@@ -90,6 +96,7 @@ jannik_schuster__brentford,mpg_championship_player_513086,10,mpg_championship_ma
 jannik_schuster__brentford,mpg_championship_player_513086,11,mpg_championship_match_2645297,Brentford,,0,0,,0,0,0,,,non_entre
 jannik_schuster__brentford,mpg_championship_player_513086,12,mpg_championship_match_2645312,Brentford,,0,0,,0,0,0,,,non_entre
 jannik_schuster__brentford,mpg_championship_player_513086,13,mpg_championship_match_2645317,Brentford,,0,0,,0,0,0,,,non_entre
+jannik_schuster__brentford,mpg_championship_player_513086,14,mpg_championship_match_2645327,Brentford,,0,0,,0,0,0,,,non_entre
 conor_bradley__liverpool,mpg_championship_player_492777,1,mpg_championship_match_2645203,Liverpool,,0,0,,0,0,0,,,blesse
 conor_bradley__liverpool,mpg_championship_player_492777,2,mpg_championship_match_2645211,Liverpool,,0,0,,0,0,0,,,blesse
 conor_bradley__liverpool,mpg_championship_player_492777,3,mpg_championship_match_2645221,Liverpool,,0,0,,0,0,0,,,blesse
@@ -103,6 +110,7 @@ conor_bradley__liverpool,mpg_championship_player_492777,10,mpg_championship_matc
 conor_bradley__liverpool,mpg_championship_player_492777,11,mpg_championship_match_2645301,Liverpool,,0,0,,0,0,0,,,blesse
 conor_bradley__liverpool,mpg_championship_player_492777,12,mpg_championship_match_2645308,Liverpool,,0,0,,0,0,0,,,blesse
 conor_bradley__liverpool,mpg_championship_player_492777,13,mpg_championship_match_2645321,Liverpool,,0,0,,0,0,0,,,blesse
+conor_bradley__liverpool,mpg_championship_player_492777,14,mpg_championship_match_2645328,Liverpool,,0,0,,0,0,0,,,blesse
 bruno_fernandes__man_united,mpg_championship_player_141746,1,mpg_championship_match_2645198,Man. United,5,1,1,97,0,0,0,,,
 bruno_fernandes__man_united,mpg_championship_player_141746,2,mpg_championship_match_2645212,Man. United,9,1,1,98,3,1,0,,,
 bruno_fernandes__man_united,mpg_championship_player_141746,3,mpg_championship_match_2645218,Man. United,5,1,1,97,0,0,0,,,
@@ -116,6 +124,7 @@ bruno_fernandes__man_united,mpg_championship_player_141746,10,mpg_championship_m
 bruno_fernandes__man_united,mpg_championship_player_141746,11,mpg_championship_match_2645301,Man. United,5.5,1,1,93,0,0,0,,,
 bruno_fernandes__man_united,mpg_championship_player_141746,12,mpg_championship_match_2645312,Man. United,4,1,1,95,0,0,0,,,
 bruno_fernandes__man_united,mpg_championship_player_141746,13,mpg_championship_match_2645323,Man. United,4.5,1,1,96,0,0,0,,,
+bruno_fernandes__man_united,mpg_championship_player_141746,14,mpg_championship_match_2645331,Man. United,8.5,1,1,95,1,2,0,,,
 pascal_gro__brighton,mpg_championship_player_60307,1,mpg_championship_match_2645201,Brighton,7,1,1,95,0,0,0,,,
 pascal_gro__brighton,mpg_championship_player_60307,2,mpg_championship_match_2645207,Brighton,6,1,1,96,1,0,0,,,
 pascal_gro__brighton,mpg_championship_player_60307,3,mpg_championship_match_2645217,Brighton,3.5,1,1,95,0,0,0,,,
@@ -129,6 +138,7 @@ pascal_gro__brighton,mpg_championship_player_60307,10,mpg_championship_match_264
 pascal_gro__brighton,mpg_championship_player_60307,11,mpg_championship_match_2645300,Brighton,4.5,1,1,96,0,0,0,,,
 pascal_gro__brighton,mpg_championship_player_60307,12,mpg_championship_match_2645306,Brighton,4,1,1,96,0,0,0,,,
 pascal_gro__brighton,mpg_championship_player_60307,13,mpg_championship_match_2645315,Brighton,5,1,1,93,0,0,0,,,
+pascal_gro__brighton,mpg_championship_player_60307,14,mpg_championship_match_2645333,Brighton,5.5,1,1,94,0,0,0,,,
 marcus_tavernier__bournemouth,mpg_championship_player_201658,1,mpg_championship_match_2645202,Bournemouth,6.5,1,1,96,1,0,0,,,
 marcus_tavernier__bournemouth,mpg_championship_player_201658,2,mpg_championship_match_2645205,Bournemouth,6,1,1,95,0,0,0,,,
 marcus_tavernier__bournemouth,mpg_championship_player_201658,3,mpg_championship_match_2645223,Bournemouth,7.5,1,1,97,1,0,0,,,
@@ -142,6 +152,7 @@ marcus_tavernier__bournemouth,mpg_championship_player_201658,10,mpg_championship
 marcus_tavernier__bournemouth,mpg_championship_player_201658,11,mpg_championship_match_2645295,Bournemouth,7.5,1,1,95,0,1,0,,,
 marcus_tavernier__bournemouth,mpg_championship_player_201658,12,mpg_championship_match_2645309,Bournemouth,7,1,1,97,1,0,0,,,
 marcus_tavernier__bournemouth,mpg_championship_player_201658,13,mpg_championship_match_2645315,Bournemouth,4.5,1,0,31,0,0,0,,,
+marcus_tavernier__bournemouth,mpg_championship_player_201658,14,mpg_championship_match_2645325,Bournemouth,4.5,1,1,76,0,0,0,,,
 john_mcginn__aston_villa,mpg_championship_player_122806,1,mpg_championship_match_2645201,Aston Villa,3.5,1,1,95,0,0,0,,,
 john_mcginn__aston_villa,mpg_championship_player_122806,2,mpg_championship_match_2645206,Aston Villa,4,1,1,100,0,0,0,,,
 john_mcginn__aston_villa,mpg_championship_player_122806,3,mpg_championship_match_2645220,Aston Villa,4,1,1,94,0,0,0,,,
@@ -155,6 +166,7 @@ john_mcginn__aston_villa,mpg_championship_player_122806,10,mpg_championship_matc
 john_mcginn__aston_villa,mpg_championship_player_122806,11,mpg_championship_match_2645296,Aston Villa,5.5,1,0,34,0,0,0,,,
 john_mcginn__aston_villa,mpg_championship_player_122806,12,mpg_championship_match_2645310,Aston Villa,7,1,1,78,0,0,0,,,
 john_mcginn__aston_villa,mpg_championship_player_122806,13,mpg_championship_match_2645316,Aston Villa,6,1,1,96,0,0,0,,,
+john_mcginn__aston_villa,mpg_championship_player_122806,14,mpg_championship_match_2645326,Aston Villa,5.5,1,1,78,0,0,0,,,
 joe_willock__newcastle,mpg_championship_player_200089,1,mpg_championship_match_2645203,Newcastle,7,1,0,44,1,0,0,,,
 joe_willock__newcastle,mpg_championship_player_200089,2,mpg_championship_match_2645214,Newcastle,5.5,1,1,95,0,0,0,,,
 joe_willock__newcastle,mpg_championship_player_200089,3,mpg_championship_match_2645223,Newcastle,4.5,1,1,97,0,0,0,,,
@@ -168,6 +180,7 @@ joe_willock__newcastle,mpg_championship_player_200089,10,mpg_championship_match_
 joe_willock__newcastle,mpg_championship_player_200089,11,mpg_championship_match_2645303,Newcastle,6,1,1,83,0,1,0,,,
 joe_willock__newcastle,mpg_championship_player_200089,12,mpg_championship_match_2645306,Newcastle,6.5,1,1,71,0,0,0,,,
 joe_willock__newcastle,mpg_championship_player_200089,13,mpg_championship_match_2645323,Newcastle,5,1,1,66,0,0,0,,,
+joe_willock__newcastle,mpg_championship_player_200089,14,mpg_championship_match_2645332,Newcastle,5,1,1,63,0,0,0,,,
 matt_o_riley__brighton,mpg_championship_player_219249,1,mpg_championship_match_2645201,Brighton,,0,0,,0,0,0,,,non_convoque
 matt_o_riley__brighton,mpg_championship_player_219249,2,mpg_championship_match_2645207,Brighton,,0,0,,0,0,0,,,non_entre
 matt_o_riley__brighton,mpg_championship_player_219249,3,mpg_championship_match_2645217,Brighton,,0,0,,0,0,0,,,non_entre
@@ -181,6 +194,7 @@ matt_o_riley__brighton,mpg_championship_player_219249,10,mpg_championship_match_
 matt_o_riley__brighton,mpg_championship_player_219249,11,mpg_championship_match_2645300,Brighton,,0,0,,0,0,0,,,non_entre
 matt_o_riley__brighton,mpg_championship_player_219249,12,mpg_championship_match_2645306,Brighton,,0,0,,0,0,0,,,non_entre
 matt_o_riley__brighton,mpg_championship_player_219249,13,mpg_championship_match_2645315,Brighton,,0,0,,0,0,0,,,non_convoque
+matt_o_riley__brighton,mpg_championship_player_219249,14,mpg_championship_match_2645333,Brighton,,0,0,,0,0,0,,,blesse
 bryan_mbeumo__man_united,mpg_championship_player_446008,1,mpg_championship_match_2645198,Man. United,4.5,1,1,97,0,0,0,,,
 bryan_mbeumo__man_united,mpg_championship_player_446008,2,mpg_championship_match_2645212,Man. United,7.5,1,1,98,1,0,0,,,
 bryan_mbeumo__man_united,mpg_championship_player_446008,3,mpg_championship_match_2645218,Man. United,6.5,1,1,97,1,0,0,,,
@@ -194,6 +208,7 @@ bryan_mbeumo__man_united,mpg_championship_player_446008,10,mpg_championship_matc
 bryan_mbeumo__man_united,mpg_championship_player_446008,11,mpg_championship_match_2645301,Man. United,5,1,1,22,0,0,0,,,
 bryan_mbeumo__man_united,mpg_championship_player_446008,12,mpg_championship_match_2645312,Man. United,5,1,0,50,0,0,0,,,
 bryan_mbeumo__man_united,mpg_championship_player_446008,13,mpg_championship_match_2645323,Man. United,5.5,1,0,51,0,1,0,,,
+bryan_mbeumo__man_united,mpg_championship_player_446008,14,mpg_championship_match_2645331,Man. United,5,1,1,76,0,0,0,,,
 anthony_elanga__newcastle,mpg_championship_player_449434,1,mpg_championship_match_2645203,Newcastle,6.5,1,1,100,1,0,0,,,
 anthony_elanga__newcastle,mpg_championship_player_449434,2,mpg_championship_match_2645214,Newcastle,7,1,1,95,1,0,0,,,
 anthony_elanga__newcastle,mpg_championship_player_449434,3,mpg_championship_match_2645223,Newcastle,5,1,1,97,0,0,0,,,
@@ -207,6 +222,7 @@ anthony_elanga__newcastle,mpg_championship_player_449434,10,mpg_championship_mat
 anthony_elanga__newcastle,mpg_championship_player_449434,11,mpg_championship_match_2645303,Newcastle,4,1,0,55,0,0,0,,,
 anthony_elanga__newcastle,mpg_championship_player_449434,12,mpg_championship_match_2645306,Newcastle,6,1,1,96,0,0,0,,,
 anthony_elanga__newcastle,mpg_championship_player_449434,13,mpg_championship_match_2645323,Newcastle,6.5,1,1,94,0,1,0,,,
+anthony_elanga__newcastle,mpg_championship_player_449434,14,mpg_championship_match_2645332,Newcastle,5.5,1,1,80,0,0,0,,,
 kevin_schade__brentford,mpg_championship_player_513418,1,mpg_championship_match_2645196,Brentford,7,1,1,95,0,0,0,,,
 kevin_schade__brentford,mpg_championship_player_513418,2,mpg_championship_match_2645210,Brentford,6.5,1,1,94,1,0,0,,,
 kevin_schade__brentford,mpg_championship_player_513418,3,mpg_championship_match_2645216,Brentford,5,1,1,97,0,0,0,,,
@@ -220,6 +236,7 @@ kevin_schade__brentford,mpg_championship_player_513418,10,mpg_championship_match
 kevin_schade__brentford,mpg_championship_player_513418,11,mpg_championship_match_2645297,Brentford,5,1,0,29,0,0,0,,,
 kevin_schade__brentford,mpg_championship_player_513418,12,mpg_championship_match_2645312,Brentford,6,1,0,42,1,0,0,,,
 kevin_schade__brentford,mpg_championship_player_513418,13,mpg_championship_match_2645317,Brentford,4.5,1,1,95,0,0,0,,,
+kevin_schade__brentford,mpg_championship_player_513418,14,mpg_championship_match_2645327,Brentford,5,1,0,30,0,0,0,,,
 hugo_ekitike__liverpool,mpg_championship_player_510663,1,mpg_championship_match_2645203,Liverpool,,0,0,,0,0,0,,,blesse
 hugo_ekitike__liverpool,mpg_championship_player_510663,2,mpg_championship_match_2645211,Liverpool,,0,0,,0,0,0,,,blesse
 hugo_ekitike__liverpool,mpg_championship_player_510663,3,mpg_championship_match_2645221,Liverpool,,0,0,,0,0,0,,,blesse
@@ -233,6 +250,7 @@ hugo_ekitike__liverpool,mpg_championship_player_510663,10,mpg_championship_match
 hugo_ekitike__liverpool,mpg_championship_player_510663,11,mpg_championship_match_2645301,Liverpool,,0,0,,0,0,0,,,blesse
 hugo_ekitike__liverpool,mpg_championship_player_510663,12,mpg_championship_match_2645308,Liverpool,,0,0,,0,0,0,,,blesse
 hugo_ekitike__liverpool,mpg_championship_player_510663,13,mpg_championship_match_2645321,Liverpool,,0,0,,0,0,0,,,blesse
+hugo_ekitike__liverpool,mpg_championship_player_510663,14,mpg_championship_match_2645328,Liverpool,,0,0,,0,0,0,,,blesse
 brian_madjo__aston_villa,mpg_championship_player_690838,1,mpg_championship_match_2645201,Aston Villa,,0,0,,0,0,0,,,blesse
 brian_madjo__aston_villa,mpg_championship_player_690838,2,mpg_championship_match_2645206,Aston Villa,,0,0,,0,0,0,,,blesse
 brian_madjo__aston_villa,mpg_championship_player_690838,3,mpg_championship_match_2645220,Aston Villa,,0,0,,0,0,0,,,blesse
@@ -246,6 +264,7 @@ brian_madjo__aston_villa,mpg_championship_player_690838,10,mpg_championship_matc
 brian_madjo__aston_villa,mpg_championship_player_690838,11,mpg_championship_match_2645296,Aston Villa,4.5,1,0,21,0,0,0,,,
 brian_madjo__aston_villa,mpg_championship_player_690838,12,mpg_championship_match_2645310,Aston Villa,4.5,1,0,11,0,0,0,,,
 brian_madjo__aston_villa,mpg_championship_player_690838,13,mpg_championship_match_2645316,Aston Villa,6,1,0,22,1,0,0,,,
+brian_madjo__aston_villa,mpg_championship_player_690838,14,mpg_championship_match_2645326,Aston Villa,6,1,0,37,1,0,0,,,
 matz_sels__nottingham_forest,mpg_championship_player_85633,1,mpg_championship_match_2645200,Nottingham Forest,5,1,1,94,0,0,0,,,
 matz_sels__nottingham_forest,mpg_championship_player_85633,2,mpg_championship_match_2645211,Nottingham Forest,4.5,1,1,96,0,0,0,,,
 matz_sels__nottingham_forest,mpg_championship_player_85633,3,mpg_championship_match_2645224,Nottingham Forest,5,1,1,96,0,0,0,,,
@@ -259,6 +278,7 @@ matz_sels__nottingham_forest,mpg_championship_player_85633,10,mpg_championship_m
 matz_sels__nottingham_forest,mpg_championship_player_85633,11,mpg_championship_match_2645295,Nottingham Forest,5.5,1,1,95,0,0,0,,,
 matz_sels__nottingham_forest,mpg_championship_player_85633,12,mpg_championship_match_2645313,Nottingham Forest,5,1,1,96,0,0,0,,,
 matz_sels__nottingham_forest,mpg_championship_player_85633,13,mpg_championship_match_2645320,Nottingham Forest,6,1,1,96,0,0,0,,,
+matz_sels__nottingham_forest,mpg_championship_player_85633,14,mpg_championship_match_2645333,Nottingham Forest,6,1,1,94,0,0,0,,,
 john_victor__nottingham_forest,mpg_championship_player_221389,1,mpg_championship_match_2645200,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 john_victor__nottingham_forest,mpg_championship_player_221389,2,mpg_championship_match_2645211,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 john_victor__nottingham_forest,mpg_championship_player_221389,3,mpg_championship_match_2645224,Nottingham Forest,,0,0,,0,0,0,,,non_entre
@@ -272,6 +292,7 @@ john_victor__nottingham_forest,mpg_championship_player_221389,10,mpg_championshi
 john_victor__nottingham_forest,mpg_championship_player_221389,11,mpg_championship_match_2645295,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 john_victor__nottingham_forest,mpg_championship_player_221389,12,mpg_championship_match_2645313,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 john_victor__nottingham_forest,mpg_championship_player_221389,13,mpg_championship_match_2645320,Nottingham Forest,,0,0,,0,0,0,,,non_entre
+john_victor__nottingham_forest,mpg_championship_player_221389,14,mpg_championship_match_2645333,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 ezri_konsa__arsenal,mpg_championship_player_199798,1,mpg_championship_match_2645201,Aston Villa,,0,0,,0,0,0,,,non_convoque
 ezri_konsa__arsenal,mpg_championship_player_199798,2,mpg_championship_match_2645206,Arsenal,5,1,0,21,0,0,0,,,
 ezri_konsa__arsenal,mpg_championship_player_199798,3,mpg_championship_match_2645215,Arsenal,6,1,1,95,0,0,0,,,
@@ -285,6 +306,7 @@ ezri_konsa__arsenal,mpg_championship_player_199798,10,mpg_championship_match_264
 ezri_konsa__arsenal,mpg_championship_player_199798,11,mpg_championship_match_2645303,Arsenal,5,1,1,100,0,0,0,,,
 ezri_konsa__arsenal,mpg_championship_player_199798,12,mpg_championship_match_2645305,Arsenal,5,1,1,98,0,0,0,,,
 ezri_konsa__arsenal,mpg_championship_player_199798,13,mpg_championship_match_2645317,Arsenal,,0,0,,0,0,0,,,non_entre
+ezri_konsa__arsenal,mpg_championship_player_199798,14,mpg_championship_match_2645334,Arsenal,5.5,1,1,94,0,0,0,,,
 james_tarkowski__everton,mpg_championship_player_17761,1,mpg_championship_match_2645197,Everton,6,1,1,98,0,0,0,,,
 james_tarkowski__everton,mpg_championship_player_17761,2,mpg_championship_match_2645205,Everton,7,1,1,95,1,0,0,,,
 james_tarkowski__everton,mpg_championship_player_17761,3,mpg_championship_match_2645218,Everton,5,1,1,97,0,0,0,,,
@@ -298,6 +320,7 @@ james_tarkowski__everton,mpg_championship_player_17761,10,mpg_championship_match
 james_tarkowski__everton,mpg_championship_player_17761,11,mpg_championship_match_2645297,Everton,3.5,1,1,95,0,0,0,,,
 james_tarkowski__everton,mpg_championship_player_17761,12,mpg_championship_match_2645308,Everton,,0,0,,0,0,0,,,suspendu
 james_tarkowski__everton,mpg_championship_player_17761,13,mpg_championship_match_2645316,Everton,,0,0,,0,0,0,,,suspendu
+james_tarkowski__everton,mpg_championship_player_17761,14,mpg_championship_match_2645329,Everton,,0,0,,0,0,0,,,suspendu
 riccardo_calafiori__arsenal,mpg_championship_player_466075,1,mpg_championship_match_2645195,Arsenal,7,1,1,95,0,1,0,,,
 riccardo_calafiori__arsenal,mpg_championship_player_466075,2,mpg_championship_match_2645206,Arsenal,6.5,1,1,100,0,1,0,,,
 riccardo_calafiori__arsenal,mpg_championship_player_466075,3,mpg_championship_match_2645215,Arsenal,4.5,1,1,95,0,0,0,,,
@@ -311,6 +334,7 @@ riccardo_calafiori__arsenal,mpg_championship_player_466075,10,mpg_championship_m
 riccardo_calafiori__arsenal,mpg_championship_player_466075,11,mpg_championship_match_2645303,Arsenal,4.5,1,1,100,0,0,0,,,
 riccardo_calafiori__arsenal,mpg_championship_player_466075,12,mpg_championship_match_2645305,Arsenal,4.5,1,1,45,0,0,0,,,
 riccardo_calafiori__arsenal,mpg_championship_player_466075,13,mpg_championship_match_2645317,Arsenal,,0,0,,0,0,0,,,non_entre
+riccardo_calafiori__arsenal,mpg_championship_player_466075,14,mpg_championship_match_2645334,Arsenal,5,1,1,61,0,0,0,,,
 nathan_collins__brentford,mpg_championship_player_432830,1,mpg_championship_match_2645196,Brentford,6,1,1,95,0,0,0,,,
 nathan_collins__brentford,mpg_championship_player_432830,2,mpg_championship_match_2645210,Brentford,6,1,1,94,0,0,0,,,
 nathan_collins__brentford,mpg_championship_player_432830,3,mpg_championship_match_2645216,Brentford,5,1,1,97,0,0,0,,,
@@ -324,6 +348,7 @@ nathan_collins__brentford,mpg_championship_player_432830,10,mpg_championship_mat
 nathan_collins__brentford,mpg_championship_player_432830,11,mpg_championship_match_2645297,Brentford,,0,0,,0,0,0,,,blesse
 nathan_collins__brentford,mpg_championship_player_432830,12,mpg_championship_match_2645312,Brentford,,0,0,,0,0,0,,,blesse
 nathan_collins__brentford,mpg_championship_player_432830,13,mpg_championship_match_2645317,Brentford,,0,0,,0,0,0,,,blesse
+nathan_collins__brentford,mpg_championship_player_432830,14,mpg_championship_match_2645327,Brentford,,0,0,,0,0,0,,,blesse
 jarrad_branthwaite__everton,mpg_championship_player_480455,1,mpg_championship_match_2645197,Everton,6,1,1,98,0,0,0,,,
 jarrad_branthwaite__everton,mpg_championship_player_480455,2,mpg_championship_match_2645205,Everton,5.5,1,1,95,0,0,0,,,
 jarrad_branthwaite__everton,mpg_championship_player_480455,3,mpg_championship_match_2645218,Everton,5.5,1,1,97,0,0,0,,,
@@ -337,6 +362,7 @@ jarrad_branthwaite__everton,mpg_championship_player_480455,10,mpg_championship_m
 jarrad_branthwaite__everton,mpg_championship_player_480455,11,mpg_championship_match_2645297,Everton,3.5,1,1,95,0,0,0,,,
 jarrad_branthwaite__everton,mpg_championship_player_480455,12,mpg_championship_match_2645308,Everton,6,1,1,94,0,0,0,,,
 jarrad_branthwaite__everton,mpg_championship_player_480455,13,mpg_championship_match_2645316,Everton,5,1,1,96,0,0,0,,,
+jarrad_branthwaite__everton,mpg_championship_player_480455,14,mpg_championship_match_2645329,Everton,5,1,1,94,0,0,0,,,
 vitalii_mykolenko__everton,mpg_championship_player_224967,1,mpg_championship_match_2645197,Everton,5.5,1,1,98,0,0,0,,,
 vitalii_mykolenko__everton,mpg_championship_player_224967,2,mpg_championship_match_2645205,Everton,5,1,1,95,0,0,0,,,
 vitalii_mykolenko__everton,mpg_championship_player_224967,3,mpg_championship_match_2645218,Everton,5,1,1,97,0,0,0,,,
@@ -350,6 +376,7 @@ vitalii_mykolenko__everton,mpg_championship_player_224967,10,mpg_championship_ma
 vitalii_mykolenko__everton,mpg_championship_player_224967,11,mpg_championship_match_2645297,Everton,3,1,1,95,0,0,0,,,
 vitalii_mykolenko__everton,mpg_championship_player_224967,12,mpg_championship_match_2645308,Everton,5,1,1,94,0,0,0,,,
 vitalii_mykolenko__everton,mpg_championship_player_224967,13,mpg_championship_match_2645316,Everton,4,1,1,96,0,0,0,,,
+vitalii_mykolenko__everton,mpg_championship_player_224967,14,mpg_championship_match_2645329,Everton,4,1,1,94,0,0,0,,,
 dan_ballard__sunderland,mpg_championship_player_223827,1,mpg_championship_match_2645199,Sunderland,3.5,1,1,95,0,0,0,,,
 dan_ballard__sunderland,mpg_championship_player_223827,2,mpg_championship_match_2645213,Sunderland,5.5,1,1,95,0,0,0,,,
 dan_ballard__sunderland,mpg_championship_player_223827,3,mpg_championship_match_2645216,Sunderland,5.5,1,1,97,0,0,0,,,
@@ -363,6 +390,7 @@ dan_ballard__sunderland,mpg_championship_player_223827,10,mpg_championship_match
 dan_ballard__sunderland,mpg_championship_player_223827,11,mpg_championship_match_2645296,Sunderland,,0,0,,0,0,0,,,blesse
 dan_ballard__sunderland,mpg_championship_player_223827,12,mpg_championship_match_2645314,Sunderland,,0,0,,0,0,0,,,blesse
 dan_ballard__sunderland,mpg_championship_player_223827,13,mpg_championship_match_2645321,Sunderland,,0,0,,0,0,0,,,blesse
+dan_ballard__sunderland,mpg_championship_player_223827,14,mpg_championship_match_2645332,Sunderland,,0,0,,0,0,0,,,blesse
 morgan_gibbs_white__nottingham_forest,mpg_championship_player_222531,1,mpg_championship_match_2645200,Nottingham Forest,4.5,1,1,94,0,0,0,,,
 morgan_gibbs_white__nottingham_forest,mpg_championship_player_222531,2,mpg_championship_match_2645211,Nottingham Forest,7,1,1,96,1,1,0,,,
 morgan_gibbs_white__nottingham_forest,mpg_championship_player_222531,3,mpg_championship_match_2645224,Nottingham Forest,5,1,1,96,0,0,0,,,
@@ -376,6 +404,7 @@ morgan_gibbs_white__nottingham_forest,mpg_championship_player_222531,10,mpg_cham
 morgan_gibbs_white__nottingham_forest,mpg_championship_player_222531,11,mpg_championship_match_2645295,Nottingham Forest,5.5,1,1,95,0,0,0,,,
 morgan_gibbs_white__nottingham_forest,mpg_championship_player_222531,12,mpg_championship_match_2645313,Nottingham Forest,7,1,1,96,2,0,0,,,
 morgan_gibbs_white__nottingham_forest,mpg_championship_player_222531,13,mpg_championship_match_2645320,Nottingham Forest,6,1,1,96,0,1,0,,,
+morgan_gibbs_white__nottingham_forest,mpg_championship_player_222531,14,mpg_championship_match_2645333,Nottingham Forest,6,1,1,94,0,0,0,,,
 martin_degaard__arsenal,mpg_championship_player_184029,1,mpg_championship_match_2645195,Arsenal,7,1,1,95,1,0,0,,,
 martin_degaard__arsenal,mpg_championship_player_184029,2,mpg_championship_match_2645206,Arsenal,5,1,1,100,0,0,0,,,
 martin_degaard__arsenal,mpg_championship_player_184029,3,mpg_championship_match_2645215,Arsenal,7.5,1,1,95,1,0,0,,,
@@ -389,6 +418,7 @@ martin_degaard__arsenal,mpg_championship_player_184029,10,mpg_championship_match
 martin_degaard__arsenal,mpg_championship_player_184029,11,mpg_championship_match_2645303,Arsenal,4.5,1,1,94,0,1,0,,,
 martin_degaard__arsenal,mpg_championship_player_184029,12,mpg_championship_match_2645305,Arsenal,5,1,1,58,0,0,0,,,
 martin_degaard__arsenal,mpg_championship_player_184029,13,mpg_championship_match_2645317,Arsenal,6,1,1,95,0,0,0,,,
+martin_degaard__arsenal,mpg_championship_player_184029,14,mpg_championship_match_2645334,Arsenal,5,1,1,62,0,0,0,,,
 rayan__bournemouth,mpg_championship_player_499604,1,mpg_championship_match_2645202,Bournemouth,4.5,1,1,96,0,0,0,,,
 rayan__bournemouth,mpg_championship_player_499604,2,mpg_championship_match_2645205,Bournemouth,4.5,1,1,95,0,0,0,,,
 rayan__bournemouth,mpg_championship_player_499604,3,mpg_championship_match_2645223,Bournemouth,5,1,1,97,0,0,0,,,
@@ -402,6 +432,7 @@ rayan__bournemouth,mpg_championship_player_499604,10,mpg_championship_match_2645
 rayan__bournemouth,mpg_championship_player_499604,11,mpg_championship_match_2645295,Bournemouth,6,1,1,90,0,0,0,,,
 rayan__bournemouth,mpg_championship_player_499604,12,mpg_championship_match_2645309,Bournemouth,6,1,1,77,0,0,0,,,
 rayan__bournemouth,mpg_championship_player_499604,13,mpg_championship_match_2645315,Bournemouth,5.5,1,1,79,0,0,0,,,
+rayan__bournemouth,mpg_championship_player_499604,14,mpg_championship_match_2645325,Bournemouth,5,1,1,63,0,0,0,,,
 christos_tzolis__arsenal,mpg_championship_player_439509,1,mpg_championship_match_2645195,Arsenal,7,1,1,95,0,0,0,,,
 christos_tzolis__arsenal,mpg_championship_player_439509,2,mpg_championship_match_2645206,Arsenal,5,1,1,100,0,0,0,,,
 christos_tzolis__arsenal,mpg_championship_player_439509,3,mpg_championship_match_2645215,Arsenal,7,1,1,95,0,1,0,,,
@@ -415,6 +446,7 @@ christos_tzolis__arsenal,mpg_championship_player_439509,10,mpg_championship_matc
 christos_tzolis__arsenal,mpg_championship_player_439509,11,mpg_championship_match_2645303,Arsenal,4.5,1,0,30,0,0,0,,,
 christos_tzolis__arsenal,mpg_championship_player_439509,12,mpg_championship_match_2645305,Arsenal,5.5,1,1,58,0,0,0,,,
 christos_tzolis__arsenal,mpg_championship_player_439509,13,mpg_championship_match_2645317,Arsenal,4.5,1,0,16,0,0,0,,,
+christos_tzolis__arsenal,mpg_championship_player_439509,14,mpg_championship_match_2645334,Arsenal,,0,0,,0,0,0,,,non_entre
 tyler_adams__bournemouth,mpg_championship_player_200785,1,mpg_championship_match_2645202,Bournemouth,4.5,1,0,21,0,0,0,,,
 tyler_adams__bournemouth,mpg_championship_player_200785,2,mpg_championship_match_2645205,Bournemouth,5,1,0,26,0,0,0,,,
 tyler_adams__bournemouth,mpg_championship_player_200785,3,mpg_championship_match_2645223,Bournemouth,5.5,1,1,97,0,0,0,,,
@@ -428,6 +460,7 @@ tyler_adams__bournemouth,mpg_championship_player_200785,10,mpg_championship_matc
 tyler_adams__bournemouth,mpg_championship_player_200785,11,mpg_championship_match_2645295,Bournemouth,6,1,1,69,0,0,0,,,
 tyler_adams__bournemouth,mpg_championship_player_200785,12,mpg_championship_match_2645309,Bournemouth,5.5,1,1,97,0,0,0,,,
 tyler_adams__bournemouth,mpg_championship_player_200785,13,mpg_championship_match_2645315,Bournemouth,5.5,1,1,93,0,0,0,,,
+tyler_adams__bournemouth,mpg_championship_player_200785,14,mpg_championship_match_2645325,Bournemouth,4,1,1,63,0,0,0,,,
 myles_lewis_skelly__arsenal,mpg_championship_player_499169,1,mpg_championship_match_2645195,Arsenal,6,1,1,95,0,0,0,,,
 myles_lewis_skelly__arsenal,mpg_championship_player_499169,2,mpg_championship_match_2645206,Arsenal,5.5,1,1,100,0,0,0,,,
 myles_lewis_skelly__arsenal,mpg_championship_player_499169,3,mpg_championship_match_2645215,Arsenal,3.5,1,1,95,0,0,0,,,
@@ -441,6 +474,7 @@ myles_lewis_skelly__arsenal,mpg_championship_player_499169,10,mpg_championship_m
 myles_lewis_skelly__arsenal,mpg_championship_player_499169,11,mpg_championship_match_2645303,Arsenal,5,1,0,30,0,0,0,,,
 myles_lewis_skelly__arsenal,mpg_championship_player_499169,12,mpg_championship_match_2645305,Arsenal,5,1,0,40,0,0,0,,,
 myles_lewis_skelly__arsenal,mpg_championship_player_499169,13,mpg_championship_match_2645317,Arsenal,5,1,0,16,0,0,0,,,
+myles_lewis_skelly__arsenal,mpg_championship_player_499169,14,mpg_championship_match_2645334,Arsenal,4.5,1,0,13,0,0,0,,,
 alex_iwobi__fulham,mpg_championship_player_153133,1,mpg_championship_match_2645204,Fulham,4.5,1,1,95,0,0,0,,,
 alex_iwobi__fulham,mpg_championship_player_153133,2,mpg_championship_match_2645213,Fulham,6,1,1,95,0,0,0,,,
 alex_iwobi__fulham,mpg_championship_player_153133,3,mpg_championship_match_2645219,Fulham,4,1,1,95,0,0,0,,,
@@ -454,6 +488,7 @@ alex_iwobi__fulham,mpg_championship_player_153133,10,mpg_championship_match_2645
 alex_iwobi__fulham,mpg_championship_player_153133,11,mpg_championship_match_2645302,Fulham,5,1,1,70,0,0,0,,,
 alex_iwobi__fulham,mpg_championship_player_153133,12,mpg_championship_match_2645309,Fulham,4.5,1,1,75,0,0,0,,,
 alex_iwobi__fulham,mpg_championship_player_153133,13,mpg_championship_match_2645324,Fulham,5.5,1,1,64,0,0,0,,,
+alex_iwobi__fulham,mpg_championship_player_153133,14,mpg_championship_match_2645329,Fulham,5,1,0,35,0,0,0,,,
 leon_goretzka__aston_villa,mpg_championship_player_119090,1,,,,0,,,,,,,,pas_encore_au_club
 leon_goretzka__aston_villa,mpg_championship_player_119090,2,,,,0,,,,,,,,pas_encore_au_club
 leon_goretzka__aston_villa,mpg_championship_player_119090,3,mpg_championship_match_2645220,Aston Villa,,0,0,,0,0,0,,,non_convoque
@@ -467,6 +502,7 @@ leon_goretzka__aston_villa,mpg_championship_player_119090,10,mpg_championship_ma
 leon_goretzka__aston_villa,mpg_championship_player_119090,11,mpg_championship_match_2645296,Aston Villa,5,1,1,73,0,0,0,,,
 leon_goretzka__aston_villa,mpg_championship_player_119090,12,mpg_championship_match_2645310,Aston Villa,5,1,0,16,0,0,0,,,
 leon_goretzka__aston_villa,mpg_championship_player_119090,13,mpg_championship_match_2645316,Aston Villa,5,1,0,22,0,0,0,,,
+leon_goretzka__aston_villa,mpg_championship_player_119090,14,mpg_championship_match_2645326,Aston Villa,5,1,0,37,0,0,0,,,
 joao_pedro__chelsea,mpg_championship_player_475168,1,mpg_championship_match_2645204,Chelsea,7,1,1,95,1,1,0,,,
 joao_pedro__chelsea,mpg_championship_player_475168,2,mpg_championship_match_2645207,Chelsea,7,1,1,96,1,1,1,,,
 joao_pedro__chelsea,mpg_championship_player_475168,3,mpg_championship_match_2645215,Chelsea,4.5,1,1,95,0,0,0,,,
@@ -480,6 +516,7 @@ joao_pedro__chelsea,mpg_championship_player_475168,10,mpg_championship_match_264
 joao_pedro__chelsea,mpg_championship_player_475168,11,mpg_championship_match_2645298,Chelsea,,0,0,,0,0,0,,,blesse
 joao_pedro__chelsea,mpg_championship_player_475168,12,mpg_championship_match_2645313,Chelsea,,0,0,,0,0,0,,,blesse
 joao_pedro__chelsea,mpg_championship_player_475168,13,mpg_championship_match_2645318,Chelsea,,0,0,,0,0,0,,,blesse
+joao_pedro__chelsea,mpg_championship_player_475168,14,mpg_championship_match_2645328,Chelsea,,0,0,,0,0,0,,,blesse
 kai_havertz__arsenal,mpg_championship_player_219847,1,mpg_championship_match_2645195,Arsenal,6.5,1,1,95,1,0,0,,,
 kai_havertz__arsenal,mpg_championship_player_219847,2,mpg_championship_match_2645206,Arsenal,4.5,1,1,100,0,0,0,,,
 kai_havertz__arsenal,mpg_championship_player_219847,3,mpg_championship_match_2645215,Arsenal,7,1,1,95,1,0,0,,,
@@ -493,6 +530,7 @@ kai_havertz__arsenal,mpg_championship_player_219847,10,mpg_championship_match_26
 kai_havertz__arsenal,mpg_championship_player_219847,11,mpg_championship_match_2645303,Arsenal,6,1,1,94,0,1,0,,,
 kai_havertz__arsenal,mpg_championship_player_219847,12,mpg_championship_match_2645305,Arsenal,6,1,1,98,1,0,0,,,
 kai_havertz__arsenal,mpg_championship_player_219847,13,mpg_championship_match_2645317,Arsenal,4,1,0,10,0,0,0,,,
+kai_havertz__arsenal,mpg_championship_player_219847,14,mpg_championship_match_2645334,Arsenal,4.5,1,1,61,0,0,0,,,
 nicolas_jackson__aston_villa,mpg_championship_player_517052,1,mpg_championship_match_2645204,Chelsea,,0,0,,0,0,0,,,non_convoque
 nicolas_jackson__aston_villa,mpg_championship_player_517052,2,mpg_championship_match_2645206,Aston Villa,4,1,1,100,0,0,0,,,
 nicolas_jackson__aston_villa,mpg_championship_player_517052,3,mpg_championship_match_2645220,Aston Villa,5,1,1,94,0,0,0,,,
@@ -506,6 +544,7 @@ nicolas_jackson__aston_villa,mpg_championship_player_517052,10,mpg_championship_
 nicolas_jackson__aston_villa,mpg_championship_player_517052,11,mpg_championship_match_2645296,Aston Villa,4.5,1,1,73,0,0,0,,,
 nicolas_jackson__aston_villa,mpg_championship_player_517052,12,mpg_championship_match_2645310,Aston Villa,5.5,1,1,83,0,0,0,,,
 nicolas_jackson__aston_villa,mpg_championship_player_517052,13,mpg_championship_match_2645316,Aston Villa,5,1,1,74,0,0,0,,,
+nicolas_jackson__aston_villa,mpg_championship_player_517052,14,mpg_championship_match_2645326,Aston Villa,4.5,1,1,60,0,0,0,,,
 chuba_akpom__ipswich_town,mpg_championship_player_147675,1,mpg_championship_match_2645199,Ipswich Town,4.5,1,0,29,0,0,0,,,
 chuba_akpom__ipswich_town,mpg_championship_player_147675,2,mpg_championship_match_2645212,Ipswich Town,6,1,0,53,1,0,0,,,
 chuba_akpom__ipswich_town,mpg_championship_player_147675,3,mpg_championship_match_2645221,Ipswich Town,,0,0,,0,0,0,,,non_convoque
@@ -519,6 +558,7 @@ chuba_akpom__ipswich_town,mpg_championship_player_147675,10,mpg_championship_mat
 chuba_akpom__ipswich_town,mpg_championship_player_147675,11,mpg_championship_match_2645304,Ipswich Town,,0,0,,0,0,0,,,non_entre
 chuba_akpom__ipswich_town,mpg_championship_player_147675,12,mpg_championship_match_2645310,Ipswich Town,,0,0,,0,0,0,,,non_entre
 chuba_akpom__ipswich_town,mpg_championship_player_147675,13,mpg_championship_match_2645319,Ipswich Town,4,1,0,9,0,0,0,,,
+chuba_akpom__ipswich_town,mpg_championship_player_147675,14,mpg_championship_match_2645330,Ipswich Town,,0,0,,0,0,0,,,non_entre
 gianluigi_donnarumma__man_city,mpg_championship_player_204936,1,mpg_championship_match_2645202,Man. City,6,1,1,96,0,0,0,,,
 gianluigi_donnarumma__man_city,mpg_championship_player_204936,2,mpg_championship_match_2645209,Man. City,4,1,1,96,0,0,1,,,
 gianluigi_donnarumma__man_city,mpg_championship_player_204936,3,mpg_championship_match_2645222,Man. City,6.5,1,1,96,0,0,0,,,
@@ -532,6 +572,7 @@ gianluigi_donnarumma__man_city,mpg_championship_player_204936,10,mpg_championshi
 gianluigi_donnarumma__man_city,mpg_championship_player_204936,11,mpg_championship_match_2645302,Man. City,5.5,1,1,94,0,0,0,,,
 gianluigi_donnarumma__man_city,mpg_championship_player_204936,12,mpg_championship_match_2645305,Man. City,3.5,1,1,98,0,0,0,,,
 gianluigi_donnarumma__man_city,mpg_championship_player_204936,13,mpg_championship_match_2645322,Man. City,6,1,1,94,0,0,0,,,
+gianluigi_donnarumma__man_city,mpg_championship_player_204936,14,mpg_championship_match_2645327,Man. City,6,1,1,97,0,0,0,,,
 melker_ellborg__sunderland,mpg_championship_player_515046,1,mpg_championship_match_2645199,Sunderland,,0,0,,0,0,0,,,non_entre
 melker_ellborg__sunderland,mpg_championship_player_515046,2,mpg_championship_match_2645213,Sunderland,,0,0,,0,0,0,,,non_entre
 melker_ellborg__sunderland,mpg_championship_player_515046,3,mpg_championship_match_2645216,Sunderland,,0,0,,0,0,0,,,non_entre
@@ -545,6 +586,7 @@ melker_ellborg__sunderland,mpg_championship_player_515046,10,mpg_championship_ma
 melker_ellborg__sunderland,mpg_championship_player_515046,11,mpg_championship_match_2645296,Sunderland,,0,0,,0,0,0,,,non_entre
 melker_ellborg__sunderland,mpg_championship_player_515046,12,mpg_championship_match_2645314,Sunderland,,0,0,,0,0,0,,,non_entre
 melker_ellborg__sunderland,mpg_championship_player_515046,13,mpg_championship_match_2645321,Sunderland,,0,0,,0,0,0,,,non_entre
+melker_ellborg__sunderland,mpg_championship_player_515046,14,mpg_championship_match_2645332,Sunderland,,0,0,,0,0,0,,,non_entre
 nico_o_reilly__man_city,mpg_championship_player_472769,1,mpg_championship_match_2645202,Man. City,5,1,1,96,0,0,0,,,
 nico_o_reilly__man_city,mpg_championship_player_472769,2,mpg_championship_match_2645209,Man. City,4.5,1,1,96,0,0,0,,,
 nico_o_reilly__man_city,mpg_championship_player_472769,3,mpg_championship_match_2645222,Man. City,,0,0,,0,0,0,,,non_convoque
@@ -558,6 +600,7 @@ nico_o_reilly__man_city,mpg_championship_player_472769,10,mpg_championship_match
 nico_o_reilly__man_city,mpg_championship_player_472769,11,mpg_championship_match_2645302,Man. City,4.5,1,1,78,0,0,0,,,
 nico_o_reilly__man_city,mpg_championship_player_472769,12,mpg_championship_match_2645305,Man. City,5,1,0,31,0,0,0,,,
 nico_o_reilly__man_city,mpg_championship_player_472769,13,mpg_championship_match_2645322,Man. City,4,1,0,12,0,0,0,,,
+nico_o_reilly__man_city,mpg_championship_player_472769,14,mpg_championship_match_2645327,Man. City,5.5,1,1,77,0,0,0,,,
 maxence_lacroix__chelsea,mpg_championship_player_437499,1,mpg_championship_match_2645204,Chelsea,6,1,1,95,0,1,0,,,
 maxence_lacroix__chelsea,mpg_championship_player_437499,2,mpg_championship_match_2645207,Chelsea,4.5,1,1,96,0,0,0,,,
 maxence_lacroix__chelsea,mpg_championship_player_437499,3,mpg_championship_match_2645215,Chelsea,4.5,1,1,95,0,0,0,,,
@@ -571,6 +614,7 @@ maxence_lacroix__chelsea,mpg_championship_player_437499,10,mpg_championship_matc
 maxence_lacroix__chelsea,mpg_championship_player_437499,11,mpg_championship_match_2645298,Chelsea,,0,0,,0,0,0,,,blesse
 maxence_lacroix__chelsea,mpg_championship_player_437499,12,mpg_championship_match_2645313,Chelsea,,0,0,,0,0,0,,,blesse
 maxence_lacroix__chelsea,mpg_championship_player_437499,13,mpg_championship_match_2645318,Chelsea,,0,0,,0,0,0,,,blesse
+maxence_lacroix__chelsea,mpg_championship_player_437499,14,mpg_championship_match_2645328,Chelsea,,0,0,,0,0,0,,,blesse
 reece_james__chelsea,mpg_championship_player_225796,1,mpg_championship_match_2645204,Chelsea,5,1,1,95,0,0,0,,,
 reece_james__chelsea,mpg_championship_player_225796,2,mpg_championship_match_2645207,Chelsea,5,1,0,28,0,0,0,,,
 reece_james__chelsea,mpg_championship_player_225796,3,mpg_championship_match_2645215,Chelsea,5.5,1,1,95,0,0,0,,,
@@ -584,6 +628,7 @@ reece_james__chelsea,mpg_championship_player_225796,10,mpg_championship_match_26
 reece_james__chelsea,mpg_championship_player_225796,11,mpg_championship_match_2645298,Chelsea,,0,0,,0,0,0,,,blesse
 reece_james__chelsea,mpg_championship_player_225796,12,mpg_championship_match_2645313,Chelsea,,0,0,,0,0,0,,,blesse
 reece_james__chelsea,mpg_championship_player_225796,13,mpg_championship_match_2645318,Chelsea,,0,0,,0,0,0,,,blesse
+reece_james__chelsea,mpg_championship_player_225796,14,mpg_championship_match_2645328,Chelsea,,0,0,,0,0,0,,,blesse
 nobel_mendy__hull_city,mpg_championship_player_606930,1,mpg_championship_match_2645198,Hull City,7.5,1,1,97,1,0,0,,,
 nobel_mendy__hull_city,mpg_championship_player_606930,2,mpg_championship_match_2645208,Hull City,6,1,1,96,0,0,0,,,
 nobel_mendy__hull_city,mpg_championship_player_606930,3,mpg_championship_match_2645220,Hull City,6,1,1,94,0,0,0,,,
@@ -597,6 +642,7 @@ nobel_mendy__hull_city,mpg_championship_player_606930,10,mpg_championship_match_
 nobel_mendy__hull_city,mpg_championship_player_606930,11,mpg_championship_match_2645300,Hull City,6,1,1,96,0,0,0,,,
 nobel_mendy__hull_city,mpg_championship_player_606930,12,mpg_championship_match_2645307,Hull City,4.5,1,1,97,0,0,0,,,
 nobel_mendy__hull_city,mpg_championship_player_606930,13,mpg_championship_match_2645320,Hull City,5.5,1,1,96,0,0,0,,,
+nobel_mendy__hull_city,mpg_championship_player_606930,14,mpg_championship_match_2645325,Hull City,6,1,1,97,0,0,0,,,
 malo_gusto__chelsea,mpg_championship_player_482609,1,mpg_championship_match_2645204,Chelsea,4.5,1,1,95,0,0,0,,,
 malo_gusto__chelsea,mpg_championship_player_482609,2,mpg_championship_match_2645207,Chelsea,4.5,1,1,96,0,0,0,,,
 malo_gusto__chelsea,mpg_championship_player_482609,3,mpg_championship_match_2645215,Chelsea,5.5,1,0,35,0,0,0,,,
@@ -610,6 +656,7 @@ malo_gusto__chelsea,mpg_championship_player_482609,10,mpg_championship_match_264
 malo_gusto__chelsea,mpg_championship_player_482609,11,mpg_championship_match_2645298,Chelsea,5,1,0,24,0,0,0,,,
 malo_gusto__chelsea,mpg_championship_player_482609,12,mpg_championship_match_2645313,Chelsea,,0,0,,0,0,0,,,non_entre
 malo_gusto__chelsea,mpg_championship_player_482609,13,mpg_championship_match_2645318,Chelsea,5,1,1,62,0,0,0,,,
+malo_gusto__chelsea,mpg_championship_player_482609,14,mpg_championship_match_2645328,Chelsea,5,1,0,23,0,0,0,,,
 trai_hume__sunderland,mpg_championship_player_487676,1,mpg_championship_match_2645199,Sunderland,6,1,1,95,0,0,0,,,
 trai_hume__sunderland,mpg_championship_player_487676,2,mpg_championship_match_2645213,Sunderland,6,1,1,95,0,0,0,,,
 trai_hume__sunderland,mpg_championship_player_487676,3,mpg_championship_match_2645216,Sunderland,5.5,1,0,33,0,0,0,,,
@@ -623,6 +670,7 @@ trai_hume__sunderland,mpg_championship_player_487676,10,mpg_championship_match_2
 trai_hume__sunderland,mpg_championship_player_487676,11,mpg_championship_match_2645296,Sunderland,5.5,1,1,94,0,0,0,,,
 trai_hume__sunderland,mpg_championship_player_487676,12,mpg_championship_match_2645314,Sunderland,5.5,1,1,97,0,0,0,,,
 trai_hume__sunderland,mpg_championship_player_487676,13,mpg_championship_match_2645321,Sunderland,5.5,1,1,99,0,1,0,,,
+trai_hume__sunderland,mpg_championship_player_487676,14,mpg_championship_match_2645332,Sunderland,7,1,1,94,1,0,0,,,
 andy_robertson__tottenham,mpg_championship_player_122798,1,mpg_championship_match_2645196,Tottenham,5,1,1,95,0,0,0,,,
 andy_robertson__tottenham,mpg_championship_player_122798,2,mpg_championship_match_2645214,Tottenham,4.5,1,1,95,0,0,0,,,
 andy_robertson__tottenham,mpg_championship_player_122798,3,mpg_championship_match_2645224,Tottenham,5,1,0,35,0,0,0,,,
@@ -635,7 +683,8 @@ andy_robertson__tottenham,mpg_championship_player_122798,9,mpg_championship_matc
 andy_robertson__tottenham,mpg_championship_player_122798,10,mpg_championship_match_2645291,Tottenham,4.5,1,1,95,0,0,0,,,
 andy_robertson__tottenham,mpg_championship_player_122798,11,mpg_championship_match_2645304,Tottenham,5,1,0,17,0,0,0,,,
 andy_robertson__tottenham,mpg_championship_player_122798,12,mpg_championship_match_2645314,Tottenham,6.5,1,1,91,0,1,0,,,
-andy_robertson__tottenham,mpg_championship_player_122798,13,mpg_championship_match_2645324,Tottenham,5,1,0,22,0,0,0,,,
+andy_robertson__tottenham,mpg_championship_player_122798,13,mpg_championship_match_2645324,Tottenham,5,1,0,21,0,0,0,,,
+andy_robertson__tottenham,mpg_championship_player_122798,14,mpg_championship_match_2645334,Tottenham,6,1,1,94,0,1,0,,,
 cole_palmer__chelsea,mpg_championship_player_244851,1,mpg_championship_match_2645204,Chelsea,8,1,1,95,1,1,0,,,
 cole_palmer__chelsea,mpg_championship_player_244851,2,mpg_championship_match_2645207,Chelsea,6.5,1,1,96,1,0,0,,,
 cole_palmer__chelsea,mpg_championship_player_244851,3,mpg_championship_match_2645215,Chelsea,4.5,1,1,95,0,0,0,,,
@@ -649,6 +698,7 @@ cole_palmer__chelsea,mpg_championship_player_244851,10,mpg_championship_match_26
 cole_palmer__chelsea,mpg_championship_player_244851,11,mpg_championship_match_2645298,Chelsea,3.5,1,1,97,0,0,0,,,
 cole_palmer__chelsea,mpg_championship_player_244851,12,mpg_championship_match_2645313,Chelsea,5,1,1,96,0,0,0,,,
 cole_palmer__chelsea,mpg_championship_player_244851,13,mpg_championship_match_2645318,Chelsea,6.5,1,1,98,0,0,0,,,
+cole_palmer__chelsea,mpg_championship_player_244851,14,mpg_championship_match_2645328,Chelsea,6.5,1,1,83,0,0,0,,,
 ryan_gravenberch__liverpool,mpg_championship_player_441266,1,mpg_championship_match_2645203,Liverpool,5,1,1,100,0,1,0,,,
 ryan_gravenberch__liverpool,mpg_championship_player_441266,2,mpg_championship_match_2645211,Liverpool,4.5,1,0,25,0,0,0,,,
 ryan_gravenberch__liverpool,mpg_championship_player_441266,3,mpg_championship_match_2645221,Liverpool,5,1,0,32,0,0,0,,,
@@ -662,6 +712,7 @@ ryan_gravenberch__liverpool,mpg_championship_player_441266,10,mpg_championship_m
 ryan_gravenberch__liverpool,mpg_championship_player_441266,11,mpg_championship_match_2645301,Liverpool,,0,0,,0,0,0,,,non_convoque
 ryan_gravenberch__liverpool,mpg_championship_player_441266,12,mpg_championship_match_2645308,Liverpool,,0,0,,0,0,0,,,non_entre
 ryan_gravenberch__liverpool,mpg_championship_player_441266,13,mpg_championship_match_2645321,Liverpool,,0,0,,0,0,0,,,blesse
+ryan_gravenberch__liverpool,mpg_championship_player_441266,14,mpg_championship_match_2645328,Liverpool,,0,0,,0,0,0,,,non_entre
 eberechi_eze__arsenal,mpg_championship_player_232413,1,mpg_championship_match_2645195,Arsenal,5,1,0,19,0,0,0,,,
 eberechi_eze__arsenal,mpg_championship_player_232413,2,mpg_championship_match_2645206,Arsenal,5,1,0,55,0,0,0,,,
 eberechi_eze__arsenal,mpg_championship_player_232413,3,mpg_championship_match_2645215,Arsenal,,0,0,,0,0,0,,,non_entre
@@ -675,6 +726,7 @@ eberechi_eze__arsenal,mpg_championship_player_232413,10,mpg_championship_match_2
 eberechi_eze__arsenal,mpg_championship_player_232413,11,mpg_championship_match_2645303,Arsenal,6.5,1,1,70,1,0,0,,,
 eberechi_eze__arsenal,mpg_championship_player_232413,12,mpg_championship_match_2645305,Arsenal,5.5,1,0,40,0,0,0,,,
 eberechi_eze__arsenal,mpg_championship_player_232413,13,mpg_championship_match_2645317,Arsenal,7,1,1,95,1,0,0,,,
+eberechi_eze__arsenal,mpg_championship_player_232413,14,mpg_championship_match_2645334,Arsenal,6.5,1,1,94,0,0,0,,,
 dango_ouattara__brentford,mpg_championship_player_533463,1,mpg_championship_match_2645196,Brentford,5.5,1,1,95,0,0,0,,,
 dango_ouattara__brentford,mpg_championship_player_533463,2,mpg_championship_match_2645210,Brentford,5.5,1,0,33,0,0,0,,,
 dango_ouattara__brentford,mpg_championship_player_533463,3,mpg_championship_match_2645216,Brentford,5.5,1,1,97,0,0,0,,,
@@ -688,6 +740,7 @@ dango_ouattara__brentford,mpg_championship_player_533463,10,mpg_championship_mat
 dango_ouattara__brentford,mpg_championship_player_533463,11,mpg_championship_match_2645297,Brentford,6.5,1,1,66,0,0,0,,,
 dango_ouattara__brentford,mpg_championship_player_533463,12,mpg_championship_match_2645312,Brentford,8,1,1,87,0,3,0,,,
 dango_ouattara__brentford,mpg_championship_player_533463,13,mpg_championship_match_2645317,Brentford,7,1,1,95,1,0,0,,,
+dango_ouattara__brentford,mpg_championship_player_533463,14,mpg_championship_match_2645327,Brentford,5,1,1,97,0,0,0,,,
 martin_zubimendi__arsenal,mpg_championship_player_481655,1,mpg_championship_match_2645195,Arsenal,5,1,0,27,0,0,0,,,
 martin_zubimendi__arsenal,mpg_championship_player_481655,2,mpg_championship_match_2645206,Arsenal,5,1,0,15,0,0,0,,,
 martin_zubimendi__arsenal,mpg_championship_player_481655,3,mpg_championship_match_2645215,Arsenal,4.5,1,0,28,0,0,0,,,
@@ -701,6 +754,7 @@ martin_zubimendi__arsenal,mpg_championship_player_481655,10,mpg_championship_mat
 martin_zubimendi__arsenal,mpg_championship_player_481655,11,mpg_championship_match_2645303,Arsenal,,0,0,,0,0,0,,,blesse
 martin_zubimendi__arsenal,mpg_championship_player_481655,12,mpg_championship_match_2645305,Arsenal,,0,0,,0,0,0,,,blesse
 martin_zubimendi__arsenal,mpg_championship_player_481655,13,mpg_championship_match_2645317,Arsenal,,0,0,,0,0,0,,,blesse
+martin_zubimendi__arsenal,mpg_championship_player_481655,14,mpg_championship_match_2645334,Arsenal,,0,0,,0,0,0,,,blesse
 malick_yalcouye__brighton,mpg_championship_player_611695,1,mpg_championship_match_2645201,Brighton,5,1,0,9,0,0,0,,,
 malick_yalcouye__brighton,mpg_championship_player_611695,2,mpg_championship_match_2645207,Brighton,7,1,1,96,1,0,0,,,
 malick_yalcouye__brighton,mpg_championship_player_611695,3,mpg_championship_match_2645217,Brighton,5.5,1,1,95,0,0,0,,,
@@ -714,6 +768,7 @@ malick_yalcouye__brighton,mpg_championship_player_611695,10,mpg_championship_mat
 malick_yalcouye__brighton,mpg_championship_player_611695,11,mpg_championship_match_2645300,Brighton,,0,0,,0,0,0,,,non_convoque
 malick_yalcouye__brighton,mpg_championship_player_611695,12,mpg_championship_match_2645306,Brighton,,0,0,,0,0,0,,,blesse
 malick_yalcouye__brighton,mpg_championship_player_611695,13,mpg_championship_match_2645315,Brighton,,0,0,,0,0,0,,,blesse
+malick_yalcouye__brighton,mpg_championship_player_611695,14,mpg_championship_match_2645333,Brighton,,0,0,,0,0,0,,,blesse
 pedro_neto__chelsea,mpg_championship_player_247632,1,mpg_championship_match_2645204,Chelsea,5,1,0,19,0,0,0,,,
 pedro_neto__chelsea,mpg_championship_player_247632,2,mpg_championship_match_2645207,Chelsea,6.5,1,1,96,1,0,0,,,
 pedro_neto__chelsea,mpg_championship_player_247632,3,mpg_championship_match_2645215,Chelsea,4,1,1,95,0,0,0,,,
@@ -727,6 +782,7 @@ pedro_neto__chelsea,mpg_championship_player_247632,10,mpg_championship_match_264
 pedro_neto__chelsea,mpg_championship_player_247632,11,mpg_championship_match_2645298,Chelsea,5,1,0,33,0,0,0,,,
 pedro_neto__chelsea,mpg_championship_player_247632,12,mpg_championship_match_2645313,Chelsea,7,1,1,96,0,1,0,,,
 pedro_neto__chelsea,mpg_championship_player_247632,13,mpg_championship_match_2645318,Chelsea,6.5,1,1,98,0,0,0,,,
+pedro_neto__chelsea,mpg_championship_player_247632,14,mpg_championship_match_2645328,Chelsea,7,1,1,83,0,1,0,,,
 alexander_isak__liverpool,mpg_championship_player_219168,1,mpg_championship_match_2645203,Liverpool,5,1,1,100,0,0,0,,,
 alexander_isak__liverpool,mpg_championship_player_219168,2,mpg_championship_match_2645211,Liverpool,6,1,1,96,1,0,0,,,
 alexander_isak__liverpool,mpg_championship_player_219168,3,mpg_championship_match_2645221,Liverpool,7,1,1,96,2,0,0,,,
@@ -740,6 +796,7 @@ alexander_isak__liverpool,mpg_championship_player_219168,10,mpg_championship_mat
 alexander_isak__liverpool,mpg_championship_player_219168,11,mpg_championship_match_2645301,Liverpool,6,1,1,85,0,0,0,,,
 alexander_isak__liverpool,mpg_championship_player_219168,12,mpg_championship_match_2645308,Liverpool,4,1,1,94,0,0,0,,,
 alexander_isak__liverpool,mpg_championship_player_219168,13,mpg_championship_match_2645321,Liverpool,4,1,1,99,0,0,0,,,
+alexander_isak__liverpool,mpg_championship_player_219168,14,mpg_championship_match_2645328,Liverpool,5,1,1,64,0,0,0,,,
 viktor_gyokeres__arsenal,mpg_championship_player_224117,1,mpg_championship_match_2645195,Arsenal,,0,0,,0,0,0,,,non_entre
 viktor_gyokeres__arsenal,mpg_championship_player_224117,2,mpg_championship_match_2645206,Arsenal,,0,0,,0,0,0,,,non_entre
 viktor_gyokeres__arsenal,mpg_championship_player_224117,3,mpg_championship_match_2645215,Arsenal,4.5,1,0,17,0,0,0,,,
@@ -753,6 +810,7 @@ viktor_gyokeres__arsenal,mpg_championship_player_224117,10,mpg_championship_matc
 viktor_gyokeres__arsenal,mpg_championship_player_224117,11,mpg_championship_match_2645303,Arsenal,4,1,0,6,0,0,0,,,
 viktor_gyokeres__arsenal,mpg_championship_player_224117,12,mpg_championship_match_2645305,Arsenal,4.5,1,0,40,0,0,0,,,
 viktor_gyokeres__arsenal,mpg_championship_player_224117,13,mpg_championship_match_2645317,Arsenal,5.5,1,1,85,0,0,0,,,
+viktor_gyokeres__arsenal,mpg_championship_player_224117,14,mpg_championship_match_2645334,Arsenal,4,1,0,33,0,0,0,,,
 dominic_solanke__tottenham,mpg_championship_player_154566,1,mpg_championship_match_2645196,Tottenham,4.5,1,0,27,0,0,0,,,
 dominic_solanke__tottenham,mpg_championship_player_154566,2,mpg_championship_match_2645214,Tottenham,4.5,1,0,20,0,0,0,,,
 dominic_solanke__tottenham,mpg_championship_player_154566,3,mpg_championship_match_2645224,Tottenham,4,1,0,12,0,0,0,,,
@@ -766,6 +824,7 @@ dominic_solanke__tottenham,mpg_championship_player_154566,10,mpg_championship_ma
 dominic_solanke__tottenham,mpg_championship_player_154566,11,mpg_championship_match_2645304,Tottenham,7,1,1,64,1,0,0,,,
 dominic_solanke__tottenham,mpg_championship_player_154566,12,mpg_championship_match_2645314,Tottenham,5,1,1,97,0,0,0,,,
 dominic_solanke__tottenham,mpg_championship_player_154566,13,mpg_championship_match_2645324,Tottenham,,0,0,,0,0,0,,,non_entre
+dominic_solanke__tottenham,mpg_championship_player_154566,14,mpg_championship_match_2645334,Tottenham,4.5,1,1,94,0,0,0,,,
 ibrahim_mbaye__aston_villa,mpg_championship_player_638987,1,,,,0,,,,,,,,pas_encore_au_club
 ibrahim_mbaye__aston_villa,mpg_championship_player_638987,2,,,,0,,,,,,,,pas_encore_au_club
 ibrahim_mbaye__aston_villa,mpg_championship_player_638987,3,mpg_championship_match_2645220,Aston Villa,,0,0,,0,0,0,,,non_entre
@@ -779,6 +838,7 @@ ibrahim_mbaye__aston_villa,mpg_championship_player_638987,10,mpg_championship_ma
 ibrahim_mbaye__aston_villa,mpg_championship_player_638987,11,mpg_championship_match_2645296,Aston Villa,5,1,0,34,0,0,0,,,
 ibrahim_mbaye__aston_villa,mpg_championship_player_638987,12,mpg_championship_match_2645310,Aston Villa,4,1,0,26,0,0,0,,,
 ibrahim_mbaye__aston_villa,mpg_championship_player_638987,13,mpg_championship_match_2645316,Aston Villa,4,1,0,11,0,0,0,,,
+ibrahim_mbaye__aston_villa,mpg_championship_player_638987,14,mpg_championship_match_2645326,Aston Villa,7,1,0,52,1,1,0,,,
 lukas_hornicek__newcastle,mpg_championship_player_470551,1,mpg_championship_match_2645203,Newcastle,6,1,1,100,0,0,0,,,
 lukas_hornicek__newcastle,mpg_championship_player_470551,2,mpg_championship_match_2645214,Newcastle,7.5,1,1,95,0,0,0,,,
 lukas_hornicek__newcastle,mpg_championship_player_470551,3,mpg_championship_match_2645223,Newcastle,5,1,1,97,0,0,0,,,
@@ -792,6 +852,7 @@ lukas_hornicek__newcastle,mpg_championship_player_470551,10,mpg_championship_mat
 lukas_hornicek__newcastle,mpg_championship_player_470551,11,mpg_championship_match_2645303,Newcastle,4.5,1,1,100,0,0,0,,,
 lukas_hornicek__newcastle,mpg_championship_player_470551,12,mpg_championship_match_2645306,Newcastle,8,1,1,96,0,0,0,,,
 lukas_hornicek__newcastle,mpg_championship_player_470551,13,mpg_championship_match_2645323,Newcastle,6,1,1,96,0,0,0,,,
+lukas_hornicek__newcastle,mpg_championship_player_470551,14,mpg_championship_match_2645332,Newcastle,5.5,1,1,94,0,0,0,,,
 zion_suzuki__aston_villa,mpg_championship_player_433969,1,mpg_championship_match_2645201,Aston Villa,,0,0,,0,0,0,,,non_entre
 zion_suzuki__aston_villa,mpg_championship_player_433969,2,mpg_championship_match_2645206,Aston Villa,5,1,1,100,0,0,0,,,
 zion_suzuki__aston_villa,mpg_championship_player_433969,3,mpg_championship_match_2645220,Aston Villa,6,1,1,94,0,0,0,,,
@@ -805,6 +866,7 @@ zion_suzuki__aston_villa,mpg_championship_player_433969,10,mpg_championship_matc
 zion_suzuki__aston_villa,mpg_championship_player_433969,11,mpg_championship_match_2645296,Aston Villa,5.5,1,1,94,0,0,0,,,
 zion_suzuki__aston_villa,mpg_championship_player_433969,12,mpg_championship_match_2645310,Aston Villa,5,1,1,94,0,0,0,,,
 zion_suzuki__aston_villa,mpg_championship_player_433969,13,mpg_championship_match_2645316,Aston Villa,6,1,1,96,0,0,0,,,
+zion_suzuki__aston_villa,mpg_championship_player_433969,14,mpg_championship_match_2645326,Aston Villa,4,1,1,97,0,0,0,,,
 malick_thiaw__newcastle,mpg_championship_player_465642,1,mpg_championship_match_2645203,Newcastle,5,1,1,100,0,0,0,,,
 malick_thiaw__newcastle,mpg_championship_player_465642,2,mpg_championship_match_2645214,Newcastle,5.5,1,1,95,0,0,0,,,
 malick_thiaw__newcastle,mpg_championship_player_465642,3,mpg_championship_match_2645223,Newcastle,4,1,1,97,0,0,1,,,
@@ -818,6 +880,7 @@ malick_thiaw__newcastle,mpg_championship_player_465642,10,mpg_championship_match
 malick_thiaw__newcastle,mpg_championship_player_465642,11,mpg_championship_match_2645303,Newcastle,6,1,1,100,1,0,0,,,
 malick_thiaw__newcastle,mpg_championship_player_465642,12,mpg_championship_match_2645306,Newcastle,6,1,1,96,0,0,0,,,
 malick_thiaw__newcastle,mpg_championship_player_465642,13,mpg_championship_match_2645323,Newcastle,7,1,1,96,0,1,0,,,
+malick_thiaw__newcastle,mpg_championship_player_465642,14,mpg_championship_match_2645332,Newcastle,5.5,1,1,94,0,0,0,,,
 josko_gvardiol__man_city,mpg_championship_player_477424,1,mpg_championship_match_2645202,Man. City,6,1,1,96,1,0,0,,,
 josko_gvardiol__man_city,mpg_championship_player_477424,2,mpg_championship_match_2645209,Man. City,5,1,1,96,0,1,0,,,
 josko_gvardiol__man_city,mpg_championship_player_477424,3,mpg_championship_match_2645222,Man. City,5.5,1,1,96,0,0,0,,,
@@ -831,6 +894,7 @@ josko_gvardiol__man_city,mpg_championship_player_477424,10,mpg_championship_matc
 josko_gvardiol__man_city,mpg_championship_player_477424,11,mpg_championship_match_2645302,Man. City,5,1,0,16,0,0,0,,,
 josko_gvardiol__man_city,mpg_championship_player_477424,12,mpg_championship_match_2645305,Man. City,5,1,1,98,0,1,0,,,
 josko_gvardiol__man_city,mpg_championship_player_477424,13,mpg_championship_match_2645322,Man. City,5,1,1,94,0,0,0,,,
+josko_gvardiol__man_city,mpg_championship_player_477424,14,mpg_championship_match_2645327,Man. City,5,1,0,31,0,0,0,,,
 micky_van_de_ven__tottenham,mpg_championship_player_491279,1,mpg_championship_match_2645196,Tottenham,,0,0,,0,0,0,,,non_convoque
 micky_van_de_ven__tottenham,mpg_championship_player_491279,2,mpg_championship_match_2645214,Tottenham,4.5,1,1,95,0,0,0,,,
 micky_van_de_ven__tottenham,mpg_championship_player_491279,3,mpg_championship_match_2645224,Tottenham,6,1,1,96,0,0,0,,,
@@ -843,7 +907,8 @@ micky_van_de_ven__tottenham,mpg_championship_player_491279,9,mpg_championship_ma
 micky_van_de_ven__tottenham,mpg_championship_player_491279,10,mpg_championship_match_2645291,Tottenham,4,1,1,95,0,0,0,,,
 micky_van_de_ven__tottenham,mpg_championship_player_491279,11,mpg_championship_match_2645304,Tottenham,,0,0,,0,0,0,,,non_entre
 micky_van_de_ven__tottenham,mpg_championship_player_491279,12,mpg_championship_match_2645314,Tottenham,6,1,1,97,0,0,0,,,
-micky_van_de_ven__tottenham,mpg_championship_player_491279,13,mpg_championship_match_2645324,Tottenham,6,1,1,95,0,0,0,,,
+micky_van_de_ven__tottenham,mpg_championship_player_491279,13,mpg_championship_match_2645324,Tottenham,6,1,1,94,0,0,0,,,
+micky_van_de_ven__tottenham,mpg_championship_player_491279,14,mpg_championship_match_2645334,Tottenham,5.5,1,1,94,0,0,0,,,
 sven_botman__newcastle,mpg_championship_player_220237,1,mpg_championship_match_2645203,Newcastle,5,1,1,100,0,0,0,,,
 sven_botman__newcastle,mpg_championship_player_220237,2,mpg_championship_match_2645214,Newcastle,6,1,1,95,0,0,0,,,
 sven_botman__newcastle,mpg_championship_player_220237,3,mpg_championship_match_2645223,Newcastle,4,1,1,97,0,0,0,,,
@@ -857,6 +922,7 @@ sven_botman__newcastle,mpg_championship_player_220237,10,mpg_championship_match_
 sven_botman__newcastle,mpg_championship_player_220237,11,mpg_championship_match_2645303,Newcastle,5,1,0,8,0,0,0,,,
 sven_botman__newcastle,mpg_championship_player_220237,12,mpg_championship_match_2645306,Newcastle,,0,0,,0,0,0,,,non_entre
 sven_botman__newcastle,mpg_championship_player_220237,13,mpg_championship_match_2645323,Newcastle,,0,0,,0,0,0,,,non_entre
+sven_botman__newcastle,mpg_championship_player_220237,14,mpg_championship_match_2645332,Newcastle,,0,0,,0,0,0,,,non_entre
 matty_cash__aston_villa,mpg_championship_player_199796,1,mpg_championship_match_2645201,Aston Villa,3,1,1,95,0,0,0,,,
 matty_cash__aston_villa,mpg_championship_player_199796,2,mpg_championship_match_2645206,Aston Villa,5,1,1,100,0,0,0,,,
 matty_cash__aston_villa,mpg_championship_player_199796,3,mpg_championship_match_2645220,Aston Villa,4.5,1,1,94,0,0,0,,,
@@ -870,6 +936,7 @@ matty_cash__aston_villa,mpg_championship_player_199796,10,mpg_championship_match
 matty_cash__aston_villa,mpg_championship_player_199796,11,mpg_championship_match_2645296,Aston Villa,,0,0,,0,0,0,,,non_entre
 matty_cash__aston_villa,mpg_championship_player_199796,12,mpg_championship_match_2645310,Aston Villa,5,1,0,26,0,0,0,,,
 matty_cash__aston_villa,mpg_championship_player_199796,13,mpg_championship_match_2645316,Aston Villa,5.5,1,1,96,0,0,0,,,
+matty_cash__aston_villa,mpg_championship_player_199796,14,mpg_championship_match_2645326,Aston Villa,4.5,1,1,45,0,0,0,,,
 tyrick_mitchell__crystal_palace,mpg_championship_player_244723,1,mpg_championship_match_2645197,Crystal Palace,4,1,1,98,0,0,0,,,
 tyrick_mitchell__crystal_palace,mpg_championship_player_244723,2,mpg_championship_match_2645209,Crystal Palace,3,1,1,96,0,0,0,,,
 tyrick_mitchell__crystal_palace,mpg_championship_player_244723,3,mpg_championship_match_2645219,Crystal Palace,7,1,1,95,2,0,0,,,
@@ -883,6 +950,7 @@ tyrick_mitchell__crystal_palace,mpg_championship_player_244723,10,mpg_championsh
 tyrick_mitchell__crystal_palace,mpg_championship_player_244723,11,mpg_championship_match_2645299,Crystal Palace,4,1,1,95,0,0,0,,,
 tyrick_mitchell__crystal_palace,mpg_championship_player_244723,12,mpg_championship_match_2645307,Crystal Palace,3,1,1,97,0,0,0,,,
 tyrick_mitchell__crystal_palace,mpg_championship_player_244723,13,mpg_championship_match_2645318,Crystal Palace,4.5,1,1,50,0,0,0,,,
+tyrick_mitchell__crystal_palace,mpg_championship_player_244723,14,mpg_championship_match_2645326,Crystal Palace,,0,0,,0,0,0,,,non_entre
 ethan_ampadu__leeds,mpg_championship_player_199598,1,mpg_championship_match_2645200,Leeds,6,1,1,94,0,0,0,,,
 ethan_ampadu__leeds,mpg_championship_player_199598,2,mpg_championship_match_2645210,Leeds,4.5,1,1,94,0,0,0,,,
 ethan_ampadu__leeds,mpg_championship_player_199598,3,mpg_championship_match_2645217,Leeds,4.5,1,1,95,0,0,0,,,
@@ -896,6 +964,7 @@ ethan_ampadu__leeds,mpg_championship_player_199598,10,mpg_championship_match_264
 ethan_ampadu__leeds,mpg_championship_player_199598,11,mpg_championship_match_2645298,Leeds,7,1,1,97,0,0,0,,,
 ethan_ampadu__leeds,mpg_championship_player_199598,12,mpg_championship_match_2645311,Leeds,6,1,1,93,0,1,0,,,
 ethan_ampadu__leeds,mpg_championship_player_199598,13,mpg_championship_match_2645322,Leeds,4.5,1,1,94,0,0,0,,,
+ethan_ampadu__leeds,mpg_championship_player_199598,14,mpg_championship_match_2645330,Leeds,4,1,1,95,0,0,0,,,
 dominik_szoboszlai__liverpool,mpg_championship_player_424876,1,mpg_championship_match_2645203,Liverpool,6,1,1,100,1,0,0,,,
 dominik_szoboszlai__liverpool,mpg_championship_player_424876,2,mpg_championship_match_2645211,Liverpool,6,1,1,96,0,0,0,,,
 dominik_szoboszlai__liverpool,mpg_championship_player_424876,3,mpg_championship_match_2645221,Liverpool,6,1,1,96,0,0,0,,,
@@ -909,6 +978,7 @@ dominik_szoboszlai__liverpool,mpg_championship_player_424876,10,mpg_championship
 dominik_szoboszlai__liverpool,mpg_championship_player_424876,11,mpg_championship_match_2645301,Liverpool,8,1,1,93,1,0,0,,,
 dominik_szoboszlai__liverpool,mpg_championship_player_424876,12,mpg_championship_match_2645308,Liverpool,6,1,1,94,1,0,0,,,
 dominik_szoboszlai__liverpool,mpg_championship_player_424876,13,mpg_championship_match_2645321,Liverpool,4.5,1,1,99,0,0,0,,,
+dominik_szoboszlai__liverpool,mpg_championship_player_424876,14,mpg_championship_match_2645328,Liverpool,4,1,1,91,0,0,0,,,
 jeremy_doku__man_city,mpg_championship_player_248875,1,mpg_championship_match_2645202,Man. City,,0,0,,0,0,0,,,non_convoque
 jeremy_doku__man_city,mpg_championship_player_248875,2,mpg_championship_match_2645209,Man. City,,0,0,,0,0,0,,,blesse
 jeremy_doku__man_city,mpg_championship_player_248875,3,mpg_championship_match_2645222,Man. City,,0,0,,0,0,0,,,blesse
@@ -922,6 +992,7 @@ jeremy_doku__man_city,mpg_championship_player_248875,10,mpg_championship_match_2
 jeremy_doku__man_city,mpg_championship_player_248875,11,mpg_championship_match_2645302,Man. City,5,1,1,94,0,0,0,,,
 jeremy_doku__man_city,mpg_championship_player_248875,12,mpg_championship_match_2645305,Man. City,5.5,1,1,67,0,0,0,,,
 jeremy_doku__man_city,mpg_championship_player_248875,13,mpg_championship_match_2645322,Man. City,6,1,1,82,0,1,0,,,
+jeremy_doku__man_city,mpg_championship_player_248875,14,mpg_championship_match_2645327,Man. City,4.5,1,0,31,0,0,0,,,
 quinten_timber__crystal_palace,mpg_championship_player_450063,1,,,,0,,,,,,,,pas_encore_au_club
 quinten_timber__crystal_palace,mpg_championship_player_450063,2,,,,0,,,,,,,,pas_encore_au_club
 quinten_timber__crystal_palace,mpg_championship_player_450063,3,mpg_championship_match_2645219,Crystal Palace,5,1,1,95,0,0,0,,,
@@ -935,6 +1006,7 @@ quinten_timber__crystal_palace,mpg_championship_player_450063,10,mpg_championshi
 quinten_timber__crystal_palace,mpg_championship_player_450063,11,mpg_championship_match_2645299,Crystal Palace,5.5,1,1,73,0,0,0,,,
 quinten_timber__crystal_palace,mpg_championship_player_450063,12,mpg_championship_match_2645307,Crystal Palace,6,1,0,52,0,1,0,,,
 quinten_timber__crystal_palace,mpg_championship_player_450063,13,mpg_championship_match_2645318,Crystal Palace,5,1,0,29,0,0,0,,,
+quinten_timber__crystal_palace,mpg_championship_player_450063,14,mpg_championship_match_2645326,Crystal Palace,4.5,1,0,20,0,0,0,,,
 enzo_le_fee__sunderland,mpg_championship_player_484420,1,mpg_championship_match_2645199,Sunderland,4.5,1,1,95,0,0,0,,,
 enzo_le_fee__sunderland,mpg_championship_player_484420,2,mpg_championship_match_2645213,Sunderland,6,1,1,95,0,0,0,,,
 enzo_le_fee__sunderland,mpg_championship_player_484420,3,mpg_championship_match_2645216,Sunderland,7,1,1,97,1,0,0,,,
@@ -948,6 +1020,7 @@ enzo_le_fee__sunderland,mpg_championship_player_484420,10,mpg_championship_match
 enzo_le_fee__sunderland,mpg_championship_player_484420,11,mpg_championship_match_2645296,Sunderland,5.5,1,1,94,0,0,0,,,
 enzo_le_fee__sunderland,mpg_championship_player_484420,12,mpg_championship_match_2645314,Sunderland,5,1,1,69,0,0,0,,,
 enzo_le_fee__sunderland,mpg_championship_player_484420,13,mpg_championship_match_2645321,Sunderland,,0,0,,0,0,0,,,blesse
+enzo_le_fee__sunderland,mpg_championship_player_484420,14,mpg_championship_match_2645332,Sunderland,,0,0,,0,0,0,,,blesse
 victor_munoz__liverpool,mpg_championship_player_551499,1,mpg_championship_match_2645203,Liverpool,6,1,0,37,0,0,0,,,
 victor_munoz__liverpool,mpg_championship_player_551499,2,mpg_championship_match_2645211,Liverpool,6,1,1,96,1,0,0,,,
 victor_munoz__liverpool,mpg_championship_player_551499,3,mpg_championship_match_2645221,Liverpool,5,1,1,96,0,0,0,,,
@@ -961,6 +1034,7 @@ victor_munoz__liverpool,mpg_championship_player_551499,10,mpg_championship_match
 victor_munoz__liverpool,mpg_championship_player_551499,11,mpg_championship_match_2645301,Liverpool,6,1,0,21,1,0,0,,,
 victor_munoz__liverpool,mpg_championship_player_551499,12,mpg_championship_match_2645308,Liverpool,4,1,0,20,0,0,0,,,
 victor_munoz__liverpool,mpg_championship_player_551499,13,mpg_championship_match_2645321,Liverpool,6,1,1,78,0,1,0,,,
+victor_munoz__liverpool,mpg_championship_player_551499,14,mpg_championship_match_2645328,Liverpool,4,1,1,96,0,0,0,,,
 emiliano_buendia__aston_villa,mpg_championship_player_195546,1,mpg_championship_match_2645201,Aston Villa,4,1,1,95,0,0,0,,,
 emiliano_buendia__aston_villa,mpg_championship_player_195546,2,mpg_championship_match_2645206,Aston Villa,4.5,1,1,100,0,0,0,,,
 emiliano_buendia__aston_villa,mpg_championship_player_195546,3,mpg_championship_match_2645220,Aston Villa,4.5,1,1,94,0,0,0,,,
@@ -974,6 +1048,7 @@ emiliano_buendia__aston_villa,mpg_championship_player_195546,10,mpg_championship
 emiliano_buendia__aston_villa,mpg_championship_player_195546,11,mpg_championship_match_2645296,Aston Villa,5.5,1,1,60,0,0,0,,,
 emiliano_buendia__aston_villa,mpg_championship_player_195546,12,mpg_championship_match_2645310,Aston Villa,,0,0,,0,0,0,,,non_entre
 emiliano_buendia__aston_villa,mpg_championship_player_195546,13,mpg_championship_match_2645316,Aston Villa,6,1,0,51,0,1,0,,,
+emiliano_buendia__aston_villa,mpg_championship_player_195546,14,mpg_championship_match_2645326,Aston Villa,5.5,1,1,97,0,0,0,,,
 oscar_bobb__fulham,mpg_championship_player_477555,1,mpg_championship_match_2645204,Fulham,4.5,1,1,95,0,0,0,,,
 oscar_bobb__fulham,mpg_championship_player_477555,2,mpg_championship_match_2645213,Fulham,5,1,1,95,0,0,0,,,
 oscar_bobb__fulham,mpg_championship_player_477555,3,mpg_championship_match_2645219,Fulham,5.5,1,1,95,0,0,0,,,
@@ -987,6 +1062,7 @@ oscar_bobb__fulham,mpg_championship_player_477555,10,mpg_championship_match_2645
 oscar_bobb__fulham,mpg_championship_player_477555,11,mpg_championship_match_2645302,Fulham,5.5,1,1,77,0,1,0,,,
 oscar_bobb__fulham,mpg_championship_player_477555,12,mpg_championship_match_2645309,Fulham,,0,0,,0,0,0,,,non_convoque
 oscar_bobb__fulham,mpg_championship_player_477555,13,mpg_championship_match_2645324,Fulham,,0,0,,0,0,0,,,blesse
+oscar_bobb__fulham,mpg_championship_player_477555,14,mpg_championship_match_2645329,Fulham,,0,0,,0,0,0,,,blesse
 evanilson__bournemouth,mpg_championship_player_444102,1,mpg_championship_match_2645202,Bournemouth,5.5,1,1,96,0,1,0,,,
 evanilson__bournemouth,mpg_championship_player_444102,2,mpg_championship_match_2645205,Bournemouth,6,1,1,95,0,1,0,,,
 evanilson__bournemouth,mpg_championship_player_444102,3,mpg_championship_match_2645223,Bournemouth,4,1,1,97,0,0,0,,,
@@ -1000,6 +1076,7 @@ evanilson__bournemouth,mpg_championship_player_444102,10,mpg_championship_match_
 evanilson__bournemouth,mpg_championship_player_444102,11,mpg_championship_match_2645295,Bournemouth,6.5,1,1,95,1,0,0,,,
 evanilson__bournemouth,mpg_championship_player_444102,12,mpg_championship_match_2645309,Bournemouth,6,1,1,85,0,1,0,,,
 evanilson__bournemouth,mpg_championship_player_444102,13,mpg_championship_match_2645315,Bournemouth,3.5,1,1,79,0,0,0,,,
+evanilson__bournemouth,mpg_championship_player_444102,14,mpg_championship_match_2645325,Bournemouth,4.5,1,1,97,0,0,0,,,
 gonzalo_garcia__fulham,mpg_championship_player_551466,1,mpg_championship_match_2645204,Fulham,6,1,1,95,1,0,0,,,
 gonzalo_garcia__fulham,mpg_championship_player_551466,2,mpg_championship_match_2645213,Fulham,4,1,1,95,0,0,0,,,
 gonzalo_garcia__fulham,mpg_championship_player_551466,3,mpg_championship_match_2645219,Fulham,5,1,1,95,0,0,0,,,
@@ -1012,7 +1089,8 @@ gonzalo_garcia__fulham,mpg_championship_player_551466,9,mpg_championship_match_2
 gonzalo_garcia__fulham,mpg_championship_player_551466,10,mpg_championship_match_2645289,Fulham,4.5,1,1,65,0,0,0,,,
 gonzalo_garcia__fulham,mpg_championship_player_551466,11,mpg_championship_match_2645302,Fulham,4.5,1,0,17,0,0,0,,,
 gonzalo_garcia__fulham,mpg_championship_player_551466,12,mpg_championship_match_2645309,Fulham,4.5,1,1,60,0,0,0,,,
-gonzalo_garcia__fulham,mpg_championship_player_551466,13,mpg_championship_match_2645324,Fulham,4.5,1,0,24,0,0,0,,,
+gonzalo_garcia__fulham,mpg_championship_player_551466,13,mpg_championship_match_2645324,Fulham,4.5,1,0,23,0,0,0,,,
+gonzalo_garcia__fulham,mpg_championship_player_551466,14,mpg_championship_match_2645329,Fulham,,0,0,,0,0,0,,,non_entre
 yoane_wissa__newcastle,mpg_championship_player_216646,1,mpg_championship_match_2645203,Newcastle,5,1,1,100,0,1,0,,,
 yoane_wissa__newcastle,mpg_championship_player_216646,2,mpg_championship_match_2645214,Newcastle,7,1,1,95,1,0,0,,,
 yoane_wissa__newcastle,mpg_championship_player_216646,3,mpg_championship_match_2645223,Newcastle,4.5,1,1,97,0,0,0,,,
@@ -1026,6 +1104,7 @@ yoane_wissa__newcastle,mpg_championship_player_216646,10,mpg_championship_match_
 yoane_wissa__newcastle,mpg_championship_player_216646,11,mpg_championship_match_2645303,Newcastle,4,1,0,17,0,0,0,,,
 yoane_wissa__newcastle,mpg_championship_player_216646,12,mpg_championship_match_2645306,Newcastle,4,1,0,29,0,0,0,,,
 yoane_wissa__newcastle,mpg_championship_player_216646,13,mpg_championship_match_2645323,Newcastle,5,1,0,30,0,0,0,,,
+yoane_wissa__newcastle,mpg_championship_player_216646,14,mpg_championship_match_2645332,Newcastle,,0,0,,0,0,0,,,non_entre
 omar_marmoush__tottenham,mpg_championship_player_438234,1,mpg_championship_match_2645202,Man. City,,0,0,,0,0,0,,,non_entre
 omar_marmoush__tottenham,mpg_championship_player_438234,2,mpg_championship_match_2645214,Tottenham,5,1,1,95,0,0,0,,,
 omar_marmoush__tottenham,mpg_championship_player_438234,3,mpg_championship_match_2645224,Tottenham,4,1,1,96,0,0,0,,,
@@ -1039,6 +1118,7 @@ omar_marmoush__tottenham,mpg_championship_player_438234,10,mpg_championship_matc
 omar_marmoush__tottenham,mpg_championship_player_438234,11,mpg_championship_match_2645304,Tottenham,5,1,0,32,0,0,0,,,
 omar_marmoush__tottenham,mpg_championship_player_438234,12,mpg_championship_match_2645314,Tottenham,5.5,1,1,71,0,0,0,,,
 omar_marmoush__tottenham,mpg_championship_player_438234,13,mpg_championship_match_2645324,Tottenham,5.5,1,1,84,0,1,0,,,
+omar_marmoush__tottenham,mpg_championship_player_438234,14,mpg_championship_match_2645334,Tottenham,4.5,1,0,5,0,0,0,,,
 yeremy_pino__crystal_palace,mpg_championship_player_488024,1,mpg_championship_match_2645197,Crystal Palace,5,1,0,43,0,0,0,,,
 yeremy_pino__crystal_palace,mpg_championship_player_488024,2,mpg_championship_match_2645209,Crystal Palace,5.5,1,1,96,0,0,0,,,
 yeremy_pino__crystal_palace,mpg_championship_player_488024,3,mpg_championship_match_2645219,Crystal Palace,6.5,1,1,95,0,0,0,,,
@@ -1052,6 +1132,7 @@ yeremy_pino__crystal_palace,mpg_championship_player_488024,10,mpg_championship_m
 yeremy_pino__crystal_palace,mpg_championship_player_488024,11,mpg_championship_match_2645299,Crystal Palace,7,1,1,79,1,1,0,,,
 yeremy_pino__crystal_palace,mpg_championship_player_488024,12,mpg_championship_match_2645307,Crystal Palace,,0,0,,0,0,0,,,suspendu
 yeremy_pino__crystal_palace,mpg_championship_player_488024,13,mpg_championship_match_2645318,Crystal Palace,5.5,1,1,69,0,0,0,,,
+yeremy_pino__crystal_palace,mpg_championship_player_488024,14,mpg_championship_match_2645326,Crystal Palace,7.5,1,1,77,1,1,0,,,
 senne_lammens__man_united,mpg_championship_player_465247,1,mpg_championship_match_2645198,Man. United,4,1,1,97,0,0,0,,,
 senne_lammens__man_united,mpg_championship_player_465247,2,mpg_championship_match_2645212,Man. United,5.5,1,1,98,0,0,0,,,
 senne_lammens__man_united,mpg_championship_player_465247,3,mpg_championship_match_2645218,Man. United,5.5,1,1,97,0,0,0,,,
@@ -1065,6 +1146,7 @@ senne_lammens__man_united,mpg_championship_player_465247,10,mpg_championship_mat
 senne_lammens__man_united,mpg_championship_player_465247,11,mpg_championship_match_2645301,Man. United,5,1,1,93,0,0,0,,,
 senne_lammens__man_united,mpg_championship_player_465247,12,mpg_championship_match_2645312,Man. United,2.5,1,1,95,0,0,0,,,
 senne_lammens__man_united,mpg_championship_player_465247,13,mpg_championship_match_2645323,Man. United,4.5,1,1,96,0,0,0,,,
+senne_lammens__man_united,mpg_championship_player_465247,14,mpg_championship_match_2645331,Man. United,7,1,1,95,0,0,0,,,
 michael_zetterer__leeds,mpg_championship_player_155465,1,,,,0,,,,,,,,pas_encore_au_club
 michael_zetterer__leeds,mpg_championship_player_155465,2,,,,0,,,,,,,,pas_encore_au_club
 michael_zetterer__leeds,mpg_championship_player_155465,3,mpg_championship_match_2645217,Leeds,,0,0,,0,0,0,,,non_entre
@@ -1078,6 +1160,7 @@ michael_zetterer__leeds,mpg_championship_player_155465,10,mpg_championship_match
 michael_zetterer__leeds,mpg_championship_player_155465,11,mpg_championship_match_2645298,Leeds,,0,0,,0,0,0,,,non_entre
 michael_zetterer__leeds,mpg_championship_player_155465,12,mpg_championship_match_2645311,Leeds,,0,0,,0,0,0,,,non_entre
 michael_zetterer__leeds,mpg_championship_player_155465,13,mpg_championship_match_2645322,Leeds,,0,0,,0,0,0,,,non_entre
+michael_zetterer__leeds,mpg_championship_player_155465,14,mpg_championship_match_2645330,Leeds,,0,0,,0,0,0,,,non_entre
 karl_darlow__man_united,mpg_championship_player_59735,1,mpg_championship_match_2645198,Man. United,,0,0,,0,0,0,,,non_entre
 karl_darlow__man_united,mpg_championship_player_59735,2,mpg_championship_match_2645212,Man. United,,0,0,,0,0,0,,,non_entre
 karl_darlow__man_united,mpg_championship_player_59735,3,mpg_championship_match_2645218,Man. United,,0,0,,0,0,0,,,non_entre
@@ -1091,6 +1174,7 @@ karl_darlow__man_united,mpg_championship_player_59735,10,mpg_championship_match_
 karl_darlow__man_united,mpg_championship_player_59735,11,mpg_championship_match_2645301,Man. United,,0,0,,0,0,0,,,non_convoque
 karl_darlow__man_united,mpg_championship_player_59735,12,mpg_championship_match_2645312,Man. United,,0,0,,0,0,0,,,non_entre
 karl_darlow__man_united,mpg_championship_player_59735,13,mpg_championship_match_2645323,Man. United,,0,0,,0,0,0,,,non_entre
+karl_darlow__man_united,mpg_championship_player_59735,14,mpg_championship_match_2645331,Man. United,,0,0,,0,0,0,,,non_entre
 keane_lewis_potter__brentford,mpg_championship_player_249231,1,mpg_championship_match_2645196,Brentford,7,1,1,95,1,0,0,,,
 keane_lewis_potter__brentford,mpg_championship_player_249231,2,mpg_championship_match_2645210,Brentford,6,1,1,94,0,1,0,,,
 keane_lewis_potter__brentford,mpg_championship_player_249231,3,mpg_championship_match_2645216,Brentford,3.5,1,1,97,0,0,0,,,
@@ -1104,6 +1188,7 @@ keane_lewis_potter__brentford,mpg_championship_player_249231,10,mpg_championship
 keane_lewis_potter__brentford,mpg_championship_player_249231,11,mpg_championship_match_2645297,Brentford,8.5,1,1,74,2,0,0,,,
 keane_lewis_potter__brentford,mpg_championship_player_249231,12,mpg_championship_match_2645312,Brentford,7.5,1,1,95,0,0,0,,,
 keane_lewis_potter__brentford,mpg_championship_player_249231,13,mpg_championship_match_2645317,Brentford,5.5,1,1,79,0,0,0,,,
+keane_lewis_potter__brentford,mpg_championship_player_249231,14,mpg_championship_match_2645327,Brentford,5.5,1,1,67,0,0,0,,,
 kristoffer_ajer__brentford,mpg_championship_player_191866,1,mpg_championship_match_2645196,Brentford,7,1,1,95,0,0,0,,,
 kristoffer_ajer__brentford,mpg_championship_player_191866,2,mpg_championship_match_2645210,Brentford,5.5,1,1,94,0,0,0,,,
 kristoffer_ajer__brentford,mpg_championship_player_191866,3,mpg_championship_match_2645216,Brentford,5,1,1,97,0,0,0,,,
@@ -1117,6 +1202,7 @@ kristoffer_ajer__brentford,mpg_championship_player_191866,10,mpg_championship_ma
 kristoffer_ajer__brentford,mpg_championship_player_191866,11,mpg_championship_match_2645297,Brentford,6,1,1,95,0,0,0,,,
 kristoffer_ajer__brentford,mpg_championship_player_191866,12,mpg_championship_match_2645312,Brentford,7.5,1,1,95,1,0,0,,,
 kristoffer_ajer__brentford,mpg_championship_player_191866,13,mpg_championship_match_2645317,Brentford,5,1,1,95,0,0,0,,,
+kristoffer_ajer__brentford,mpg_championship_player_191866,14,mpg_championship_match_2645327,Brentford,6,1,1,97,0,0,0,,,
 olivier_boscagli__brighton,mpg_championship_player_204120,1,mpg_championship_match_2645201,Brighton,6.5,1,1,95,0,0,0,,,
 olivier_boscagli__brighton,mpg_championship_player_204120,2,mpg_championship_match_2645207,Brighton,4,1,1,96,0,0,0,,,
 olivier_boscagli__brighton,mpg_championship_player_204120,3,mpg_championship_match_2645217,Brighton,5,1,1,93,0,0,0,,,
@@ -1130,6 +1216,7 @@ olivier_boscagli__brighton,mpg_championship_player_204120,10,mpg_championship_ma
 olivier_boscagli__brighton,mpg_championship_player_204120,11,mpg_championship_match_2645300,Brighton,4.5,1,1,67,0,0,0,,,
 olivier_boscagli__brighton,mpg_championship_player_204120,12,mpg_championship_match_2645306,Brighton,4,1,1,45,0,0,0,,,
 olivier_boscagli__brighton,mpg_championship_player_204120,13,mpg_championship_match_2645315,Brighton,,0,0,,0,0,0,,,suspendu
+olivier_boscagli__brighton,mpg_championship_player_204120,14,mpg_championship_match_2645333,Brighton,,0,0,,0,0,0,,,non_entre
 thomas_meunier__sunderland,mpg_championship_player_93605,1,mpg_championship_match_2645199,Sunderland,4,1,1,95,0,0,0,,,
 thomas_meunier__sunderland,mpg_championship_player_93605,2,mpg_championship_match_2645213,Sunderland,6,1,1,95,0,0,0,,,
 thomas_meunier__sunderland,mpg_championship_player_93605,3,mpg_championship_match_2645216,Sunderland,4.5,1,1,97,0,0,0,,,
@@ -1143,6 +1230,7 @@ thomas_meunier__sunderland,mpg_championship_player_93605,10,mpg_championship_mat
 thomas_meunier__sunderland,mpg_championship_player_93605,11,mpg_championship_match_2645296,Sunderland,5,1,1,94,0,0,0,,,
 thomas_meunier__sunderland,mpg_championship_player_93605,12,mpg_championship_match_2645314,Sunderland,4,1,1,97,0,0,0,,,
 thomas_meunier__sunderland,mpg_championship_player_93605,13,mpg_championship_match_2645321,Sunderland,,0,0,,0,0,0,,,suspendu
+thomas_meunier__sunderland,mpg_championship_player_93605,14,mpg_championship_match_2645332,Sunderland,,0,0,,0,0,0,,,suspendu
 luka_vuskovic__brighton,mpg_championship_player_610799,1,mpg_championship_match_2645201,Brighton,6,1,1,95,0,0,0,,,
 luka_vuskovic__brighton,mpg_championship_player_610799,2,mpg_championship_match_2645207,Brighton,3,1,1,96,0,0,0,,,
 luka_vuskovic__brighton,mpg_championship_player_610799,3,mpg_championship_match_2645217,Brighton,6.5,1,1,95,1,0,0,,,
@@ -1156,6 +1244,7 @@ luka_vuskovic__brighton,mpg_championship_player_610799,10,mpg_championship_match
 luka_vuskovic__brighton,mpg_championship_player_610799,11,mpg_championship_match_2645300,Brighton,3,1,1,96,0,0,0,,,
 luka_vuskovic__brighton,mpg_championship_player_610799,12,mpg_championship_match_2645306,Brighton,4.5,1,1,44,0,0,0,,,
 luka_vuskovic__brighton,mpg_championship_player_610799,13,mpg_championship_match_2645315,Brighton,5,1,1,93,0,0,0,,,
+luka_vuskovic__brighton,mpg_championship_player_610799,14,mpg_championship_match_2645333,Brighton,6,1,1,94,0,0,0,,,
 antonee_robinson__fulham,mpg_championship_player_169528,1,mpg_championship_match_2645204,Fulham,3.5,1,1,95,0,0,0,,,
 antonee_robinson__fulham,mpg_championship_player_169528,2,mpg_championship_match_2645213,Fulham,4.5,1,1,95,0,0,0,,,
 antonee_robinson__fulham,mpg_championship_player_169528,3,mpg_championship_match_2645219,Fulham,4.5,1,1,95,0,0,0,,,
@@ -1168,7 +1257,8 @@ antonee_robinson__fulham,mpg_championship_player_169528,9,mpg_championship_match
 antonee_robinson__fulham,mpg_championship_player_169528,10,mpg_championship_match_2645289,Fulham,4.5,1,1,98,0,0,0,,,
 antonee_robinson__fulham,mpg_championship_player_169528,11,mpg_championship_match_2645302,Fulham,5,1,0,24,0,0,0,,,
 antonee_robinson__fulham,mpg_championship_player_169528,12,mpg_championship_match_2645309,Fulham,5,1,0,37,0,0,0,,,
-antonee_robinson__fulham,mpg_championship_player_169528,13,mpg_championship_match_2645324,Fulham,5.5,1,1,95,0,1,0,,,
+antonee_robinson__fulham,mpg_championship_player_169528,13,mpg_championship_match_2645324,Fulham,5.5,1,1,94,0,1,0,,,
+antonee_robinson__fulham,mpg_championship_player_169528,14,mpg_championship_match_2645329,Fulham,4.5,1,1,94,0,0,0,,,
 harvey_barnes__newcastle,mpg_championship_player_201666,1,mpg_championship_match_2645203,Newcastle,5.5,1,1,100,0,0,0,,,
 harvey_barnes__newcastle,mpg_championship_player_201666,2,mpg_championship_match_2645214,Newcastle,5.5,1,1,95,0,0,0,,,
 harvey_barnes__newcastle,mpg_championship_player_201666,3,mpg_championship_match_2645223,Newcastle,7,1,1,97,1,0,0,,,
@@ -1182,6 +1272,7 @@ harvey_barnes__newcastle,mpg_championship_player_201666,10,mpg_championship_matc
 harvey_barnes__newcastle,mpg_championship_player_201666,11,mpg_championship_match_2645303,Newcastle,6.5,1,1,100,1,0,0,,,
 harvey_barnes__newcastle,mpg_championship_player_201666,12,mpg_championship_match_2645306,Newcastle,6.5,1,1,96,1,0,0,,,
 harvey_barnes__newcastle,mpg_championship_player_201666,13,mpg_championship_match_2645323,Newcastle,8,1,1,96,2,0,0,,,
+harvey_barnes__newcastle,mpg_championship_player_201666,14,mpg_championship_match_2645332,Newcastle,6,1,1,94,0,0,0,,,
 justin_kluivert__bournemouth,mpg_championship_player_222683,1,mpg_championship_match_2645202,Bournemouth,5.5,1,1,96,0,0,0,,,
 justin_kluivert__bournemouth,mpg_championship_player_222683,2,mpg_championship_match_2645205,Bournemouth,5.5,1,1,95,0,0,0,,,
 justin_kluivert__bournemouth,mpg_championship_player_222683,3,mpg_championship_match_2645223,Bournemouth,5,1,1,97,0,0,0,,,
@@ -1195,6 +1286,7 @@ justin_kluivert__bournemouth,mpg_championship_player_222683,10,mpg_championship_
 justin_kluivert__bournemouth,mpg_championship_player_222683,11,mpg_championship_match_2645295,Bournemouth,7.5,1,1,69,1,0,0,,,
 justin_kluivert__bournemouth,mpg_championship_player_222683,12,mpg_championship_match_2645309,Bournemouth,4.5,1,0,37,1,0,0,,,
 justin_kluivert__bournemouth,mpg_championship_player_222683,13,mpg_championship_match_2645315,Bournemouth,,0,0,,0,0,0,,,suspendu
+justin_kluivert__bournemouth,mpg_championship_player_222683,14,mpg_championship_match_2645325,Bournemouth,4.5,1,1,97,0,0,0,,,
 matheus_cunha__man_united,mpg_championship_player_430871,1,mpg_championship_match_2645198,Man. United,5,1,1,97,0,0,0,,,
 matheus_cunha__man_united,mpg_championship_player_430871,2,mpg_championship_match_2645212,Man. United,7.5,1,1,98,0,1,0,,,
 matheus_cunha__man_united,mpg_championship_player_430871,3,mpg_championship_match_2645218,Man. United,4.5,1,1,97,0,0,0,,,
@@ -1208,6 +1300,7 @@ matheus_cunha__man_united,mpg_championship_player_430871,10,mpg_championship_mat
 matheus_cunha__man_united,mpg_championship_player_430871,11,mpg_championship_match_2645301,Man. United,5,1,1,45,0,0,0,,,
 matheus_cunha__man_united,mpg_championship_player_430871,12,mpg_championship_match_2645312,Man. United,5.5,1,0,32,0,0,0,,,
 matheus_cunha__man_united,mpg_championship_player_430871,13,mpg_championship_match_2645323,Man. United,2.5,1,0,35,0,0,0,,,
+matheus_cunha__man_united,mpg_championship_player_430871,14,mpg_championship_match_2645331,Man. United,7.5,1,1,69,2,0,0,,,
 daichi_kamada__crystal_palace,mpg_championship_player_209400,1,mpg_championship_match_2645197,Crystal Palace,5.5,1,1,98,0,0,0,,,
 daichi_kamada__crystal_palace,mpg_championship_player_209400,2,mpg_championship_match_2645209,Crystal Palace,4,1,1,96,0,0,0,,,
 daichi_kamada__crystal_palace,mpg_championship_player_209400,3,mpg_championship_match_2645219,Crystal Palace,6,1,1,95,0,1,0,,,
@@ -1221,6 +1314,7 @@ daichi_kamada__crystal_palace,mpg_championship_player_209400,10,mpg_championship
 daichi_kamada__crystal_palace,mpg_championship_player_209400,11,mpg_championship_match_2645299,Crystal Palace,5,1,1,95,0,0,0,,,
 daichi_kamada__crystal_palace,mpg_championship_player_209400,12,mpg_championship_match_2645307,Crystal Palace,5.5,1,1,72,0,0,0,,,
 daichi_kamada__crystal_palace,mpg_championship_player_209400,13,mpg_championship_match_2645318,Crystal Palace,4.5,1,1,98,0,0,0,,,
+daichi_kamada__crystal_palace,mpg_championship_player_209400,14,mpg_championship_match_2645326,Crystal Palace,5,1,1,97,0,0,0,,,
 kobbie_mainoo__man_united,mpg_championship_player_516895,1,mpg_championship_match_2645198,Man. United,4.5,1,0,30,0,0,0,,,
 kobbie_mainoo__man_united,mpg_championship_player_516895,2,mpg_championship_match_2645212,Man. United,7,1,1,98,0,0,0,,,
 kobbie_mainoo__man_united,mpg_championship_player_516895,3,mpg_championship_match_2645218,Man. United,7,1,1,97,0,1,0,,,
@@ -1234,6 +1328,7 @@ kobbie_mainoo__man_united,mpg_championship_player_516895,10,mpg_championship_mat
 kobbie_mainoo__man_united,mpg_championship_player_516895,11,mpg_championship_match_2645301,Man. United,4.5,1,1,87,0,0,0,,,
 kobbie_mainoo__man_united,mpg_championship_player_516895,12,mpg_championship_match_2645312,Man. United,4,1,1,95,0,0,0,,,
 kobbie_mainoo__man_united,mpg_championship_player_516895,13,mpg_championship_match_2645323,Man. United,5,1,1,96,0,0,0,,,
+kobbie_mainoo__man_united,mpg_championship_player_516895,14,mpg_championship_match_2645331,Man. United,,0,0,,0,0,0,,,non_convoque
 youri_tielemans__man_united,mpg_championship_player_166989,1,mpg_championship_match_2645198,Man. United,4,1,1,97,0,0,0,,,
 youri_tielemans__man_united,mpg_championship_player_166989,2,mpg_championship_match_2645212,Man. United,7,1,1,98,0,0,0,,,
 youri_tielemans__man_united,mpg_championship_player_166989,3,mpg_championship_match_2645218,Man. United,5,1,1,97,0,0,0,,,
@@ -1247,6 +1342,7 @@ youri_tielemans__man_united,mpg_championship_player_166989,10,mpg_championship_m
 youri_tielemans__man_united,mpg_championship_player_166989,11,mpg_championship_match_2645301,Man. United,4,1,1,65,0,0,0,,,
 youri_tielemans__man_united,mpg_championship_player_166989,12,mpg_championship_match_2645312,Man. United,4,1,1,83,0,0,0,,,
 youri_tielemans__man_united,mpg_championship_player_166989,13,mpg_championship_match_2645323,Man. United,4.5,1,1,75,0,0,0,,,
+youri_tielemans__man_united,mpg_championship_player_166989,14,mpg_championship_match_2645331,Man. United,5.5,1,1,95,0,0,0,,,
 erling_haaland__man_city,mpg_championship_player_223094,1,mpg_championship_match_2645202,Man. City,5,1,1,96,0,0,0,,,
 erling_haaland__man_city,mpg_championship_player_223094,2,mpg_championship_match_2645209,Man. City,7.5,1,1,96,2,0,0,,,
 erling_haaland__man_city,mpg_championship_player_223094,3,mpg_championship_match_2645222,Man. City,6.5,1,1,96,1,0,0,,,
@@ -1260,6 +1356,7 @@ erling_haaland__man_city,mpg_championship_player_223094,10,mpg_championship_matc
 erling_haaland__man_city,mpg_championship_player_223094,11,mpg_championship_match_2645302,Man. City,4.5,1,1,94,0,0,0,,,
 erling_haaland__man_city,mpg_championship_player_223094,12,mpg_championship_match_2645305,Man. City,7,1,1,98,1,0,0,,,
 erling_haaland__man_city,mpg_championship_player_223094,13,mpg_championship_match_2645322,Man. City,6.5,1,1,94,1,0,0,,,
+erling_haaland__man_city,mpg_championship_player_223094,14,mpg_championship_match_2645327,Man. City,5.5,1,1,97,1,0,0,,,
 dominic_calvert_lewin__leeds,mpg_championship_player_177815,1,mpg_championship_match_2645200,Leeds,4,1,1,94,0,0,0,,,
 dominic_calvert_lewin__leeds,mpg_championship_player_177815,2,mpg_championship_match_2645210,Leeds,6,1,1,94,1,0,0,,,
 dominic_calvert_lewin__leeds,mpg_championship_player_177815,3,mpg_championship_match_2645217,Leeds,5,1,1,73,0,0,0,,,
@@ -1273,6 +1370,7 @@ dominic_calvert_lewin__leeds,mpg_championship_player_177815,10,mpg_championship_
 dominic_calvert_lewin__leeds,mpg_championship_player_177815,11,mpg_championship_match_2645298,Leeds,6.5,1,1,97,1,1,0,,,
 dominic_calvert_lewin__leeds,mpg_championship_player_177815,12,mpg_championship_match_2645311,Leeds,7,1,1,77,1,0,0,,,
 dominic_calvert_lewin__leeds,mpg_championship_player_177815,13,mpg_championship_match_2645322,Leeds,3.5,1,1,94,0,0,0,,,
+dominic_calvert_lewin__leeds,mpg_championship_player_177815,14,mpg_championship_match_2645330,Leeds,6.5,1,1,95,2,0,0,,,
 charalampos_kostoulas__brighton,mpg_championship_player_647850,1,mpg_championship_match_2645201,Brighton,4,1,0,31,0,0,0,,,
 charalampos_kostoulas__brighton,mpg_championship_player_647850,2,mpg_championship_match_2645207,Brighton,5.5,1,1,96,0,0,0,,,
 charalampos_kostoulas__brighton,mpg_championship_player_647850,3,mpg_championship_match_2645217,Brighton,4,1,1,95,0,0,0,,,
@@ -1286,6 +1384,7 @@ charalampos_kostoulas__brighton,mpg_championship_player_647850,10,mpg_championsh
 charalampos_kostoulas__brighton,mpg_championship_player_647850,11,mpg_championship_match_2645300,Brighton,4.5,1,0,29,0,0,0,,,
 charalampos_kostoulas__brighton,mpg_championship_player_647850,12,mpg_championship_match_2645306,Brighton,4,1,0,29,0,0,0,,,
 charalampos_kostoulas__brighton,mpg_championship_player_647850,13,mpg_championship_match_2645315,Brighton,5,1,1,63,0,0,0,,,
+charalampos_kostoulas__brighton,mpg_championship_player_647850,14,mpg_championship_match_2645333,Brighton,4.5,1,0,15,0,0,0,,,
 tyrique_george__everton,mpg_championship_player_550615,1,mpg_championship_match_2645197,Everton,6,1,1,98,0,0,0,,,
 tyrique_george__everton,mpg_championship_player_550615,2,mpg_championship_match_2645205,Everton,5,1,1,95,0,0,0,,,
 tyrique_george__everton,mpg_championship_player_550615,3,mpg_championship_match_2645218,Everton,7,1,1,97,1,0,0,,,
@@ -1299,6 +1398,7 @@ tyrique_george__everton,mpg_championship_player_550615,10,mpg_championship_match
 tyrique_george__everton,mpg_championship_player_550615,11,mpg_championship_match_2645297,Everton,5,1,1,45,0,0,0,,,
 tyrique_george__everton,mpg_championship_player_550615,12,mpg_championship_match_2645308,Everton,4.5,1,0,20,0,0,0,,,
 tyrique_george__everton,mpg_championship_player_550615,13,mpg_championship_match_2645316,Everton,4.5,1,0,9,0,0,0,,,
+tyrique_george__everton,mpg_championship_player_550615,14,mpg_championship_match_2645329,Everton,4.5,1,0,8,0,0,0,,,
 jordan_pickford__everton,mpg_championship_player_111234,1,mpg_championship_match_2645197,Everton,7,1,1,98,0,0,0,,,
 jordan_pickford__everton,mpg_championship_player_111234,2,mpg_championship_match_2645205,Everton,6,1,1,95,0,0,0,,,
 jordan_pickford__everton,mpg_championship_player_111234,3,mpg_championship_match_2645218,Everton,4,1,1,97,0,0,0,,,
@@ -1312,6 +1412,7 @@ jordan_pickford__everton,mpg_championship_player_111234,10,mpg_championship_matc
 jordan_pickford__everton,mpg_championship_player_111234,11,mpg_championship_match_2645297,Everton,3.5,1,1,95,0,0,0,,,
 jordan_pickford__everton,mpg_championship_player_111234,12,mpg_championship_match_2645308,Everton,5.5,1,1,94,0,0,0,,,
 jordan_pickford__everton,mpg_championship_player_111234,13,mpg_championship_match_2645316,Everton,4,1,1,96,0,0,0,,,
+jordan_pickford__everton,mpg_championship_player_111234,14,mpg_championship_match_2645329,Everton,5,1,1,94,0,0,0,,,
 geronimo_rulli__man_city,mpg_championship_player_106921,1,mpg_championship_match_2645202,Man. City,,0,0,,0,0,0,,,non_entre
 geronimo_rulli__man_city,mpg_championship_player_106921,2,mpg_championship_match_2645209,Man. City,,0,0,,0,0,0,,,non_entre
 geronimo_rulli__man_city,mpg_championship_player_106921,3,mpg_championship_match_2645222,Man. City,,0,0,,0,0,0,,,non_entre
@@ -1325,6 +1426,7 @@ geronimo_rulli__man_city,mpg_championship_player_106921,10,mpg_championship_matc
 geronimo_rulli__man_city,mpg_championship_player_106921,11,mpg_championship_match_2645302,Man. City,,0,0,,0,0,0,,,non_entre
 geronimo_rulli__man_city,mpg_championship_player_106921,12,mpg_championship_match_2645305,Man. City,,0,0,,0,0,0,,,non_entre
 geronimo_rulli__man_city,mpg_championship_player_106921,13,mpg_championship_match_2645322,Man. City,,0,0,,0,0,0,,,non_entre
+geronimo_rulli__man_city,mpg_championship_player_106921,14,mpg_championship_match_2645327,Man. City,,0,0,,0,0,0,,,non_entre
 harry_maguire__man_united,mpg_championship_player_95658,1,mpg_championship_match_2645198,Man. United,5,1,1,97,0,0,0,,,
 harry_maguire__man_united,mpg_championship_player_95658,2,mpg_championship_match_2645212,Man. United,5.5,1,1,98,0,0,0,,,
 harry_maguire__man_united,mpg_championship_player_95658,3,mpg_championship_match_2645218,Man. United,4.5,1,1,97,0,0,0,,,
@@ -1338,6 +1440,7 @@ harry_maguire__man_united,mpg_championship_player_95658,10,mpg_championship_matc
 harry_maguire__man_united,mpg_championship_player_95658,11,mpg_championship_match_2645301,Man. United,5,1,0,71,0,0,0,,,
 harry_maguire__man_united,mpg_championship_player_95658,12,mpg_championship_match_2645312,Man. United,3,1,1,95,0,0,0,,,
 harry_maguire__man_united,mpg_championship_player_95658,13,mpg_championship_match_2645323,Man. United,,0,0,,0,0,0,,,suspendu
+harry_maguire__man_united,mpg_championship_player_95658,14,mpg_championship_match_2645331,Man. United,6,1,1,76,0,0,0,,,
 virgil_van_dijk__liverpool,mpg_championship_player_97032,1,mpg_championship_match_2645203,Liverpool,5.5,1,1,100,0,0,0,,,
 virgil_van_dijk__liverpool,mpg_championship_player_97032,2,mpg_championship_match_2645211,Liverpool,5,1,1,96,0,0,0,,,
 virgil_van_dijk__liverpool,mpg_championship_player_97032,3,mpg_championship_match_2645221,Liverpool,6,1,1,96,0,0,0,,,
@@ -1351,6 +1454,7 @@ virgil_van_dijk__liverpool,mpg_championship_player_97032,10,mpg_championship_mat
 virgil_van_dijk__liverpool,mpg_championship_player_97032,11,mpg_championship_match_2645301,Liverpool,6,1,1,93,0,0,0,,,
 virgil_van_dijk__liverpool,mpg_championship_player_97032,12,mpg_championship_match_2645308,Liverpool,6,1,1,94,0,0,0,,,
 virgil_van_dijk__liverpool,mpg_championship_player_97032,13,mpg_championship_match_2645321,Liverpool,6,1,1,99,0,0,0,,,
+virgil_van_dijk__liverpool,mpg_championship_player_97032,14,mpg_championship_match_2645328,Liverpool,4,1,1,96,0,0,0,,,
 tarik_muharemovic__leeds,mpg_championship_player_522047,1,mpg_championship_match_2645200,Leeds,5.5,1,1,94,0,0,0,,,
 tarik_muharemovic__leeds,mpg_championship_player_522047,2,mpg_championship_match_2645210,Leeds,5.5,1,1,94,0,0,0,,,
 tarik_muharemovic__leeds,mpg_championship_player_522047,3,mpg_championship_match_2645217,Leeds,5,1,1,95,0,0,0,,,
@@ -1364,6 +1468,7 @@ tarik_muharemovic__leeds,mpg_championship_player_522047,10,mpg_championship_matc
 tarik_muharemovic__leeds,mpg_championship_player_522047,11,mpg_championship_match_2645298,Leeds,5,1,1,97,0,0,0,,,
 tarik_muharemovic__leeds,mpg_championship_player_522047,12,mpg_championship_match_2645311,Leeds,7.5,1,1,93,0,0,0,,,
 tarik_muharemovic__leeds,mpg_championship_player_522047,13,mpg_championship_match_2645322,Leeds,4.5,1,1,94,0,0,0,,,
+tarik_muharemovic__leeds,mpg_championship_player_522047,14,mpg_championship_match_2645330,Leeds,6,1,1,95,0,0,0,,,
 jaka_bijol__leeds,mpg_championship_player_434752,1,mpg_championship_match_2645200,Leeds,7,1,1,94,0,0,0,,,
 jaka_bijol__leeds,mpg_championship_player_434752,2,mpg_championship_match_2645210,Leeds,5,1,1,94,0,0,0,,,
 jaka_bijol__leeds,mpg_championship_player_434752,3,mpg_championship_match_2645217,Leeds,5,1,0,34,0,0,0,,,
@@ -1377,6 +1482,7 @@ jaka_bijol__leeds,mpg_championship_player_434752,10,mpg_championship_match_26452
 jaka_bijol__leeds,mpg_championship_player_434752,11,mpg_championship_match_2645298,Leeds,,0,0,,0,0,0,,,non_entre
 jaka_bijol__leeds,mpg_championship_player_434752,12,mpg_championship_match_2645311,Leeds,,0,0,,0,0,0,,,non_entre
 jaka_bijol__leeds,mpg_championship_player_434752,13,mpg_championship_match_2645322,Leeds,,0,0,,0,0,0,,,non_entre
+jaka_bijol__leeds,mpg_championship_player_434752,14,mpg_championship_match_2645330,Leeds,5,1,0,2,0,0,0,,,
 lewis_dunk__brighton,mpg_championship_player_83299,1,mpg_championship_match_2645201,Brighton,6,1,1,95,0,0,0,,,
 lewis_dunk__brighton,mpg_championship_player_83299,2,mpg_championship_match_2645207,Brighton,2.5,1,1,96,0,0,0,,,
 lewis_dunk__brighton,mpg_championship_player_83299,3,mpg_championship_match_2645217,Brighton,6,1,1,95,0,0,0,,,
@@ -1390,6 +1496,7 @@ lewis_dunk__brighton,mpg_championship_player_83299,10,mpg_championship_match_264
 lewis_dunk__brighton,mpg_championship_player_83299,11,mpg_championship_match_2645300,Brighton,4,1,1,96,0,0,0,,,
 lewis_dunk__brighton,mpg_championship_player_83299,12,mpg_championship_match_2645306,Brighton,,0,0,,0,0,0,,,non_convoque
 lewis_dunk__brighton,mpg_championship_player_83299,13,mpg_championship_match_2645315,Brighton,,0,0,,0,0,0,,,blesse
+lewis_dunk__brighton,mpg_championship_player_83299,14,mpg_championship_match_2645333,Brighton,,0,0,,0,0,0,,,blesse
 joachim_andersen__fulham,mpg_championship_player_174874,1,mpg_championship_match_2645204,Fulham,,0,0,,0,0,0,,,suspendu
 joachim_andersen__fulham,mpg_championship_player_174874,2,mpg_championship_match_2645213,Fulham,4.5,1,1,95,0,0,0,,,
 joachim_andersen__fulham,mpg_championship_player_174874,3,mpg_championship_match_2645219,Fulham,4,1,1,95,0,0,0,,,
@@ -1403,6 +1510,7 @@ joachim_andersen__fulham,mpg_championship_player_174874,10,mpg_championship_matc
 joachim_andersen__fulham,mpg_championship_player_174874,11,mpg_championship_match_2645302,Fulham,,0,0,,0,0,0,,,non_convoque
 joachim_andersen__fulham,mpg_championship_player_174874,12,mpg_championship_match_2645309,Fulham,,0,0,,0,0,0,,,blesse
 joachim_andersen__fulham,mpg_championship_player_174874,13,mpg_championship_match_2645324,Fulham,,0,0,,0,0,0,,,blesse
+joachim_andersen__fulham,mpg_championship_player_174874,14,mpg_championship_match_2645329,Fulham,,0,0,,0,0,0,,,blesse
 declan_rice__arsenal,mpg_championship_player_204480,1,mpg_championship_match_2645195,Arsenal,5.5,1,1,95,0,0,0,,,
 declan_rice__arsenal,mpg_championship_player_204480,2,mpg_championship_match_2645206,Arsenal,6,1,1,100,0,0,0,,,
 declan_rice__arsenal,mpg_championship_player_204480,3,mpg_championship_match_2645215,Arsenal,5.5,1,1,95,0,1,0,,,
@@ -1416,6 +1524,7 @@ declan_rice__arsenal,mpg_championship_player_204480,10,mpg_championship_match_26
 declan_rice__arsenal,mpg_championship_player_204480,11,mpg_championship_match_2645303,Arsenal,5.5,1,1,100,0,0,0,,,
 declan_rice__arsenal,mpg_championship_player_204480,12,mpg_championship_match_2645305,Arsenal,,0,0,,0,0,0,,,non_convoque
 declan_rice__arsenal,mpg_championship_player_204480,13,mpg_championship_match_2645317,Arsenal,4.5,1,0,34,0,0,0,,,
+declan_rice__arsenal,mpg_championship_player_204480,14,mpg_championship_match_2645334,Arsenal,6.5,1,1,94,0,1,0,,,
 phil_foden__man_city,mpg_championship_player_209244,1,mpg_championship_match_2645202,Man. City,6,1,1,96,0,0,0,,,
 phil_foden__man_city,mpg_championship_player_209244,2,mpg_championship_match_2645209,Man. City,7,1,1,96,0,2,0,,,
 phil_foden__man_city,mpg_championship_player_209244,3,mpg_championship_match_2645222,Man. City,5,1,0,30,0,0,0,,,
@@ -1429,6 +1538,7 @@ phil_foden__man_city,mpg_championship_player_209244,10,mpg_championship_match_26
 phil_foden__man_city,mpg_championship_player_209244,11,mpg_championship_match_2645302,Man. City,5.5,1,1,70,0,0,0,,,
 phil_foden__man_city,mpg_championship_player_209244,12,mpg_championship_match_2645305,Man. City,5,1,0,31,0,0,0,,,
 phil_foden__man_city,mpg_championship_player_209244,13,mpg_championship_match_2645322,Man. City,,0,0,,0,0,0,,,non_entre
+phil_foden__man_city,mpg_championship_player_209244,14,mpg_championship_match_2645327,Man. City,5.5,1,0,42,0,0,0,,,
 jacob_ramsey__newcastle,mpg_championship_player_232653,1,mpg_championship_match_2645203,Newcastle,5,1,0,44,0,0,0,,,
 jacob_ramsey__newcastle,mpg_championship_player_232653,2,mpg_championship_match_2645214,Newcastle,5.5,1,0,13,0,0,0,,,
 jacob_ramsey__newcastle,mpg_championship_player_232653,3,mpg_championship_match_2645223,Newcastle,6,1,0,34,1,0,0,,,
@@ -1442,6 +1552,7 @@ jacob_ramsey__newcastle,mpg_championship_player_232653,10,mpg_championship_match
 jacob_ramsey__newcastle,mpg_championship_player_232653,11,mpg_championship_match_2645303,Newcastle,5,1,0,55,0,0,0,,,
 jacob_ramsey__newcastle,mpg_championship_player_232653,12,mpg_championship_match_2645306,Newcastle,5.5,1,1,84,0,0,0,,,
 jacob_ramsey__newcastle,mpg_championship_player_232653,13,mpg_championship_match_2645323,Newcastle,6,1,1,65,0,0,0,,,
+jacob_ramsey__newcastle,mpg_championship_player_232653,14,mpg_championship_match_2645332,Newcastle,4.5,1,1,80,0,0,0,,,
 iliman_ndiaye__man_city,mpg_championship_player_440993,1,mpg_championship_match_2645197,Everton,7,1,1,98,0,1,0,,,
 iliman_ndiaye__man_city,mpg_championship_player_440993,2,mpg_championship_match_2645205,Everton,6,1,1,95,0,0,0,,,
 iliman_ndiaye__man_city,mpg_championship_player_440993,3,mpg_championship_match_2645222,Man. City,5,1,1,87,0,0,0,,,
@@ -1455,6 +1566,7 @@ iliman_ndiaye__man_city,mpg_championship_player_440993,10,mpg_championship_match
 iliman_ndiaye__man_city,mpg_championship_player_440993,11,mpg_championship_match_2645302,Man. City,5.5,1,1,78,0,0,0,,,
 iliman_ndiaye__man_city,mpg_championship_player_440993,12,mpg_championship_match_2645305,Man. City,6.5,1,1,77,0,0,0,,,
 iliman_ndiaye__man_city,mpg_championship_player_440993,13,mpg_championship_match_2645322,Man. City,6,1,1,62,0,1,0,,,
+iliman_ndiaye__man_city,mpg_championship_player_440993,14,mpg_championship_match_2645327,Man. City,6,1,1,55,0,0,0,,,
 harry_wilson__leeds,mpg_championship_player_153682,1,mpg_championship_match_2645200,Leeds,5,1,1,94,0,0,0,,,
 harry_wilson__leeds,mpg_championship_player_153682,2,mpg_championship_match_2645210,Leeds,5,1,0,49,0,0,0,,,
 harry_wilson__leeds,mpg_championship_player_153682,3,mpg_championship_match_2645217,Leeds,4.5,1,0,22,0,0,0,,,
@@ -1468,6 +1580,7 @@ harry_wilson__leeds,mpg_championship_player_153682,10,mpg_championship_match_264
 harry_wilson__leeds,mpg_championship_player_153682,11,mpg_championship_match_2645298,Leeds,5,1,0,6,0,1,0,,,
 harry_wilson__leeds,mpg_championship_player_153682,12,mpg_championship_match_2645311,Leeds,4.5,1,0,23,0,0,0,,,
 harry_wilson__leeds,mpg_championship_player_153682,13,mpg_championship_match_2645322,Leeds,4,1,0,49,0,0,0,,,
+harry_wilson__leeds,mpg_championship_player_153682,14,mpg_championship_match_2645330,Leeds,4,1,0,19,0,0,0,,,
 mathias_jensen__brentford,mpg_championship_player_207283,1,mpg_championship_match_2645196,Brentford,7,1,1,95,0,0,0,,,
 mathias_jensen__brentford,mpg_championship_player_207283,2,mpg_championship_match_2645210,Brentford,,0,0,,0,0,0,,,non_convoque
 mathias_jensen__brentford,mpg_championship_player_207283,3,mpg_championship_match_2645216,Brentford,,0,0,,0,0,0,,,blesse
@@ -1481,6 +1594,7 @@ mathias_jensen__brentford,mpg_championship_player_207283,10,mpg_championship_mat
 mathias_jensen__brentford,mpg_championship_player_207283,11,mpg_championship_match_2645297,Brentford,6,1,0,21,0,1,0,,,
 mathias_jensen__brentford,mpg_championship_player_207283,12,mpg_championship_match_2645312,Brentford,5,1,0,25,0,0,0,,,
 mathias_jensen__brentford,mpg_championship_player_207283,13,mpg_championship_match_2645317,Brentford,5,1,0,16,0,0,0,,,
+mathias_jensen__brentford,mpg_championship_player_207283,14,mpg_championship_match_2645327,Brentford,5,1,0,17,0,0,0,,,
 marcus_rashford__man_united,mpg_championship_player_176297,1,mpg_championship_match_2645198,Man. United,4.5,1,0,52,0,0,0,,,
 marcus_rashford__man_united,mpg_championship_player_176297,2,mpg_championship_match_2645212,Man. United,5.5,1,1,98,0,0,0,,,
 marcus_rashford__man_united,mpg_championship_player_176297,3,mpg_championship_match_2645218,Man. United,5.5,1,1,97,0,0,0,,,
@@ -1494,6 +1608,7 @@ marcus_rashford__man_united,mpg_championship_player_176297,10,mpg_championship_m
 marcus_rashford__man_united,mpg_championship_player_176297,11,mpg_championship_match_2645301,Man. United,,0,0,,0,0,0,,,non_entre
 marcus_rashford__man_united,mpg_championship_player_176297,12,mpg_championship_match_2645312,Man. United,,0,0,,0,0,0,,,non_entre
 marcus_rashford__man_united,mpg_championship_player_176297,13,mpg_championship_match_2645323,Man. United,,0,0,,0,0,0,,,non_entre
+marcus_rashford__man_united,mpg_championship_player_176297,14,mpg_championship_match_2645331,Man. United,,0,0,,0,0,0,,,blesse
 richarlison__tottenham,mpg_championship_player_212319,1,mpg_championship_match_2645196,Tottenham,3,1,1,95,0,0,0,,,
 richarlison__tottenham,mpg_championship_player_212319,2,mpg_championship_match_2645214,Tottenham,,0,0,,0,0,0,,,non_convoque
 richarlison__tottenham,mpg_championship_player_212319,3,mpg_championship_match_2645224,Tottenham,,0,0,,0,0,0,,,non_convoque
@@ -1507,6 +1622,7 @@ richarlison__tottenham,mpg_championship_player_212319,10,mpg_championship_match_
 richarlison__tottenham,mpg_championship_player_212319,11,mpg_championship_match_2645304,Tottenham,,0,0,,0,0,0,,,non_convoque
 richarlison__tottenham,mpg_championship_player_212319,12,mpg_championship_match_2645314,Tottenham,,0,0,,0,0,0,,,non_convoque
 richarlison__tottenham,mpg_championship_player_212319,13,mpg_championship_match_2645324,Tottenham,,0,0,,0,0,0,,,non_convoque
+richarlison__tottenham,mpg_championship_player_212319,14,mpg_championship_match_2645334,Tottenham,,0,0,,0,0,0,,,non_convoque
 malick_fofana__sunderland,mpg_championship_player_549940,1,,,,0,,,,,,,,pas_encore_au_club
 malick_fofana__sunderland,mpg_championship_player_549940,2,,,,0,,,,,,,,pas_encore_au_club
 malick_fofana__sunderland,mpg_championship_player_549940,3,mpg_championship_match_2645216,Sunderland,4.5,1,0,23,0,0,0,,,
@@ -1520,6 +1636,7 @@ malick_fofana__sunderland,mpg_championship_player_549940,10,mpg_championship_mat
 malick_fofana__sunderland,mpg_championship_player_549940,11,mpg_championship_match_2645296,Sunderland,,0,0,,0,0,0,,,non_entre
 malick_fofana__sunderland,mpg_championship_player_549940,12,mpg_championship_match_2645314,Sunderland,4,1,0,21,0,0,0,,,
 malick_fofana__sunderland,mpg_championship_player_549940,13,mpg_championship_match_2645321,Sunderland,,0,0,,0,0,0,,,non_entre
+malick_fofana__sunderland,mpg_championship_player_549940,14,mpg_championship_match_2645332,Sunderland,,0,0,,0,0,0,,,non_entre
 benjamin_sesko__man_united,mpg_championship_player_485711,1,mpg_championship_match_2645198,Man. United,4,1,0,30,0,0,0,,,
 benjamin_sesko__man_united,mpg_championship_player_485711,2,mpg_championship_match_2645212,Man. United,4.5,1,0,18,0,0,0,,,
 benjamin_sesko__man_united,mpg_championship_player_485711,3,mpg_championship_match_2645218,Man. United,6,1,0,27,1,0,0,,,
@@ -1533,6 +1650,7 @@ benjamin_sesko__man_united,mpg_championship_player_485711,10,mpg_championship_ma
 benjamin_sesko__man_united,mpg_championship_player_485711,11,mpg_championship_match_2645301,Man. United,,0,0,,0,0,0,,,blesse
 benjamin_sesko__man_united,mpg_championship_player_485711,12,mpg_championship_match_2645312,Man. United,,0,0,,0,0,0,,,blesse
 benjamin_sesko__man_united,mpg_championship_player_485711,13,mpg_championship_match_2645323,Man. United,,0,0,,0,0,0,,,blesse
+benjamin_sesko__man_united,mpg_championship_player_485711,14,mpg_championship_match_2645331,Man. United,,0,0,,0,0,0,,,blesse
 david_raya__arsenal,mpg_championship_player_154561,1,mpg_championship_match_2645195,Arsenal,6,1,1,95,0,0,0,,,
 david_raya__arsenal,mpg_championship_player_154561,2,mpg_championship_match_2645206,Arsenal,5.5,1,1,100,0,0,0,,,
 david_raya__arsenal,mpg_championship_player_154561,3,mpg_championship_match_2645215,Arsenal,6.5,1,1,95,0,0,0,,,
@@ -1546,6 +1664,7 @@ david_raya__arsenal,mpg_championship_player_154561,10,mpg_championship_match_264
 david_raya__arsenal,mpg_championship_player_154561,11,mpg_championship_match_2645303,Arsenal,4.5,1,1,70,0,0,0,,,
 david_raya__arsenal,mpg_championship_player_154561,12,mpg_championship_match_2645305,Arsenal,5,1,1,98,0,0,0,,,
 david_raya__arsenal,mpg_championship_player_154561,13,mpg_championship_match_2645317,Arsenal,5.5,1,1,95,0,0,0,,,
+david_raya__arsenal,mpg_championship_player_154561,14,mpg_championship_match_2645334,Arsenal,5.5,1,1,94,0,0,0,,,
 kepa_arrizabalaga__arsenal,mpg_championship_player_109745,1,mpg_championship_match_2645195,Arsenal,,0,0,,0,0,0,,,non_entre
 kepa_arrizabalaga__arsenal,mpg_championship_player_109745,2,mpg_championship_match_2645206,Arsenal,,0,0,,0,0,0,,,non_entre
 kepa_arrizabalaga__arsenal,mpg_championship_player_109745,3,mpg_championship_match_2645215,Arsenal,,0,0,,0,0,0,,,non_entre
@@ -1559,6 +1678,7 @@ kepa_arrizabalaga__arsenal,mpg_championship_player_109745,10,mpg_championship_ma
 kepa_arrizabalaga__arsenal,mpg_championship_player_109745,11,mpg_championship_match_2645303,Arsenal,5,1,0,30,0,0,0,,,
 kepa_arrizabalaga__arsenal,mpg_championship_player_109745,12,mpg_championship_match_2645305,Arsenal,,0,0,,0,0,0,,,non_entre
 kepa_arrizabalaga__arsenal,mpg_championship_player_109745,13,mpg_championship_match_2645317,Arsenal,,0,0,,0,0,0,,,non_entre
+kepa_arrizabalaga__arsenal,mpg_championship_player_109745,14,mpg_championship_match_2645334,Arsenal,,0,0,,0,0,0,,,non_entre
 mark_travers__everton,mpg_championship_player_229600,1,mpg_championship_match_2645197,Everton,,0,0,,0,0,0,,,non_entre
 mark_travers__everton,mpg_championship_player_229600,2,mpg_championship_match_2645205,Everton,,0,0,,0,0,0,,,non_entre
 mark_travers__everton,mpg_championship_player_229600,3,mpg_championship_match_2645218,Everton,,0,0,,0,0,0,,,non_entre
@@ -1572,6 +1692,7 @@ mark_travers__everton,mpg_championship_player_229600,10,mpg_championship_match_2
 mark_travers__everton,mpg_championship_player_229600,11,mpg_championship_match_2645297,Everton,,0,0,,0,0,0,,,non_entre
 mark_travers__everton,mpg_championship_player_229600,12,mpg_championship_match_2645308,Everton,,0,0,,0,0,0,,,non_entre
 mark_travers__everton,mpg_championship_player_229600,13,mpg_championship_match_2645316,Everton,,0,0,,0,0,0,,,non_convoque
+mark_travers__everton,mpg_championship_player_229600,14,mpg_championship_match_2645329,Everton,,0,0,,0,0,0,,,non_entre
 james_justin__leeds,mpg_championship_player_220627,1,mpg_championship_match_2645200,Leeds,6,1,1,94,0,0,0,,,
 james_justin__leeds,mpg_championship_player_220627,2,mpg_championship_match_2645210,Leeds,5,1,1,94,0,0,0,,,
 james_justin__leeds,mpg_championship_player_220627,3,mpg_championship_match_2645217,Leeds,6,1,1,95,0,0,0,,,
@@ -1585,6 +1706,7 @@ james_justin__leeds,mpg_championship_player_220627,10,mpg_championship_match_264
 james_justin__leeds,mpg_championship_player_220627,11,mpg_championship_match_2645298,Leeds,6,1,1,97,0,0,0,,,
 james_justin__leeds,mpg_championship_player_220627,12,mpg_championship_match_2645311,Leeds,5.5,1,1,93,0,0,0,,,
 james_justin__leeds,mpg_championship_player_220627,13,mpg_championship_match_2645322,Leeds,4.5,1,1,45,0,0,0,,,
+james_justin__leeds,mpg_championship_player_220627,14,mpg_championship_match_2645330,Leeds,5,1,1,76,0,0,0,,,
 daniel_munoz__nottingham_forest,mpg_championship_player_247348,1,mpg_championship_match_2645197,Crystal Palace,3,1,1,98,0,0,0,,,
 daniel_munoz__nottingham_forest,mpg_championship_player_247348,2,mpg_championship_match_2645209,Crystal Palace,,0,0,,0,0,0,,,non_entre
 daniel_munoz__nottingham_forest,mpg_championship_player_247348,3,mpg_championship_match_2645224,Nottingham Forest,5,1,0,37,0,0,0,,,
@@ -1598,6 +1720,7 @@ daniel_munoz__nottingham_forest,mpg_championship_player_247348,10,mpg_championsh
 daniel_munoz__nottingham_forest,mpg_championship_player_247348,11,mpg_championship_match_2645295,Nottingham Forest,3.5,1,1,82,0,0,0,,,
 daniel_munoz__nottingham_forest,mpg_championship_player_247348,12,mpg_championship_match_2645313,Nottingham Forest,5,1,1,96,0,1,0,,,
 daniel_munoz__nottingham_forest,mpg_championship_player_247348,13,mpg_championship_match_2645320,Nottingham Forest,6.5,1,1,96,0,0,0,,,
+daniel_munoz__nottingham_forest,mpg_championship_player_247348,14,mpg_championship_match_2645333,Nottingham Forest,5,1,1,94,0,0,0,,,
 cristhian_mosquera__arsenal,mpg_championship_player_500040,1,mpg_championship_match_2645195,Arsenal,6,1,1,95,0,0,0,,,
 cristhian_mosquera__arsenal,mpg_championship_player_500040,2,mpg_championship_match_2645206,Arsenal,5,1,1,100,0,0,0,,,
 cristhian_mosquera__arsenal,mpg_championship_player_500040,3,mpg_championship_match_2645215,Arsenal,,0,0,,0,0,0,,,non_entre
@@ -1611,6 +1734,7 @@ cristhian_mosquera__arsenal,mpg_championship_player_500040,10,mpg_championship_m
 cristhian_mosquera__arsenal,mpg_championship_player_500040,11,mpg_championship_match_2645303,Arsenal,,0,0,,0,0,0,,,non_entre
 cristhian_mosquera__arsenal,mpg_championship_player_500040,12,mpg_championship_match_2645305,Arsenal,,0,0,,0,0,0,,,non_entre
 cristhian_mosquera__arsenal,mpg_championship_player_500040,13,mpg_championship_match_2645317,Arsenal,,0,0,,0,0,0,,,non_convoque
+cristhian_mosquera__arsenal,mpg_championship_player_500040,14,mpg_championship_match_2645334,Arsenal,,0,0,,0,0,0,,,non_convoque
 adrien_truffert__bournemouth,mpg_championship_player_494521,1,mpg_championship_match_2645202,Bournemouth,5,1,1,96,0,0,0,,,
 adrien_truffert__bournemouth,mpg_championship_player_494521,2,mpg_championship_match_2645205,Bournemouth,6.5,1,1,95,0,0,0,,,
 adrien_truffert__bournemouth,mpg_championship_player_494521,3,mpg_championship_match_2645223,Bournemouth,3.5,1,1,97,0,0,0,,,
@@ -1624,6 +1748,7 @@ adrien_truffert__bournemouth,mpg_championship_player_494521,10,mpg_championship_
 adrien_truffert__bournemouth,mpg_championship_player_494521,11,mpg_championship_match_2645295,Bournemouth,5,1,1,95,0,0,0,,,
 adrien_truffert__bournemouth,mpg_championship_player_494521,12,mpg_championship_match_2645309,Bournemouth,4.5,1,1,97,0,0,0,,,
 adrien_truffert__bournemouth,mpg_championship_player_494521,13,mpg_championship_match_2645315,Bournemouth,4.5,1,1,93,0,0,0,,,
+adrien_truffert__bournemouth,mpg_championship_player_494521,14,mpg_championship_match_2645325,Bournemouth,4,1,1,97,0,0,0,,,
 john_egan__hull_city,mpg_championship_player_108416,1,mpg_championship_match_2645198,Hull City,7,1,1,97,0,0,0,,,
 john_egan__hull_city,mpg_championship_player_108416,2,mpg_championship_match_2645208,Hull City,6,1,1,96,0,0,0,,,
 john_egan__hull_city,mpg_championship_player_108416,3,mpg_championship_match_2645220,Hull City,5,1,1,94,0,0,0,,,
@@ -1637,6 +1762,7 @@ john_egan__hull_city,mpg_championship_player_108416,10,mpg_championship_match_26
 john_egan__hull_city,mpg_championship_player_108416,11,mpg_championship_match_2645300,Hull City,,0,0,,0,0,0,,,non_entre
 john_egan__hull_city,mpg_championship_player_108416,12,mpg_championship_match_2645307,Hull City,5,1,1,97,0,0,0,,,
 john_egan__hull_city,mpg_championship_player_108416,13,mpg_championship_match_2645320,Hull City,,0,0,,0,0,0,,,non_entre
+john_egan__hull_city,mpg_championship_player_108416,14,mpg_championship_match_2645325,Hull City,6,1,1,97,0,0,0,,,
 jacob_greaves__ipswich_town,mpg_championship_player_449429,1,mpg_championship_match_2645199,Ipswich Town,5.5,1,1,95,0,0,0,,,
 jacob_greaves__ipswich_town,mpg_championship_player_449429,2,mpg_championship_match_2645212,Ipswich Town,2,1,1,98,0,0,1,,,
 jacob_greaves__ipswich_town,mpg_championship_player_449429,3,mpg_championship_match_2645221,Ipswich Town,4.5,1,1,96,0,0,0,,,
@@ -1650,6 +1776,7 @@ jacob_greaves__ipswich_town,mpg_championship_player_449429,10,mpg_championship_m
 jacob_greaves__ipswich_town,mpg_championship_player_449429,11,mpg_championship_match_2645304,Ipswich Town,5,1,0,13,0,0,0,,,
 jacob_greaves__ipswich_town,mpg_championship_player_449429,12,mpg_championship_match_2645310,Ipswich Town,,0,0,,0,0,0,,,non_entre
 jacob_greaves__ipswich_town,mpg_championship_player_449429,13,mpg_championship_match_2645319,Ipswich Town,,0,0,,0,0,0,,,non_entre
+jacob_greaves__ipswich_town,mpg_championship_player_449429,14,mpg_championship_match_2645330,Ipswich Town,4.5,1,1,95,0,0,0,,,
 yasin_ayari__brighton,mpg_championship_player_509416,1,mpg_championship_match_2645201,Brighton,5,1,1,95,0,0,0,,,
 yasin_ayari__brighton,mpg_championship_player_509416,2,mpg_championship_match_2645207,Brighton,,0,0,,0,0,0,,,non_convoque
 yasin_ayari__brighton,mpg_championship_player_509416,3,mpg_championship_match_2645217,Brighton,5.5,1,1,95,0,0,0,,,
@@ -1663,6 +1790,7 @@ yasin_ayari__brighton,mpg_championship_player_509416,10,mpg_championship_match_2
 yasin_ayari__brighton,mpg_championship_player_509416,11,mpg_championship_match_2645300,Brighton,5,1,1,67,0,0,0,,,
 yasin_ayari__brighton,mpg_championship_player_509416,12,mpg_championship_match_2645306,Brighton,5,1,1,96,0,0,0,,,
 yasin_ayari__brighton,mpg_championship_player_509416,13,mpg_championship_match_2645315,Brighton,5,1,0,13,0,0,0,,,
+yasin_ayari__brighton,mpg_championship_player_509416,14,mpg_championship_match_2645333,Brighton,6,1,1,94,0,0,0,,,
 james_garner__everton,mpg_championship_player_232928,1,mpg_championship_match_2645197,Everton,5,1,0,19,0,0,0,,,
 james_garner__everton,mpg_championship_player_232928,2,mpg_championship_match_2645205,Everton,5,1,1,95,0,0,0,,,
 james_garner__everton,mpg_championship_player_232928,3,mpg_championship_match_2645218,Everton,5.5,1,1,97,0,0,0,,,
@@ -1676,6 +1804,7 @@ james_garner__everton,mpg_championship_player_232928,10,mpg_championship_match_2
 james_garner__everton,mpg_championship_player_232928,11,mpg_championship_match_2645297,Everton,5,1,1,85,0,0,0,,,
 james_garner__everton,mpg_championship_player_232928,12,mpg_championship_match_2645308,Everton,5,1,1,94,0,0,0,,,
 james_garner__everton,mpg_championship_player_232928,13,mpg_championship_match_2645316,Everton,5.5,1,1,96,0,0,0,,,
+james_garner__everton,mpg_championship_player_232928,14,mpg_championship_match_2645329,Everton,5.5,1,1,94,0,0,0,,,
 granit_xhaka__sunderland,mpg_championship_player_84450,1,mpg_championship_match_2645199,Sunderland,6,1,1,95,0,0,0,,,
 granit_xhaka__sunderland,mpg_championship_player_84450,2,mpg_championship_match_2645213,Sunderland,7.5,1,1,95,0,0,0,,,
 granit_xhaka__sunderland,mpg_championship_player_84450,3,mpg_championship_match_2645216,Sunderland,5,1,1,97,0,0,0,,,
@@ -1689,6 +1818,7 @@ granit_xhaka__sunderland,mpg_championship_player_84450,10,mpg_championship_match
 granit_xhaka__sunderland,mpg_championship_player_84450,11,mpg_championship_match_2645296,Sunderland,,0,0,,0,0,0,,,blesse
 granit_xhaka__sunderland,mpg_championship_player_84450,12,mpg_championship_match_2645314,Sunderland,,0,0,,0,0,0,,,blesse
 granit_xhaka__sunderland,mpg_championship_player_84450,13,mpg_championship_match_2645321,Sunderland,,0,0,,0,0,0,,,blesse
+granit_xhaka__sunderland,mpg_championship_player_84450,14,mpg_championship_match_2645332,Sunderland,,0,0,,0,0,0,,,blesse
 nilson_angulo__sunderland,mpg_championship_player_536661,1,mpg_championship_match_2645199,Sunderland,6,1,1,95,1,0,0,,,
 nilson_angulo__sunderland,mpg_championship_player_536661,2,mpg_championship_match_2645213,Sunderland,6,1,1,95,0,0,0,,,
 nilson_angulo__sunderland,mpg_championship_player_536661,3,mpg_championship_match_2645216,Sunderland,5.5,1,1,97,0,0,0,,,
@@ -1702,6 +1832,7 @@ nilson_angulo__sunderland,mpg_championship_player_536661,10,mpg_championship_mat
 nilson_angulo__sunderland,mpg_championship_player_536661,11,mpg_championship_match_2645296,Sunderland,4,1,0,17,0,0,0,,,
 nilson_angulo__sunderland,mpg_championship_player_536661,12,mpg_championship_match_2645314,Sunderland,4.5,1,0,21,0,0,0,,,
 nilson_angulo__sunderland,mpg_championship_player_536661,13,mpg_championship_match_2645321,Sunderland,4.5,1,0,25,0,0,0,,,
+nilson_angulo__sunderland,mpg_championship_player_536661,14,mpg_championship_match_2645332,Sunderland,4,1,0,31,0,0,0,,,
 mamadou_sangare__brentford,mpg_championship_player_513545,1,mpg_championship_match_2645196,Brentford,8,1,1,95,0,1,0,,,
 mamadou_sangare__brentford,mpg_championship_player_513545,2,mpg_championship_match_2645210,Brentford,5,1,1,94,0,0,0,,,
 mamadou_sangare__brentford,mpg_championship_player_513545,3,mpg_championship_match_2645216,Brentford,5,1,1,97,0,0,0,,,
@@ -1715,6 +1846,7 @@ mamadou_sangare__brentford,mpg_championship_player_513545,10,mpg_championship_ma
 mamadou_sangare__brentford,mpg_championship_player_513545,11,mpg_championship_match_2645297,Brentford,5,1,0,13,0,0,0,,,
 mamadou_sangare__brentford,mpg_championship_player_513545,12,mpg_championship_match_2645312,Brentford,6,1,1,95,0,0,0,,,
 mamadou_sangare__brentford,mpg_championship_player_513545,13,mpg_championship_match_2645317,Brentford,4.5,1,1,65,0,0,0,,,
+mamadou_sangare__brentford,mpg_championship_player_513545,14,mpg_championship_match_2645327,Brentford,5.5,1,1,67,0,0,0,,,
 josh_king__fulham,mpg_championship_player_577725,1,mpg_championship_match_2645204,Fulham,6,1,1,95,1,0,0,,,
 josh_king__fulham,mpg_championship_player_577725,2,mpg_championship_match_2645213,Fulham,4.5,1,1,95,0,0,0,,,
 josh_king__fulham,mpg_championship_player_577725,3,mpg_championship_match_2645219,Fulham,6.5,1,1,95,1,0,0,,,
@@ -1728,6 +1860,7 @@ josh_king__fulham,mpg_championship_player_577725,10,mpg_championship_match_26452
 josh_king__fulham,mpg_championship_player_577725,11,mpg_championship_match_2645302,Fulham,4.5,1,1,70,0,0,0,,,
 josh_king__fulham,mpg_championship_player_577725,12,mpg_championship_match_2645309,Fulham,6,1,1,97,0,0,0,,,
 josh_king__fulham,mpg_championship_player_577725,13,mpg_championship_match_2645324,Fulham,5,1,1,71,0,0,0,,,
+josh_king__fulham,mpg_championship_player_577725,14,mpg_championship_match_2645329,Fulham,5,1,0,64,0,0,0,,,
 florentino__ipswich_town,mpg_championship_player_216055,1,mpg_championship_match_2645199,Ipswich Town,,0,0,,0,0,0,,,non_convoque
 florentino__ipswich_town,mpg_championship_player_216055,2,mpg_championship_match_2645212,Ipswich Town,,0,0,,0,0,0,,,non_entre
 florentino__ipswich_town,mpg_championship_player_216055,3,mpg_championship_match_2645221,Ipswich Town,,0,0,,0,0,0,,,non_entre
@@ -1741,6 +1874,7 @@ florentino__ipswich_town,mpg_championship_player_216055,10,mpg_championship_matc
 florentino__ipswich_town,mpg_championship_player_216055,11,mpg_championship_match_2645304,Ipswich Town,5,1,0,40,0,0,0,,,
 florentino__ipswich_town,mpg_championship_player_216055,12,mpg_championship_match_2645310,Ipswich Town,5,1,0,26,0,0,0,,,
 florentino__ipswich_town,mpg_championship_player_216055,13,mpg_championship_match_2645319,Ipswich Town,4.5,1,0,9,0,0,0,,,
+florentino__ipswich_town,mpg_championship_player_216055,14,mpg_championship_match_2645330,Ipswich Town,5.5,1,1,95,1,0,0,,,
 noah_okafor__leeds,mpg_championship_player_435997,1,mpg_championship_match_2645200,Leeds,5,1,0,28,0,0,0,,,
 noah_okafor__leeds,mpg_championship_player_435997,2,mpg_championship_match_2645210,Leeds,5,1,1,94,0,0,0,,,
 noah_okafor__leeds,mpg_championship_player_435997,3,mpg_championship_match_2645217,Leeds,4.5,1,1,62,0,0,0,,,
@@ -1754,6 +1888,7 @@ noah_okafor__leeds,mpg_championship_player_435997,10,mpg_championship_match_2645
 noah_okafor__leeds,mpg_championship_player_435997,11,mpg_championship_match_2645298,Leeds,8,1,1,73,2,0,0,,,
 noah_okafor__leeds,mpg_championship_player_435997,12,mpg_championship_match_2645311,Leeds,6,1,1,70,0,0,0,,,
 noah_okafor__leeds,mpg_championship_player_435997,13,mpg_championship_match_2645322,Leeds,4,1,1,70,0,0,0,,,
+noah_okafor__leeds,mpg_championship_player_435997,14,mpg_championship_match_2645330,Leeds,5,1,1,45,0,0,0,,,
 igor_thiago__brentford,mpg_championship_player_502500,1,mpg_championship_match_2645196,Brentford,4.5,1,1,95,0,0,0,,,
 igor_thiago__brentford,mpg_championship_player_502500,2,mpg_championship_match_2645210,Brentford,4.5,1,1,94,0,0,0,,,
 igor_thiago__brentford,mpg_championship_player_502500,3,mpg_championship_match_2645216,Brentford,4.5,1,1,97,0,0,0,,,
@@ -1767,6 +1902,7 @@ igor_thiago__brentford,mpg_championship_player_502500,10,mpg_championship_match_
 igor_thiago__brentford,mpg_championship_player_502500,11,mpg_championship_match_2645297,Brentford,,0,0,,0,0,0,,,suspendu
 igor_thiago__brentford,mpg_championship_player_502500,12,mpg_championship_match_2645312,Brentford,,0,0,,0,0,0,,,suspendu
 igor_thiago__brentford,mpg_championship_player_502500,13,mpg_championship_match_2645317,Brentford,,0,0,,0,0,0,,,suspendu
+igor_thiago__brentford,mpg_championship_player_502500,14,mpg_championship_match_2645327,Brentford,6,1,1,97,1,0,0,,,
 brian_brobbey__sunderland,mpg_championship_player_441264,1,mpg_championship_match_2645199,Sunderland,4,1,1,95,0,0,0,,,
 brian_brobbey__sunderland,mpg_championship_player_441264,2,mpg_championship_match_2645213,Sunderland,4.5,1,1,95,0,0,0,,,
 brian_brobbey__sunderland,mpg_championship_player_441264,3,mpg_championship_match_2645216,Sunderland,5,1,1,97,0,0,0,,,
@@ -1780,6 +1916,7 @@ brian_brobbey__sunderland,mpg_championship_player_441264,10,mpg_championship_mat
 brian_brobbey__sunderland,mpg_championship_player_441264,11,mpg_championship_match_2645296,Sunderland,,0,0,,0,0,0,,,non_entre
 brian_brobbey__sunderland,mpg_championship_player_441264,12,mpg_championship_match_2645314,Sunderland,,0,0,,0,0,0,,,blesse
 brian_brobbey__sunderland,mpg_championship_player_441264,13,mpg_championship_match_2645321,Sunderland,,0,0,,0,0,0,,,blesse
+brian_brobbey__sunderland,mpg_championship_player_441264,14,mpg_championship_match_2645332,Sunderland,,0,0,,0,0,0,,,non_entre
 emersonn__ipswich_town,mpg_championship_player_543968,1,mpg_championship_match_2645199,Ipswich Town,7,1,1,95,1,0,0,,,
 emersonn__ipswich_town,mpg_championship_player_543968,2,mpg_championship_match_2645212,Ipswich Town,4,1,1,98,0,0,0,,,
 emersonn__ipswich_town,mpg_championship_player_543968,3,mpg_championship_match_2645221,Ipswich Town,4,1,1,96,0,0,0,,,
@@ -1793,6 +1930,7 @@ emersonn__ipswich_town,mpg_championship_player_543968,10,mpg_championship_match_
 emersonn__ipswich_town,mpg_championship_player_543968,11,mpg_championship_match_2645304,Ipswich Town,4.5,1,0,22,0,0,0,,,
 emersonn__ipswich_town,mpg_championship_player_543968,12,mpg_championship_match_2645310,Ipswich Town,6,1,1,74,1,0,0,,,
 emersonn__ipswich_town,mpg_championship_player_543968,13,mpg_championship_match_2645319,Ipswich Town,3,1,1,71,0,0,0,,,
+emersonn__ipswich_town,mpg_championship_player_543968,14,mpg_championship_match_2645330,Ipswich Town,2.5,1,1,75,0,0,0,,,
 matias_fernandez_pardo__newcastle,mpg_championship_player_613221,1,,,,0,,,,,,,,pas_encore_au_club
 matias_fernandez_pardo__newcastle,mpg_championship_player_613221,2,,,,0,,,,,,,,pas_encore_au_club
 matias_fernandez_pardo__newcastle,mpg_championship_player_613221,3,mpg_championship_match_2645223,Newcastle,5,1,0,34,0,0,0,,,
@@ -1806,6 +1944,7 @@ matias_fernandez_pardo__newcastle,mpg_championship_player_613221,10,mpg_champion
 matias_fernandez_pardo__newcastle,mpg_championship_player_613221,11,mpg_championship_match_2645303,Newcastle,,0,0,,0,0,0,,,non_entre
 matias_fernandez_pardo__newcastle,mpg_championship_player_613221,12,mpg_championship_match_2645306,Newcastle,,0,0,,0,0,0,,,non_convoque
 matias_fernandez_pardo__newcastle,mpg_championship_player_613221,13,mpg_championship_match_2645323,Newcastle,,0,0,,0,0,0,,,non_convoque
+matias_fernandez_pardo__newcastle,mpg_championship_player_613221,14,mpg_championship_match_2645332,Newcastle,4.5,1,0,14,0,0,0,,,
 james_trafford__leeds,mpg_championship_player_432720,1,mpg_championship_match_2645200,Leeds,6.5,1,1,94,0,0,0,,,
 james_trafford__leeds,mpg_championship_player_432720,2,mpg_championship_match_2645210,Leeds,6,1,1,94,0,0,0,,,
 james_trafford__leeds,mpg_championship_player_432720,3,mpg_championship_match_2645217,Leeds,6,1,1,95,0,0,0,,,
@@ -1819,6 +1958,7 @@ james_trafford__leeds,mpg_championship_player_432720,10,mpg_championship_match_2
 james_trafford__leeds,mpg_championship_player_432720,11,mpg_championship_match_2645298,Leeds,5.5,1,1,97,0,0,0,,,
 james_trafford__leeds,mpg_championship_player_432720,12,mpg_championship_match_2645311,Leeds,6,1,1,93,0,0,0,,,
 james_trafford__leeds,mpg_championship_player_432720,13,mpg_championship_match_2645322,Leeds,4,1,1,94,0,0,0,,,
+james_trafford__leeds,mpg_championship_player_432720,14,mpg_championship_match_2645330,Leeds,4.5,1,1,95,0,0,0,,,
 emiliano_martinez__chelsea,mpg_championship_player_98980,1,mpg_championship_match_2645201,Aston Villa,,0,0,,0,0,0,,,non_convoque
 emiliano_martinez__chelsea,mpg_championship_player_98980,2,mpg_championship_match_2645207,Chelsea,6,1,1,96,0,0,0,,,
 emiliano_martinez__chelsea,mpg_championship_player_98980,3,mpg_championship_match_2645215,Chelsea,7,1,1,95,0,0,0,,,
@@ -1832,6 +1972,7 @@ emiliano_martinez__chelsea,mpg_championship_player_98980,10,mpg_championship_mat
 emiliano_martinez__chelsea,mpg_championship_player_98980,11,mpg_championship_match_2645298,Chelsea,4,1,1,97,0,0,0,,,
 emiliano_martinez__chelsea,mpg_championship_player_98980,12,mpg_championship_match_2645313,Chelsea,5,1,1,96,0,0,0,,,
 emiliano_martinez__chelsea,mpg_championship_player_98980,13,mpg_championship_match_2645318,Chelsea,4,1,1,98,0,0,0,,,
+emiliano_martinez__chelsea,mpg_championship_player_98980,14,mpg_championship_match_2645328,Chelsea,6,1,1,96,0,0,0,,,
 jan_paul_van_hecke__tottenham,mpg_championship_player_469142,1,mpg_championship_match_2645196,Tottenham,3,1,1,95,0,0,0,,,
 jan_paul_van_hecke__tottenham,mpg_championship_player_469142,2,mpg_championship_match_2645214,Tottenham,5,1,1,95,0,0,0,,,
 jan_paul_van_hecke__tottenham,mpg_championship_player_469142,3,mpg_championship_match_2645224,Tottenham,6,1,1,96,0,0,0,,,
@@ -1845,6 +1986,7 @@ jan_paul_van_hecke__tottenham,mpg_championship_player_469142,10,mpg_championship
 jan_paul_van_hecke__tottenham,mpg_championship_player_469142,11,mpg_championship_match_2645304,Tottenham,5.5,1,1,96,0,0,0,,,
 jan_paul_van_hecke__tottenham,mpg_championship_player_469142,12,mpg_championship_match_2645314,Tottenham,6,1,1,97,0,0,0,,,
 jan_paul_van_hecke__tottenham,mpg_championship_player_469142,13,mpg_championship_match_2645324,Tottenham,5,1,1,45,0,0,0,,,
+jan_paul_van_hecke__tottenham,mpg_championship_player_469142,14,mpg_championship_match_2645334,Tottenham,5,1,1,94,0,0,0,,,
 leif_davis__ipswich_town,mpg_championship_player_455084,1,mpg_championship_match_2645199,Ipswich Town,5.5,1,1,95,0,0,0,,,
 leif_davis__ipswich_town,mpg_championship_player_455084,2,mpg_championship_match_2645212,Ipswich Town,4.5,1,1,98,1,0,0,,,
 leif_davis__ipswich_town,mpg_championship_player_455084,3,mpg_championship_match_2645221,Ipswich Town,4.5,1,1,96,0,0,0,,,
@@ -1858,6 +2000,7 @@ leif_davis__ipswich_town,mpg_championship_player_455084,10,mpg_championship_matc
 leif_davis__ipswich_town,mpg_championship_player_455084,11,mpg_championship_match_2645304,Ipswich Town,4,1,1,83,0,0,0,,,
 leif_davis__ipswich_town,mpg_championship_player_455084,12,mpg_championship_match_2645310,Ipswich Town,6.5,1,1,94,1,0,0,,,
 leif_davis__ipswich_town,mpg_championship_player_455084,13,mpg_championship_match_2645319,Ipswich Town,3.5,1,1,94,0,0,0,,,
+leif_davis__ipswich_town,mpg_championship_player_455084,14,mpg_championship_match_2645330,Ipswich Town,5,1,1,95,0,0,0,,,
 jayden_bogle__leeds,mpg_championship_player_226182,1,mpg_championship_match_2645200,Leeds,5,1,1,94,0,0,0,,,
 jayden_bogle__leeds,mpg_championship_player_226182,2,mpg_championship_match_2645210,Leeds,5,1,1,94,0,0,0,,,
 jayden_bogle__leeds,mpg_championship_player_226182,3,mpg_championship_match_2645217,Leeds,6.5,1,1,61,1,0,0,,,
@@ -1871,6 +2014,7 @@ jayden_bogle__leeds,mpg_championship_player_226182,10,mpg_championship_match_264
 jayden_bogle__leeds,mpg_championship_player_226182,11,mpg_championship_match_2645298,Leeds,5,1,1,86,0,0,0,,,
 jayden_bogle__leeds,mpg_championship_player_226182,12,mpg_championship_match_2645311,Leeds,5,1,1,93,0,0,0,,,
 jayden_bogle__leeds,mpg_championship_player_226182,13,mpg_championship_match_2645322,Leeds,,0,0,,0,0,0,,,suspendu
+jayden_bogle__leeds,mpg_championship_player_226182,14,mpg_championship_match_2645330,Leeds,5,1,1,95,0,0,0,,,
 matteo_ruggeri__aston_villa,mpg_championship_player_487992,1,mpg_championship_match_2645201,Aston Villa,5,1,0,13,0,0,0,,,
 matteo_ruggeri__aston_villa,mpg_championship_player_487992,2,mpg_championship_match_2645206,Aston Villa,,0,0,,0,0,0,,,non_entre
 matteo_ruggeri__aston_villa,mpg_championship_player_487992,3,mpg_championship_match_2645220,Aston Villa,5,1,0,19,0,0,0,,,
@@ -1884,6 +2028,7 @@ matteo_ruggeri__aston_villa,mpg_championship_player_487992,10,mpg_championship_m
 matteo_ruggeri__aston_villa,mpg_championship_player_487992,11,mpg_championship_match_2645296,Aston Villa,,0,0,,0,0,0,,,blesse
 matteo_ruggeri__aston_villa,mpg_championship_player_487992,12,mpg_championship_match_2645310,Aston Villa,,0,0,,0,0,0,,,blesse
 matteo_ruggeri__aston_villa,mpg_championship_player_487992,13,mpg_championship_match_2645316,Aston Villa,,0,0,,0,0,0,,,blesse
+matteo_ruggeri__aston_villa,mpg_championship_player_487992,14,mpg_championship_match_2645326,Aston Villa,,0,0,,0,0,0,,,blesse
 nordi_mukiele__sunderland,mpg_championship_player_200834,1,mpg_championship_match_2645199,Sunderland,,0,0,,0,0,0,,,non_entre
 nordi_mukiele__sunderland,mpg_championship_player_200834,2,mpg_championship_match_2645213,Sunderland,6.5,1,1,95,0,0,0,,,
 nordi_mukiele__sunderland,mpg_championship_player_200834,3,mpg_championship_match_2645216,Sunderland,5,1,1,97,0,0,0,,,
@@ -1897,6 +2042,7 @@ nordi_mukiele__sunderland,mpg_championship_player_200834,10,mpg_championship_mat
 nordi_mukiele__sunderland,mpg_championship_player_200834,11,mpg_championship_match_2645296,Sunderland,6,1,1,94,0,0,0,,,
 nordi_mukiele__sunderland,mpg_championship_player_200834,12,mpg_championship_match_2645314,Sunderland,5,1,1,97,0,0,0,,,
 nordi_mukiele__sunderland,mpg_championship_player_200834,13,mpg_championship_match_2645321,Sunderland,6,1,1,90,0,0,0,,,
+nordi_mukiele__sunderland,mpg_championship_player_200834,14,mpg_championship_match_2645332,Sunderland,6,1,1,94,0,0,0,,,
 ben_chilwell__crystal_palace,mpg_championship_player_172850,1,,,,0,,,,,,,,pas_encore_au_club
 ben_chilwell__crystal_palace,mpg_championship_player_172850,2,,,,0,,,,,,,,pas_encore_au_club
 ben_chilwell__crystal_palace,mpg_championship_player_172850,3,mpg_championship_match_2645219,Crystal Palace,6.5,1,0,21,1,0,0,,,
@@ -1910,6 +2056,7 @@ ben_chilwell__crystal_palace,mpg_championship_player_172850,10,mpg_championship_
 ben_chilwell__crystal_palace,mpg_championship_player_172850,11,mpg_championship_match_2645299,Crystal Palace,,0,0,,0,0,0,,,non_entre
 ben_chilwell__crystal_palace,mpg_championship_player_172850,12,mpg_championship_match_2645307,Crystal Palace,,0,0,,0,0,0,,,non_entre
 ben_chilwell__crystal_palace,mpg_championship_player_172850,13,mpg_championship_match_2645318,Crystal Palace,4.5,1,0,48,0,0,0,,,
+ben_chilwell__crystal_palace,mpg_championship_player_172850,14,mpg_championship_match_2645326,Crystal Palace,5,1,1,77,0,0,0,,,
 antoine_semenyo__man_city,mpg_championship_player_437730,1,mpg_championship_match_2645202,Man. City,5,1,1,96,0,0,0,,,
 antoine_semenyo__man_city,mpg_championship_player_437730,2,mpg_championship_match_2645209,Man. City,6,1,1,96,0,1,0,,,
 antoine_semenyo__man_city,mpg_championship_player_437730,3,mpg_championship_match_2645222,Man. City,6.5,1,1,96,0,1,0,,,
@@ -1923,6 +2070,7 @@ antoine_semenyo__man_city,mpg_championship_player_437730,10,mpg_championship_mat
 antoine_semenyo__man_city,mpg_championship_player_437730,11,mpg_championship_match_2645302,Man. City,,0,0,,0,0,0,,,blesse
 antoine_semenyo__man_city,mpg_championship_player_437730,12,mpg_championship_match_2645305,Man. City,,0,0,,0,0,0,,,blesse
 antoine_semenyo__man_city,mpg_championship_player_437730,13,mpg_championship_match_2645322,Man. City,4.5,1,0,32,0,0,0,,,
+antoine_semenyo__man_city,mpg_championship_player_437730,14,mpg_championship_match_2645327,Man. City,6,1,1,66,0,0,0,,,
 morgan_rogers__chelsea,mpg_championship_player_244850,1,mpg_championship_match_2645204,Chelsea,7.5,1,1,95,1,0,0,,,
 morgan_rogers__chelsea,mpg_championship_player_244850,2,mpg_championship_match_2645207,Chelsea,7,1,1,96,0,1,0,,,
 morgan_rogers__chelsea,mpg_championship_player_244850,3,mpg_championship_match_2645215,Chelsea,6,1,1,95,1,0,0,,,
@@ -1936,6 +2084,7 @@ morgan_rogers__chelsea,mpg_championship_player_244850,10,mpg_championship_match_
 morgan_rogers__chelsea,mpg_championship_player_244850,11,mpg_championship_match_2645298,Chelsea,3.5,1,1,97,0,1,0,,,
 morgan_rogers__chelsea,mpg_championship_player_244850,12,mpg_championship_match_2645313,Chelsea,4,1,1,96,0,0,0,,,
 morgan_rogers__chelsea,mpg_championship_player_244850,13,mpg_championship_match_2645318,Chelsea,5.5,1,1,98,0,0,0,,,
+morgan_rogers__chelsea,mpg_championship_player_244850,14,mpg_championship_match_2645328,Chelsea,5,1,1,96,0,0,0,,,
 alexis_mac_allister__liverpool,mpg_championship_player_243016,1,mpg_championship_match_2645203,Liverpool,5,1,0,37,0,0,0,,,
 alexis_mac_allister__liverpool,mpg_championship_player_243016,2,mpg_championship_match_2645211,Liverpool,4.5,1,1,96,0,0,0,,,
 alexis_mac_allister__liverpool,mpg_championship_player_243016,3,mpg_championship_match_2645221,Liverpool,5.5,1,1,96,0,0,0,,,
@@ -1949,6 +2098,7 @@ alexis_mac_allister__liverpool,mpg_championship_player_243016,10,mpg_championshi
 alexis_mac_allister__liverpool,mpg_championship_player_243016,11,mpg_championship_match_2645301,Liverpool,7,1,1,72,0,0,0,,,
 alexis_mac_allister__liverpool,mpg_championship_player_243016,12,mpg_championship_match_2645308,Liverpool,4.5,1,1,94,0,0,0,,,
 alexis_mac_allister__liverpool,mpg_championship_player_243016,13,mpg_championship_match_2645321,Liverpool,5,1,0,36,0,0,0,,,
+alexis_mac_allister__liverpool,mpg_championship_player_243016,14,mpg_championship_match_2645328,Liverpool,4.5,1,1,64,0,0,0,,,
 enzo_fernandez__man_city,mpg_championship_player_448047,1,mpg_championship_match_2645204,Chelsea,5,1,0,30,0,0,0,,,
 enzo_fernandez__man_city,mpg_championship_player_448047,2,mpg_championship_match_2645207,Chelsea,,0,0,,0,0,0,,,non_convoque
 enzo_fernandez__man_city,mpg_championship_player_448047,3,mpg_championship_match_2645222,Man. City,5.5,1,1,76,0,0,0,,,
@@ -1962,6 +2112,7 @@ enzo_fernandez__man_city,mpg_championship_player_448047,10,mpg_championship_matc
 enzo_fernandez__man_city,mpg_championship_player_448047,11,mpg_championship_match_2645302,Man. City,5,1,0,9,0,0,0,,,
 enzo_fernandez__man_city,mpg_championship_player_448047,12,mpg_championship_match_2645305,Man. City,5.5,1,1,67,1,0,0,,,
 enzo_fernandez__man_city,mpg_championship_player_448047,13,mpg_championship_match_2645322,Man. City,7,1,1,82,1,0,0,,,
+enzo_fernandez__man_city,mpg_championship_player_448047,14,mpg_championship_match_2645327,Man. City,5.5,1,1,66,0,0,0,,,
 fabio_fabio_carvalho__brentford,mpg_championship_player_244858,1,mpg_championship_match_2645196,Brentford,,0,0,,0,0,0,,,blesse
 fabio_fabio_carvalho__brentford,mpg_championship_player_244858,2,mpg_championship_match_2645210,Brentford,,0,0,,0,0,0,,,non_entre
 fabio_fabio_carvalho__brentford,mpg_championship_player_244858,3,mpg_championship_match_2645216,Brentford,,0,0,,0,0,0,,,non_entre
@@ -1975,6 +2126,7 @@ fabio_fabio_carvalho__brentford,mpg_championship_player_244858,10,mpg_championsh
 fabio_fabio_carvalho__brentford,mpg_championship_player_244858,11,mpg_championship_match_2645297,Brentford,6.5,1,0,14,1,0,0,,,
 fabio_fabio_carvalho__brentford,mpg_championship_player_244858,12,mpg_championship_match_2645312,Brentford,5,1,0,8,0,0,0,,,
 fabio_fabio_carvalho__brentford,mpg_championship_player_244858,13,mpg_championship_match_2645317,Brentford,6,1,0,7,0,1,0,,,
+fabio_fabio_carvalho__brentford,mpg_championship_player_244858,14,mpg_championship_match_2645327,Brentford,5,1,0,12,0,0,0,,,
 savio__tottenham,mpg_championship_player_510281,1,mpg_championship_match_2645202,Man. City,,0,0,,0,0,0,,,non_convoque
 savio__tottenham,mpg_championship_player_510281,2,mpg_championship_match_2645214,Tottenham,,0,0,,0,0,0,,,non_convoque
 savio__tottenham,mpg_championship_player_510281,3,mpg_championship_match_2645224,Tottenham,5.5,1,1,96,0,0,0,,,
@@ -1988,6 +2140,7 @@ savio__tottenham,mpg_championship_player_510281,10,mpg_championship_match_264529
 savio__tottenham,mpg_championship_player_510281,11,mpg_championship_match_2645304,Tottenham,4,1,0,32,0,0,0,,,
 savio__tottenham,mpg_championship_player_510281,12,mpg_championship_match_2645314,Tottenham,,0,0,,0,0,0,,,blesse
 savio__tottenham,mpg_championship_player_510281,13,mpg_championship_match_2645324,Tottenham,,0,0,,0,0,0,,,blesse
+savio__tottenham,mpg_championship_player_510281,14,mpg_championship_match_2645334,Tottenham,,0,0,,0,0,0,,,blesse
 j_rgen_strand_larsen__crystal_palace,mpg_championship_player_247412,1,mpg_championship_match_2645197,Crystal Palace,4.5,1,0,35,0,0,0,,,
 j_rgen_strand_larsen__crystal_palace,mpg_championship_player_247412,2,mpg_championship_match_2645209,Crystal Palace,4,1,1,96,0,0,0,,,
 j_rgen_strand_larsen__crystal_palace,mpg_championship_player_247412,3,mpg_championship_match_2645219,Crystal Palace,4.5,1,0,50,0,0,0,,,
@@ -2001,6 +2154,7 @@ j_rgen_strand_larsen__crystal_palace,mpg_championship_player_247412,10,mpg_champ
 j_rgen_strand_larsen__crystal_palace,mpg_championship_player_247412,11,mpg_championship_match_2645299,Crystal Palace,6,1,1,79,1,1,0,,,
 j_rgen_strand_larsen__crystal_palace,mpg_championship_player_247412,12,mpg_championship_match_2645307,Crystal Palace,6,1,1,97,1,0,0,,,
 j_rgen_strand_larsen__crystal_palace,mpg_championship_player_247412,13,mpg_championship_match_2645318,Crystal Palace,4,1,0,29,0,0,0,,,
+j_rgen_strand_larsen__crystal_palace,mpg_championship_player_247412,14,mpg_championship_match_2645326,Crystal Palace,4.5,1,0,19,0,0,0,,,
 liam_delap__nottingham_forest,mpg_championship_player_463034,1,mpg_championship_match_2645204,Chelsea,,0,0,,0,0,0,,,non_convoque
 liam_delap__nottingham_forest,mpg_championship_player_463034,2,mpg_championship_match_2645211,Nottingham Forest,5,1,0,30,0,0,0,,,
 liam_delap__nottingham_forest,mpg_championship_player_463034,3,mpg_championship_match_2645224,Nottingham Forest,4.5,1,1,96,0,0,0,,,
@@ -2014,6 +2168,7 @@ liam_delap__nottingham_forest,mpg_championship_player_463034,10,mpg_championship
 liam_delap__nottingham_forest,mpg_championship_player_463034,11,mpg_championship_match_2645295,Nottingham Forest,3,1,1,95,0,0,0,,,
 liam_delap__nottingham_forest,mpg_championship_player_463034,12,mpg_championship_match_2645313,Nottingham Forest,6,1,1,84,0,0,0,,,
 liam_delap__nottingham_forest,mpg_championship_player_463034,13,mpg_championship_match_2645320,Nottingham Forest,2.5,1,1,60,0,0,0,,,
+liam_delap__nottingham_forest,mpg_championship_player_463034,14,mpg_championship_match_2645333,Nottingham Forest,,0,0,,0,0,0,,,suspendu
 igor_jesus__nottingham_forest,mpg_championship_player_482973,1,mpg_championship_match_2645200,Nottingham Forest,4.5,1,1,94,0,0,0,,,
 igor_jesus__nottingham_forest,mpg_championship_player_482973,2,mpg_championship_match_2645211,Nottingham Forest,4.5,1,1,96,0,0,0,,,
 igor_jesus__nottingham_forest,mpg_championship_player_482973,3,mpg_championship_match_2645224,Nottingham Forest,4,1,0,37,0,0,0,,,
@@ -2027,6 +2182,7 @@ igor_jesus__nottingham_forest,mpg_championship_player_482973,10,mpg_championship
 igor_jesus__nottingham_forest,mpg_championship_player_482973,11,mpg_championship_match_2645295,Nottingham Forest,4.5,1,0,50,0,0,0,,,
 igor_jesus__nottingham_forest,mpg_championship_player_482973,12,mpg_championship_match_2645313,Nottingham Forest,7,1,1,72,1,0,0,,,
 igor_jesus__nottingham_forest,mpg_championship_player_482973,13,mpg_championship_match_2645320,Nottingham Forest,4.5,1,1,73,0,0,0,,,
+igor_jesus__nottingham_forest,mpg_championship_player_482973,14,mpg_championship_match_2645333,Nottingham Forest,4.5,1,1,79,0,0,0,,,
 junior_kroupi__bournemouth,mpg_championship_player_560262,1,mpg_championship_match_2645202,Bournemouth,,0,0,,0,0,0,,,blesse
 junior_kroupi__bournemouth,mpg_championship_player_560262,2,mpg_championship_match_2645205,Bournemouth,,0,0,,0,0,0,,,blesse
 junior_kroupi__bournemouth,mpg_championship_player_560262,3,mpg_championship_match_2645223,Bournemouth,,0,0,,0,0,0,,,blesse
@@ -2040,6 +2196,7 @@ junior_kroupi__bournemouth,mpg_championship_player_560262,10,mpg_championship_ma
 junior_kroupi__bournemouth,mpg_championship_player_560262,11,mpg_championship_match_2645295,Bournemouth,4,1,0,26,0,0,0,,,
 junior_kroupi__bournemouth,mpg_championship_player_560262,12,mpg_championship_match_2645309,Bournemouth,4.5,1,1,60,0,0,0,,,
 junior_kroupi__bournemouth,mpg_championship_player_560262,13,mpg_championship_match_2645315,Bournemouth,4.5,1,1,62,0,0,0,,,
+junior_kroupi__bournemouth,mpg_championship_player_560262,14,mpg_championship_match_2645325,Bournemouth,4.5,1,0,34,0,0,0,,,
 alisson_becker__liverpool,mpg_championship_player_116535,1,mpg_championship_match_2645203,Liverpool,4,1,1,100,0,0,0,,,
 alisson_becker__liverpool,mpg_championship_player_116535,2,mpg_championship_match_2645211,Liverpool,4,1,1,96,0,0,0,,,
 alisson_becker__liverpool,mpg_championship_player_116535,3,mpg_championship_match_2645221,Liverpool,7,1,1,96,0,0,0,,,
@@ -2053,6 +2210,7 @@ alisson_becker__liverpool,mpg_championship_player_116535,10,mpg_championship_mat
 alisson_becker__liverpool,mpg_championship_player_116535,11,mpg_championship_match_2645301,Liverpool,6.5,1,1,93,0,0,0,,,
 alisson_becker__liverpool,mpg_championship_player_116535,12,mpg_championship_match_2645308,Liverpool,5,1,1,94,0,0,0,,,
 alisson_becker__liverpool,mpg_championship_player_116535,13,mpg_championship_match_2645321,Liverpool,5,1,1,99,0,0,0,,,
+alisson_becker__liverpool,mpg_championship_player_116535,14,mpg_championship_match_2645328,Liverpool,5.5,1,1,96,0,0,0,,,
 bart_verbruggen__brighton,mpg_championship_player_489639,1,mpg_championship_match_2645201,Brighton,6,1,1,95,0,0,0,,,
 bart_verbruggen__brighton,mpg_championship_player_489639,2,mpg_championship_match_2645207,Brighton,2.5,1,1,96,0,0,0,,,
 bart_verbruggen__brighton,mpg_championship_player_489639,3,mpg_championship_match_2645217,Brighton,6,1,1,95,0,0,0,,,
@@ -2066,6 +2224,7 @@ bart_verbruggen__brighton,mpg_championship_player_489639,10,mpg_championship_mat
 bart_verbruggen__brighton,mpg_championship_player_489639,11,mpg_championship_match_2645300,Brighton,5,1,1,96,0,0,0,,,
 bart_verbruggen__brighton,mpg_championship_player_489639,12,mpg_championship_match_2645306,Brighton,5,1,1,96,0,0,0,,,
 bart_verbruggen__brighton,mpg_championship_player_489639,13,mpg_championship_match_2645315,Brighton,7,1,1,93,0,0,0,,,
+bart_verbruggen__brighton,mpg_championship_player_489639,14,mpg_championship_match_2645333,Brighton,6,1,1,94,0,0,0,,,
 luke_shaw__man_united,mpg_championship_player_106760,1,mpg_championship_match_2645198,Man. United,3.5,1,1,97,0,0,0,,,
 luke_shaw__man_united,mpg_championship_player_106760,2,mpg_championship_match_2645212,Man. United,5.5,1,1,98,0,0,0,,,
 luke_shaw__man_united,mpg_championship_player_106760,3,mpg_championship_match_2645218,Man. United,6.5,1,1,97,0,1,0,,,
@@ -2079,6 +2238,7 @@ luke_shaw__man_united,mpg_championship_player_106760,10,mpg_championship_match_2
 luke_shaw__man_united,mpg_championship_player_106760,11,mpg_championship_match_2645301,Man. United,,0,0,,0,0,0,,,non_entre
 luke_shaw__man_united,mpg_championship_player_106760,12,mpg_championship_match_2645312,Man. United,4,1,0,50,0,0,0,,,
 luke_shaw__man_united,mpg_championship_player_106760,13,mpg_championship_match_2645323,Man. United,5.5,1,1,96,1,0,0,,,
+luke_shaw__man_united,mpg_championship_player_106760,14,mpg_championship_match_2645331,Man. United,5,1,1,45,0,0,0,,,
 gabriel_magalhaes__arsenal,mpg_championship_player_226597,1,mpg_championship_match_2645195,Arsenal,5,1,1,95,0,0,0,,,
 gabriel_magalhaes__arsenal,mpg_championship_player_226597,2,mpg_championship_match_2645206,Arsenal,5.5,1,1,100,0,0,0,,,
 gabriel_magalhaes__arsenal,mpg_championship_player_226597,3,mpg_championship_match_2645215,Arsenal,6,1,1,95,0,0,0,,,
@@ -2092,6 +2252,7 @@ gabriel_magalhaes__arsenal,mpg_championship_player_226597,10,mpg_championship_ma
 gabriel_magalhaes__arsenal,mpg_championship_player_226597,11,mpg_championship_match_2645303,Arsenal,4.5,1,1,100,0,0,0,,,
 gabriel_magalhaes__arsenal,mpg_championship_player_226597,12,mpg_championship_match_2645305,Arsenal,4,1,1,98,0,0,0,,,
 gabriel_magalhaes__arsenal,mpg_championship_player_226597,13,mpg_championship_match_2645317,Arsenal,6.5,1,1,95,0,0,0,,,
+gabriel_magalhaes__arsenal,mpg_championship_player_226597,14,mpg_championship_match_2645334,Arsenal,6.5,1,1,94,1,0,0,,,
 semi_ajayi__hull_city,mpg_championship_player_146426,1,mpg_championship_match_2645198,Hull City,7.5,1,1,97,1,0,0,,,
 semi_ajayi__hull_city,mpg_championship_player_146426,2,mpg_championship_match_2645208,Hull City,6,1,1,96,0,0,0,,,
 semi_ajayi__hull_city,mpg_championship_player_146426,3,mpg_championship_match_2645220,Hull City,5,1,1,94,0,0,0,,,
@@ -2105,6 +2266,7 @@ semi_ajayi__hull_city,mpg_championship_player_146426,10,mpg_championship_match_2
 semi_ajayi__hull_city,mpg_championship_player_146426,11,mpg_championship_match_2645300,Hull City,5,1,1,96,0,0,0,,,
 semi_ajayi__hull_city,mpg_championship_player_146426,12,mpg_championship_match_2645307,Hull City,4,1,1,97,0,0,0,,,
 semi_ajayi__hull_city,mpg_championship_player_146426,13,mpg_championship_match_2645320,Hull City,5.5,1,1,96,0,0,0,,,
+semi_ajayi__hull_city,mpg_championship_player_146426,14,mpg_championship_match_2645325,Hull City,6.5,1,1,97,0,0,0,,,
 ferdi_kadioglu__brighton,mpg_championship_player_231416,1,mpg_championship_match_2645201,Brighton,,0,0,,0,0,0,,,non_convoque
 ferdi_kadioglu__brighton,mpg_championship_player_231416,2,mpg_championship_match_2645207,Brighton,3,1,1,96,0,0,0,,,
 ferdi_kadioglu__brighton,mpg_championship_player_231416,3,mpg_championship_match_2645217,Brighton,5,1,1,78,0,0,0,,,
@@ -2118,6 +2280,7 @@ ferdi_kadioglu__brighton,mpg_championship_player_231416,10,mpg_championship_matc
 ferdi_kadioglu__brighton,mpg_championship_player_231416,11,mpg_championship_match_2645300,Brighton,4,1,0,16,0,0,0,,,
 ferdi_kadioglu__brighton,mpg_championship_player_231416,12,mpg_championship_match_2645306,Brighton,5,1,1,67,0,0,0,,,
 ferdi_kadioglu__brighton,mpg_championship_player_231416,13,mpg_championship_match_2645315,Brighton,6,1,1,93,0,0,0,,,
+ferdi_kadioglu__brighton,mpg_championship_player_231416,14,mpg_championship_match_2645333,Brighton,5,1,1,68,0,0,0,,,
 ainsley_maitland_niles__everton,mpg_championship_player_154043,1,,,,0,,,,,,,,pas_encore_au_club
 ainsley_maitland_niles__everton,mpg_championship_player_154043,2,,,,0,,,,,,,,pas_encore_au_club
 ainsley_maitland_niles__everton,mpg_championship_player_154043,3,mpg_championship_match_2645218,Everton,6,1,0,20,1,0,0,,,
@@ -2131,6 +2294,7 @@ ainsley_maitland_niles__everton,mpg_championship_player_154043,10,mpg_championsh
 ainsley_maitland_niles__everton,mpg_championship_player_154043,11,mpg_championship_match_2645297,Everton,,0,0,,0,0,0,,,non_entre
 ainsley_maitland_niles__everton,mpg_championship_player_154043,12,mpg_championship_match_2645308,Everton,,0,0,,0,0,0,,,non_entre
 ainsley_maitland_niles__everton,mpg_championship_player_154043,13,mpg_championship_match_2645316,Everton,5,1,1,67,0,0,0,,,
+ainsley_maitland_niles__everton,mpg_championship_player_154043,14,mpg_championship_match_2645329,Everton,,0,0,,0,0,0,,,non_entre
 william_saliba__arsenal,mpg_championship_player_462424,1,mpg_championship_match_2645195,Arsenal,,0,0,,0,0,0,,,blesse
 william_saliba__arsenal,mpg_championship_player_462424,2,mpg_championship_match_2645206,Arsenal,,0,0,,0,0,0,,,blesse
 william_saliba__arsenal,mpg_championship_player_462424,3,mpg_championship_match_2645215,Arsenal,,0,0,,0,0,0,,,blesse
@@ -2144,6 +2308,7 @@ william_saliba__arsenal,mpg_championship_player_462424,10,mpg_championship_match
 william_saliba__arsenal,mpg_championship_player_462424,11,mpg_championship_match_2645303,Arsenal,,0,0,,0,0,0,,,non_entre
 william_saliba__arsenal,mpg_championship_player_462424,12,mpg_championship_match_2645305,Arsenal,,0,0,,0,0,0,,,non_entre
 william_saliba__arsenal,mpg_championship_player_462424,13,mpg_championship_match_2645317,Arsenal,5.5,1,1,95,0,0,0,,,
+william_saliba__arsenal,mpg_championship_player_462424,14,mpg_championship_match_2645334,Arsenal,,0,0,,0,0,0,,,non_entre
 florian_wirtz__liverpool,mpg_championship_player_494595,1,mpg_championship_match_2645203,Liverpool,5.5,1,1,100,0,0,0,,,
 florian_wirtz__liverpool,mpg_championship_player_494595,2,mpg_championship_match_2645211,Liverpool,6,1,1,96,0,1,0,,,
 florian_wirtz__liverpool,mpg_championship_player_494595,3,mpg_championship_match_2645221,Liverpool,5.5,1,1,96,0,0,0,,,
@@ -2157,6 +2322,7 @@ florian_wirtz__liverpool,mpg_championship_player_494595,10,mpg_championship_matc
 florian_wirtz__liverpool,mpg_championship_player_494595,11,mpg_championship_match_2645301,Liverpool,9,1,1,93,1,1,0,,,
 florian_wirtz__liverpool,mpg_championship_player_494595,12,mpg_championship_match_2645308,Liverpool,7,1,1,89,0,1,0,,,
 florian_wirtz__liverpool,mpg_championship_player_494595,13,mpg_championship_match_2645321,Liverpool,7,1,1,99,1,0,0,,,
+florian_wirtz__liverpool,mpg_championship_player_494595,14,mpg_championship_match_2645328,Liverpool,3.5,1,1,83,0,0,0,,,
 kiernan_dewsbury_hall__everton,mpg_championship_player_215413,1,mpg_championship_match_2645197,Everton,7,1,1,98,1,0,0,,,
 kiernan_dewsbury_hall__everton,mpg_championship_player_215413,2,mpg_championship_match_2645205,Everton,6,1,1,95,0,0,0,,,
 kiernan_dewsbury_hall__everton,mpg_championship_player_215413,3,mpg_championship_match_2645218,Everton,6,1,1,97,0,0,0,,,
@@ -2170,6 +2336,7 @@ kiernan_dewsbury_hall__everton,mpg_championship_player_215413,10,mpg_championshi
 kiernan_dewsbury_hall__everton,mpg_championship_player_215413,11,mpg_championship_match_2645297,Everton,3.5,1,1,69,0,0,0,,,
 kiernan_dewsbury_hall__everton,mpg_championship_player_215413,12,mpg_championship_match_2645308,Everton,5.5,1,1,89,0,0,0,,,
 kiernan_dewsbury_hall__everton,mpg_championship_player_215413,13,mpg_championship_match_2645316,Everton,5.5,1,1,96,0,0,0,,,
+kiernan_dewsbury_hall__everton,mpg_championship_player_215413,14,mpg_championship_match_2645329,Everton,7.5,1,1,94,1,0,0,,,
 alex_scott__bournemouth,mpg_championship_player_503139,1,mpg_championship_match_2645202,Bournemouth,5,1,1,96,0,0,0,,,
 alex_scott__bournemouth,mpg_championship_player_503139,2,mpg_championship_match_2645205,Bournemouth,7,1,1,95,1,0,0,,,
 alex_scott__bournemouth,mpg_championship_player_503139,3,mpg_championship_match_2645223,Bournemouth,6,1,1,97,0,0,0,,,
@@ -2183,6 +2350,7 @@ alex_scott__bournemouth,mpg_championship_player_503139,10,mpg_championship_match
 alex_scott__bournemouth,mpg_championship_player_503139,11,mpg_championship_match_2645295,Bournemouth,5,1,0,26,0,0,0,,,
 alex_scott__bournemouth,mpg_championship_player_503139,12,mpg_championship_match_2645309,Bournemouth,7,1,0,37,0,1,0,,,
 alex_scott__bournemouth,mpg_championship_player_503139,13,mpg_championship_match_2645315,Bournemouth,6,1,1,68,0,0,0,,,
+alex_scott__bournemouth,mpg_championship_player_503139,14,mpg_championship_match_2645325,Bournemouth,5,1,1,63,0,0,0,,,
 bruno_guimaraes__arsenal,mpg_championship_player_208706,1,mpg_championship_match_2645195,Arsenal,,0,0,,0,0,0,,,non_entre
 bruno_guimaraes__arsenal,mpg_championship_player_208706,2,mpg_championship_match_2645206,Arsenal,4.5,1,0,29,0,0,0,,,
 bruno_guimaraes__arsenal,mpg_championship_player_208706,3,mpg_championship_match_2645215,Arsenal,,0,0,,0,0,0,,,non_entre
@@ -2196,6 +2364,7 @@ bruno_guimaraes__arsenal,mpg_championship_player_208706,10,mpg_championship_matc
 bruno_guimaraes__arsenal,mpg_championship_player_208706,11,mpg_championship_match_2645303,Arsenal,4,1,1,70,0,0,0,,,
 bruno_guimaraes__arsenal,mpg_championship_player_208706,12,mpg_championship_match_2645305,Arsenal,5.5,1,1,98,0,0,0,,,
 bruno_guimaraes__arsenal,mpg_championship_player_208706,13,mpg_championship_match_2645317,Arsenal,5.5,1,1,61,0,0,0,,,
+bruno_guimaraes__arsenal,mpg_championship_player_208706,14,mpg_championship_match_2645334,Arsenal,4.5,1,1,81,0,0,0,,,
 johan_manzambi__aston_villa,mpg_championship_player_614071,1,mpg_championship_match_2645201,Aston Villa,,0,0,,0,0,0,,,non_entre
 johan_manzambi__aston_villa,mpg_championship_player_614071,2,mpg_championship_match_2645206,Aston Villa,,0,0,,0,0,0,,,blesse
 johan_manzambi__aston_villa,mpg_championship_player_614071,3,mpg_championship_match_2645220,Aston Villa,,0,0,,0,0,0,,,blesse
@@ -2209,6 +2378,7 @@ johan_manzambi__aston_villa,mpg_championship_player_614071,10,mpg_championship_m
 johan_manzambi__aston_villa,mpg_championship_player_614071,11,mpg_championship_match_2645296,Aston Villa,5,1,1,60,0,0,0,,,
 johan_manzambi__aston_villa,mpg_championship_player_614071,12,mpg_championship_match_2645310,Aston Villa,7.5,1,1,94,0,1,0,,,
 johan_manzambi__aston_villa,mpg_championship_player_614071,13,mpg_championship_match_2645316,Aston Villa,5.5,1,1,85,0,0,0,,,
+johan_manzambi__aston_villa,mpg_championship_player_614071,14,mpg_championship_match_2645326,Aston Villa,5,1,1,45,0,0,0,,,
 jack_hinshelwood__brighton,mpg_championship_player_532529,1,mpg_championship_match_2645201,Brighton,8,1,1,95,2,0,0,,,
 jack_hinshelwood__brighton,mpg_championship_player_532529,2,mpg_championship_match_2645207,Brighton,,0,0,,0,0,0,,,blesse
 jack_hinshelwood__brighton,mpg_championship_player_532529,3,mpg_championship_match_2645217,Brighton,,0,0,,0,0,0,,,blesse
@@ -2222,6 +2392,7 @@ jack_hinshelwood__brighton,mpg_championship_player_532529,10,mpg_championship_ma
 jack_hinshelwood__brighton,mpg_championship_player_532529,11,mpg_championship_match_2645300,Brighton,4.5,1,0,29,0,0,0,,,
 jack_hinshelwood__brighton,mpg_championship_player_532529,12,mpg_championship_match_2645306,Brighton,,0,0,,0,0,0,,,non_entre
 jack_hinshelwood__brighton,mpg_championship_player_532529,13,mpg_championship_match_2645315,Brighton,5.5,1,1,80,0,0,0,,,
+jack_hinshelwood__brighton,mpg_championship_player_532529,14,mpg_championship_match_2645333,Brighton,5,1,0,15,0,0,0,,,
 william_osula__newcastle,mpg_championship_player_538207,1,mpg_championship_match_2645203,Newcastle,6,1,1,100,0,1,0,,,
 william_osula__newcastle,mpg_championship_player_538207,2,mpg_championship_match_2645214,Newcastle,,0,0,,0,0,0,,,blesse
 william_osula__newcastle,mpg_championship_player_538207,3,mpg_championship_match_2645223,Newcastle,,0,0,,0,0,0,,,non_entre
@@ -2235,6 +2406,7 @@ william_osula__newcastle,mpg_championship_player_538207,10,mpg_championship_matc
 william_osula__newcastle,mpg_championship_player_538207,11,mpg_championship_match_2645303,Newcastle,5,1,1,100,0,1,0,,,
 william_osula__newcastle,mpg_championship_player_538207,12,mpg_championship_match_2645306,Newcastle,4,1,1,67,0,0,0,,,
 william_osula__newcastle,mpg_championship_player_538207,13,mpg_championship_match_2645323,Newcastle,4.5,1,1,66,0,0,0,,,
+william_osula__newcastle,mpg_championship_player_538207,14,mpg_championship_match_2645332,Newcastle,4.5,1,1,80,0,0,0,,,
 jean_philippe_mateta__crystal_palace,mpg_championship_player_231747,1,mpg_championship_match_2645197,Crystal Palace,4,1,1,98,0,0,0,,,
 jean_philippe_mateta__crystal_palace,mpg_championship_player_231747,2,mpg_championship_match_2645209,Crystal Palace,,0,0,,0,0,0,,,non_convoque
 jean_philippe_mateta__crystal_palace,mpg_championship_player_231747,3,mpg_championship_match_2645219,Crystal Palace,,0,0,,0,0,0,,,blesse
@@ -2248,6 +2420,7 @@ jean_philippe_mateta__crystal_palace,mpg_championship_player_231747,10,mpg_champ
 jean_philippe_mateta__crystal_palace,mpg_championship_player_231747,11,mpg_championship_match_2645299,Crystal Palace,,0,0,,0,0,0,,,suspendu
 jean_philippe_mateta__crystal_palace,mpg_championship_player_231747,12,mpg_championship_match_2645307,Crystal Palace,,0,0,,0,0,0,,,suspendu
 jean_philippe_mateta__crystal_palace,mpg_championship_player_231747,13,mpg_championship_match_2645318,Crystal Palace,6,1,1,69,1,0,0,,,
+jean_philippe_mateta__crystal_palace,mpg_championship_player_231747,14,mpg_championship_match_2645326,Crystal Palace,7.5,1,1,78,2,0,0,,,
 arnaud_kalimuendo__nottingham_forest,mpg_championship_player_465680,1,mpg_championship_match_2645200,Nottingham Forest,4.5,1,0,1,0,0,0,,,
 arnaud_kalimuendo__nottingham_forest,mpg_championship_player_465680,2,mpg_championship_match_2645211,Nottingham Forest,,0,0,,0,0,0,,,non_convoque
 arnaud_kalimuendo__nottingham_forest,mpg_championship_player_465680,3,mpg_championship_match_2645224,Nottingham Forest,,0,0,,0,0,0,,,non_convoque
@@ -2261,6 +2434,7 @@ arnaud_kalimuendo__nottingham_forest,mpg_championship_player_465680,10,mpg_champ
 arnaud_kalimuendo__nottingham_forest,mpg_championship_player_465680,11,mpg_championship_match_2645295,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 arnaud_kalimuendo__nottingham_forest,mpg_championship_player_465680,12,mpg_championship_match_2645313,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 arnaud_kalimuendo__nottingham_forest,mpg_championship_player_465680,13,mpg_championship_match_2645320,Nottingham Forest,4,1,0,23,0,0,0,,,
+arnaud_kalimuendo__nottingham_forest,mpg_championship_player_465680,14,mpg_championship_match_2645333,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 bradley_barcola__liverpool,mpg_championship_player_482616,1,,,,0,,,,,,,,pas_encore_au_club
 bradley_barcola__liverpool,mpg_championship_player_482616,2,,,,0,,,,,,,,pas_encore_au_club
 bradley_barcola__liverpool,mpg_championship_player_482616,3,mpg_championship_match_2645221,Liverpool,4.5,1,0,32,0,0,0,,,
@@ -2274,6 +2448,7 @@ bradley_barcola__liverpool,mpg_championship_player_482616,10,mpg_championship_ma
 bradley_barcola__liverpool,mpg_championship_player_482616,11,mpg_championship_match_2645301,Liverpool,6,1,1,72,0,1,0,,,
 bradley_barcola__liverpool,mpg_championship_player_482616,12,mpg_championship_match_2645308,Liverpool,5,1,1,74,0,0,0,,,
 bradley_barcola__liverpool,mpg_championship_player_482616,13,mpg_championship_match_2645321,Liverpool,6,1,0,36,1,0,0,,,
+bradley_barcola__liverpool,mpg_championship_player_482616,14,mpg_championship_match_2645328,Liverpool,4,1,1,96,0,0,0,,,
 walter_benitez__crystal_palace,mpg_championship_player_121709,1,mpg_championship_match_2645197,Crystal Palace,,0,0,,0,0,0,,,non_entre
 walter_benitez__crystal_palace,mpg_championship_player_121709,2,mpg_championship_match_2645209,Crystal Palace,,0,0,,0,0,0,,,non_entre
 walter_benitez__crystal_palace,mpg_championship_player_121709,3,mpg_championship_match_2645219,Crystal Palace,,0,0,,0,0,0,,,non_entre
@@ -2287,6 +2462,7 @@ walter_benitez__crystal_palace,mpg_championship_player_121709,10,mpg_championshi
 walter_benitez__crystal_palace,mpg_championship_player_121709,11,mpg_championship_match_2645299,Crystal Palace,,0,0,,0,0,0,,,non_entre
 walter_benitez__crystal_palace,mpg_championship_player_121709,12,mpg_championship_match_2645307,Crystal Palace,,0,0,,0,0,0,,,non_entre
 walter_benitez__crystal_palace,mpg_championship_player_121709,13,mpg_championship_match_2645318,Crystal Palace,,0,0,,0,0,0,,,non_entre
+walter_benitez__crystal_palace,mpg_championship_player_121709,14,mpg_championship_match_2645326,Crystal Palace,,0,0,,0,0,0,,,non_entre
 konstantinos_tzolakis__hull_city,mpg_championship_player_473284,1,mpg_championship_match_2645198,Hull City,8,1,1,97,0,0,0,,,
 konstantinos_tzolakis__hull_city,mpg_championship_player_473284,2,mpg_championship_match_2645208,Hull City,7,1,1,96,0,0,0,,,
 konstantinos_tzolakis__hull_city,mpg_championship_player_473284,3,mpg_championship_match_2645220,Hull City,6,1,1,94,0,0,0,,,
@@ -2300,6 +2476,7 @@ konstantinos_tzolakis__hull_city,mpg_championship_player_473284,10,mpg_champions
 konstantinos_tzolakis__hull_city,mpg_championship_player_473284,11,mpg_championship_match_2645300,Hull City,8,1,1,96,0,0,0,,,
 konstantinos_tzolakis__hull_city,mpg_championship_player_473284,12,mpg_championship_match_2645307,Hull City,4,1,1,97,0,0,0,,,
 konstantinos_tzolakis__hull_city,mpg_championship_player_473284,13,mpg_championship_match_2645320,Hull City,5,1,1,96,0,0,0,,,
+konstantinos_tzolakis__hull_city,mpg_championship_player_473284,14,mpg_championship_match_2645325,Hull City,8.5,1,1,97,0,0,0,,,
 jeremy_jacquet__liverpool,mpg_championship_player_606702,1,mpg_championship_match_2645203,Liverpool,5,1,1,100,0,0,0,,,
 jeremy_jacquet__liverpool,mpg_championship_player_606702,2,mpg_championship_match_2645211,Liverpool,6,1,1,96,0,0,0,,,
 jeremy_jacquet__liverpool,mpg_championship_player_606702,3,mpg_championship_match_2645221,Liverpool,5.5,1,1,96,0,0,0,,,
@@ -2313,6 +2490,7 @@ jeremy_jacquet__liverpool,mpg_championship_player_606702,10,mpg_championship_mat
 jeremy_jacquet__liverpool,mpg_championship_player_606702,11,mpg_championship_match_2645301,Liverpool,5.5,1,1,93,0,0,0,,,
 jeremy_jacquet__liverpool,mpg_championship_player_606702,12,mpg_championship_match_2645308,Liverpool,5.5,1,1,94,0,0,0,,,
 jeremy_jacquet__liverpool,mpg_championship_player_606702,13,mpg_championship_match_2645321,Liverpool,6,1,1,99,0,0,0,,,
+jeremy_jacquet__liverpool,mpg_championship_player_606702,14,mpg_championship_match_2645328,Liverpool,3.5,1,1,96,0,0,0,,,
 neco_williams__nottingham_forest,mpg_championship_player_215136,1,mpg_championship_match_2645200,Nottingham Forest,5,1,1,94,0,0,0,,,
 neco_williams__nottingham_forest,mpg_championship_player_215136,2,mpg_championship_match_2645211,Nottingham Forest,5.5,1,1,96,0,0,0,,,
 neco_williams__nottingham_forest,mpg_championship_player_215136,3,mpg_championship_match_2645224,Nottingham Forest,5,1,1,96,0,0,0,,,
@@ -2326,6 +2504,7 @@ neco_williams__nottingham_forest,mpg_championship_player_215136,10,mpg_champions
 neco_williams__nottingham_forest,mpg_championship_player_215136,11,mpg_championship_match_2645295,Nottingham Forest,4.5,1,1,72,0,0,0,,,
 neco_williams__nottingham_forest,mpg_championship_player_215136,12,mpg_championship_match_2645313,Nottingham Forest,4.5,1,1,96,0,0,0,,,
 neco_williams__nottingham_forest,mpg_championship_player_215136,13,mpg_championship_match_2645320,Nottingham Forest,5,1,1,96,0,0,0,,,
+neco_williams__nottingham_forest,mpg_championship_player_215136,14,mpg_championship_match_2645333,Nottingham Forest,5.5,1,1,69,0,0,0,,,
 michael_kayode__brentford,mpg_championship_player_607464,1,mpg_championship_match_2645196,Brentford,7.5,1,1,95,1,0,0,,,
 michael_kayode__brentford,mpg_championship_player_607464,2,mpg_championship_match_2645210,Brentford,5,1,1,94,0,0,0,,,
 michael_kayode__brentford,mpg_championship_player_607464,3,mpg_championship_match_2645216,Brentford,5,1,1,97,0,0,0,,,
@@ -2339,6 +2518,7 @@ michael_kayode__brentford,mpg_championship_player_607464,10,mpg_championship_mat
 michael_kayode__brentford,mpg_championship_player_607464,11,mpg_championship_match_2645297,Brentford,5,1,1,95,0,0,0,,,
 michael_kayode__brentford,mpg_championship_player_607464,12,mpg_championship_match_2645312,Brentford,7,1,1,95,0,1,0,,,
 michael_kayode__brentford,mpg_championship_player_607464,13,mpg_championship_match_2645317,Brentford,5,1,1,88,0,0,0,,,
+michael_kayode__brentford,mpg_championship_player_607464,14,mpg_championship_match_2645327,Brentford,5,1,1,97,0,0,0,,,
 ben_white__arsenal,mpg_championship_player_198869,1,mpg_championship_match_2645195,Arsenal,7,1,1,95,0,1,0,,,
 ben_white__arsenal,mpg_championship_player_198869,2,mpg_championship_match_2645206,Arsenal,5.5,1,1,100,0,0,0,,,
 ben_white__arsenal,mpg_championship_player_198869,3,mpg_championship_match_2645215,Arsenal,5,1,1,95,0,0,0,,,
@@ -2352,6 +2532,7 @@ ben_white__arsenal,mpg_championship_player_198869,10,mpg_championship_match_2645
 ben_white__arsenal,mpg_championship_player_198869,11,mpg_championship_match_2645303,Arsenal,,0,0,,0,0,0,,,non_entre
 ben_white__arsenal,mpg_championship_player_198869,12,mpg_championship_match_2645305,Arsenal,,0,0,,0,0,0,,,non_entre
 ben_white__arsenal,mpg_championship_player_198869,13,mpg_championship_match_2645317,Arsenal,5.5,1,1,61,0,0,0,,,
+ben_white__arsenal,mpg_championship_player_198869,14,mpg_championship_match_2645334,Arsenal,,0,0,,0,0,0,,,non_entre
 ruben_dias__man_city,mpg_championship_player_171314,1,mpg_championship_match_2645202,Man. City,5.5,1,1,96,0,0,0,,,
 ruben_dias__man_city,mpg_championship_player_171314,2,mpg_championship_match_2645209,Man. City,6.5,1,1,96,0,0,0,,,
 ruben_dias__man_city,mpg_championship_player_171314,3,mpg_championship_match_2645222,Man. City,5.5,1,1,96,0,0,0,,,
@@ -2365,6 +2546,7 @@ ruben_dias__man_city,mpg_championship_player_171314,10,mpg_championship_match_26
 ruben_dias__man_city,mpg_championship_player_171314,11,mpg_championship_match_2645302,Man. City,4.5,1,1,94,0,0,0,,,
 ruben_dias__man_city,mpg_championship_player_171314,12,mpg_championship_match_2645305,Man. City,,0,0,,0,0,0,,,non_entre
 ruben_dias__man_city,mpg_championship_player_171314,13,mpg_championship_match_2645322,Man. City,,0,0,,0,0,0,,,non_entre
+ruben_dias__man_city,mpg_championship_player_171314,14,mpg_championship_match_2645327,Man. City,6,1,1,97,0,0,0,,,
 piero_hincapie__arsenal,mpg_championship_player_448104,1,mpg_championship_match_2645195,Arsenal,5,1,0,14,0,0,0,,,
 piero_hincapie__arsenal,mpg_championship_player_448104,2,mpg_championship_match_2645206,Arsenal,,0,0,,0,0,0,,,non_entre
 piero_hincapie__arsenal,mpg_championship_player_448104,3,mpg_championship_match_2645215,Arsenal,5,1,0,28,0,0,0,,,
@@ -2378,6 +2560,7 @@ piero_hincapie__arsenal,mpg_championship_player_448104,10,mpg_championship_match
 piero_hincapie__arsenal,mpg_championship_player_448104,11,mpg_championship_match_2645303,Arsenal,,0,0,,0,0,0,,,non_entre
 piero_hincapie__arsenal,mpg_championship_player_448104,12,mpg_championship_match_2645305,Arsenal,5,1,0,53,0,0,0,,,
 piero_hincapie__arsenal,mpg_championship_player_448104,13,mpg_championship_match_2645317,Arsenal,4.5,1,1,95,0,0,0,,,
+piero_hincapie__arsenal,mpg_championship_player_448104,14,mpg_championship_match_2645334,Arsenal,5,1,0,33,0,0,0,,,
 ola_aina__nottingham_forest,mpg_championship_player_159506,1,mpg_championship_match_2645200,Nottingham Forest,5,1,1,94,0,0,0,,,
 ola_aina__nottingham_forest,mpg_championship_player_159506,2,mpg_championship_match_2645211,Nottingham Forest,4,1,1,96,0,0,0,,,
 ola_aina__nottingham_forest,mpg_championship_player_159506,3,mpg_championship_match_2645224,Nottingham Forest,4.5,1,1,96,0,0,0,,,
@@ -2391,6 +2574,7 @@ ola_aina__nottingham_forest,mpg_championship_player_159506,10,mpg_championship_m
 ola_aina__nottingham_forest,mpg_championship_player_159506,11,mpg_championship_match_2645295,Nottingham Forest,5,1,0,13,0,0,0,,,
 ola_aina__nottingham_forest,mpg_championship_player_159506,12,mpg_championship_match_2645313,Nottingham Forest,,0,0,,0,0,0,,,non_convoque
 ola_aina__nottingham_forest,mpg_championship_player_159506,13,mpg_championship_match_2645320,Nottingham Forest,,0,0,,0,0,0,,,non_entre
+ola_aina__nottingham_forest,mpg_championship_player_159506,14,mpg_championship_match_2645333,Nottingham Forest,,0,0,,0,0,0,,,non_entre
 rayan_cherki__man_city,mpg_championship_player_466052,1,mpg_championship_match_2645202,Man. City,7,1,0,33,0,2,0,,,
 rayan_cherki__man_city,mpg_championship_player_466052,2,mpg_championship_match_2645209,Man. City,8,1,1,96,2,0,0,,,
 rayan_cherki__man_city,mpg_championship_player_466052,3,mpg_championship_match_2645222,Man. City,6.5,1,1,66,0,0,0,,,
@@ -2404,6 +2588,7 @@ rayan_cherki__man_city,mpg_championship_player_466052,10,mpg_championship_match_
 rayan_cherki__man_city,mpg_championship_player_466052,11,mpg_championship_match_2645302,Man. City,5,1,0,24,0,0,0,,,
 rayan_cherki__man_city,mpg_championship_player_466052,12,mpg_championship_match_2645305,Man. City,,0,0,,0,0,0,,,non_convoque
 rayan_cherki__man_city,mpg_championship_player_466052,13,mpg_championship_match_2645322,Man. City,,0,0,,0,0,0,,,non_entre
+rayan_cherki__man_city,mpg_championship_player_466052,14,mpg_championship_match_2645327,Man. City,5,1,0,20,0,0,0,,,
 bukayo_saka__arsenal,mpg_championship_player_223340,1,mpg_championship_match_2645195,Arsenal,7.5,1,1,95,1,0,0,,,
 bukayo_saka__arsenal,mpg_championship_player_223340,2,mpg_championship_match_2645206,Arsenal,7,1,1,100,1,0,0,,,
 bukayo_saka__arsenal,mpg_championship_player_223340,3,mpg_championship_match_2645215,Arsenal,5.5,1,1,95,0,0,0,,,
@@ -2417,6 +2602,7 @@ bukayo_saka__arsenal,mpg_championship_player_223340,10,mpg_championship_match_26
 bukayo_saka__arsenal,mpg_championship_player_223340,11,mpg_championship_match_2645303,Arsenal,,0,0,,0,0,0,,,blesse
 bukayo_saka__arsenal,mpg_championship_player_223340,12,mpg_championship_match_2645305,Arsenal,,0,0,,0,0,0,,,blesse
 bukayo_saka__arsenal,mpg_championship_player_223340,13,mpg_championship_match_2645317,Arsenal,,0,0,,0,0,0,,,blesse
+bukayo_saka__arsenal,mpg_championship_player_223340,14,mpg_championship_match_2645334,Arsenal,,0,0,,0,0,0,,,blesse
 elliot_anderson__man_city,mpg_championship_player_215379,1,mpg_championship_match_2645202,Man. City,4.5,1,1,96,0,0,0,,,
 elliot_anderson__man_city,mpg_championship_player_215379,2,mpg_championship_match_2645209,Man. City,6.5,1,1,96,0,0,0,,,
 elliot_anderson__man_city,mpg_championship_player_215379,3,mpg_championship_match_2645222,Man. City,6,1,1,96,0,0,0,,,
@@ -2430,6 +2616,7 @@ elliot_anderson__man_city,mpg_championship_player_215379,10,mpg_championship_mat
 elliot_anderson__man_city,mpg_championship_player_215379,11,mpg_championship_match_2645302,Man. City,6,1,1,94,1,0,0,,,
 elliot_anderson__man_city,mpg_championship_player_215379,12,mpg_championship_match_2645305,Man. City,5,1,1,98,0,0,0,,,
 elliot_anderson__man_city,mpg_championship_player_215379,13,mpg_championship_match_2645322,Man. City,5,1,1,75,0,0,0,,,
+elliot_anderson__man_city,mpg_championship_player_215379,14,mpg_championship_match_2645327,Man. City,6,1,1,97,0,0,0,,,
 diego_gomez__brighton,mpg_championship_player_514254,1,mpg_championship_match_2645201,Brighton,7,1,1,95,0,1,0,,,
 diego_gomez__brighton,mpg_championship_player_514254,2,mpg_championship_match_2645207,Brighton,5,1,1,96,0,0,0,,,
 diego_gomez__brighton,mpg_championship_player_514254,3,mpg_championship_match_2645217,Brighton,5.5,1,1,95,0,0,0,,,
@@ -2443,6 +2630,7 @@ diego_gomez__brighton,mpg_championship_player_514254,10,mpg_championship_match_2
 diego_gomez__brighton,mpg_championship_player_514254,11,mpg_championship_match_2645300,Brighton,5.5,1,1,80,0,0,0,,,
 diego_gomez__brighton,mpg_championship_player_514254,12,mpg_championship_match_2645306,Brighton,5.5,1,1,67,0,0,0,,,
 diego_gomez__brighton,mpg_championship_player_514254,13,mpg_championship_match_2645315,Brighton,5.5,1,1,79,0,0,0,,,
+diego_gomez__brighton,mpg_championship_player_514254,14,mpg_championship_match_2645333,Brighton,5.5,1,1,79,0,0,0,,,
 mohamed_belloumi__hull_city,mpg_championship_player_540324,1,mpg_championship_match_2645198,Hull City,6,1,1,97,0,0,0,,,
 mohamed_belloumi__hull_city,mpg_championship_player_540324,2,mpg_championship_match_2645208,Hull City,6.5,1,1,96,0,1,0,,,
 mohamed_belloumi__hull_city,mpg_championship_player_540324,3,mpg_championship_match_2645220,Hull City,6,1,1,94,0,0,0,,,
@@ -2456,6 +2644,7 @@ mohamed_belloumi__hull_city,mpg_championship_player_540324,10,mpg_championship_m
 mohamed_belloumi__hull_city,mpg_championship_player_540324,11,mpg_championship_match_2645300,Hull City,7,1,1,96,0,1,0,,,
 mohamed_belloumi__hull_city,mpg_championship_player_540324,12,mpg_championship_match_2645307,Hull City,5,1,1,84,0,0,0,,,
 mohamed_belloumi__hull_city,mpg_championship_player_540324,13,mpg_championship_match_2645320,Hull City,5,1,1,76,0,0,0,,,
+mohamed_belloumi__hull_city,mpg_championship_player_540324,14,mpg_championship_match_2645325,Hull City,6.5,1,0,33,1,0,0,,,
 vitaly_janelt__brentford,mpg_championship_player_204580,1,mpg_championship_match_2645196,Brentford,7.5,1,1,95,1,0,0,,,
 vitaly_janelt__brentford,mpg_championship_player_204580,2,mpg_championship_match_2645210,Brentford,5,1,1,94,0,0,0,,,
 vitaly_janelt__brentford,mpg_championship_player_204580,3,mpg_championship_match_2645216,Brentford,6,1,1,97,1,0,0,,,
@@ -2469,6 +2658,7 @@ vitaly_janelt__brentford,mpg_championship_player_204580,10,mpg_championship_matc
 vitaly_janelt__brentford,mpg_championship_player_204580,11,mpg_championship_match_2645297,Brentford,8,1,1,82,1,0,0,,,
 vitaly_janelt__brentford,mpg_championship_player_204580,12,mpg_championship_match_2645312,Brentford,7,1,1,95,0,0,0,,,
 vitaly_janelt__brentford,mpg_championship_player_204580,13,mpg_championship_match_2645317,Brentford,5,1,1,95,0,0,0,,,
+vitaly_janelt__brentford,mpg_championship_player_204580,14,mpg_championship_match_2645327,Brentford,5.5,1,1,80,0,0,0,,,
 oliver_mcburnie__hull_city,mpg_championship_player_169432,1,mpg_championship_match_2645198,Hull City,6.5,1,1,97,0,0,0,,,
 oliver_mcburnie__hull_city,mpg_championship_player_169432,2,mpg_championship_match_2645208,Hull City,4.5,1,1,96,0,0,0,,,
 oliver_mcburnie__hull_city,mpg_championship_player_169432,3,mpg_championship_match_2645220,Hull City,4.5,1,1,94,0,0,0,,,
@@ -2482,6 +2672,7 @@ oliver_mcburnie__hull_city,mpg_championship_player_169432,10,mpg_championship_ma
 oliver_mcburnie__hull_city,mpg_championship_player_169432,11,mpg_championship_match_2645300,Hull City,8,1,1,96,2,0,0,,,
 oliver_mcburnie__hull_city,mpg_championship_player_169432,12,mpg_championship_match_2645307,Hull City,7,1,1,84,1,1,0,,,
 oliver_mcburnie__hull_city,mpg_championship_player_169432,13,mpg_championship_match_2645320,Hull City,5.5,1,1,96,1,0,0,,,
+oliver_mcburnie__hull_city,mpg_championship_player_169432,14,mpg_championship_match_2645325,Hull City,,0,0,,0,0,0,,,suspendu
 cody_gakpo__liverpool,mpg_championship_player_243298,1,mpg_championship_match_2645203,Liverpool,7,1,1,100,1,0,0,,,
 cody_gakpo__liverpool,mpg_championship_player_243298,2,mpg_championship_match_2645211,Liverpool,5.5,1,1,96,0,1,0,,,
 cody_gakpo__liverpool,mpg_championship_player_243298,3,mpg_championship_match_2645221,Liverpool,7.5,1,1,96,0,2,0,,,
@@ -2495,6 +2686,7 @@ cody_gakpo__liverpool,mpg_championship_player_243298,10,mpg_championship_match_2
 cody_gakpo__liverpool,mpg_championship_player_243298,11,mpg_championship_match_2645301,Liverpool,,0,0,,0,0,0,,,non_convoque
 cody_gakpo__liverpool,mpg_championship_player_243298,12,mpg_championship_match_2645308,Liverpool,,0,0,,0,0,0,,,blesse
 cody_gakpo__liverpool,mpg_championship_player_243298,13,mpg_championship_match_2645321,Liverpool,,0,0,,0,0,0,,,blesse
+cody_gakpo__liverpool,mpg_championship_player_243298,14,mpg_championship_match_2645328,Liverpool,,0,0,,0,0,0,,,non_convoque
 thierno_barry__everton,mpg_championship_player_586309,1,mpg_championship_match_2645197,Everton,7,1,1,98,1,0,0,,,
 thierno_barry__everton,mpg_championship_player_586309,2,mpg_championship_match_2645205,Everton,4.5,1,1,95,0,0,0,,,
 thierno_barry__everton,mpg_championship_player_586309,3,mpg_championship_match_2645218,Everton,4.5,1,1,97,0,0,0,,,
@@ -2508,6 +2700,7 @@ thierno_barry__everton,mpg_championship_player_586309,10,mpg_championship_match_
 thierno_barry__everton,mpg_championship_player_586309,11,mpg_championship_match_2645297,Everton,3.5,1,1,69,0,0,0,,,
 thierno_barry__everton,mpg_championship_player_586309,12,mpg_championship_match_2645308,Everton,4,1,1,93,0,0,0,,,
 thierno_barry__everton,mpg_championship_player_586309,13,mpg_championship_match_2645316,Everton,5,1,1,82,0,1,0,,,
+thierno_barry__everton,mpg_championship_player_586309,14,mpg_championship_match_2645329,Everton,6,1,1,94,1,0,0,,,
 eddie_nketiah__crystal_palace,mpg_championship_player_205533,1,mpg_championship_match_2645197,Crystal Palace,5,1,1,98,0,0,0,,,
 eddie_nketiah__crystal_palace,mpg_championship_player_205533,2,mpg_championship_match_2645209,Crystal Palace,3.5,1,1,96,0,0,0,,,
 eddie_nketiah__crystal_palace,mpg_championship_player_205533,3,mpg_championship_match_2645219,Crystal Palace,5.5,1,1,95,0,1,0,,,
@@ -2521,6 +2714,7 @@ eddie_nketiah__crystal_palace,mpg_championship_player_205533,10,mpg_championship
 eddie_nketiah__crystal_palace,mpg_championship_player_205533,11,mpg_championship_match_2645299,Crystal Palace,4.5,1,0,16,0,0,0,,,
 eddie_nketiah__crystal_palace,mpg_championship_player_205533,12,mpg_championship_match_2645307,Crystal Palace,4,1,0,25,0,0,0,,,
 eddie_nketiah__crystal_palace,mpg_championship_player_205533,13,mpg_championship_match_2645318,Crystal Palace,,0,0,,0,0,0,,,non_entre
+eddie_nketiah__crystal_palace,mpg_championship_player_205533,14,mpg_championship_match_2645326,Crystal Palace,,0,0,,0,0,0,,,non_entre
 mathys_tel__tottenham,mpg_championship_player_511499,1,mpg_championship_match_2645196,Tottenham,4.5,1,1,95,0,0,0,,,
 mathys_tel__tottenham,mpg_championship_player_511499,2,mpg_championship_match_2645214,Tottenham,4,1,1,95,0,0,0,,,
 mathys_tel__tottenham,mpg_championship_player_511499,3,mpg_championship_match_2645224,Tottenham,5,1,1,96,0,0,0,,,
@@ -2534,6 +2728,7 @@ mathys_tel__tottenham,mpg_championship_player_511499,10,mpg_championship_match_2
 mathys_tel__tottenham,mpg_championship_player_511499,11,mpg_championship_match_2645304,Tottenham,,0,0,,0,0,0,,,blesse
 mathys_tel__tottenham,mpg_championship_player_511499,12,mpg_championship_match_2645314,Tottenham,,0,0,,0,0,0,,,blesse
 mathys_tel__tottenham,mpg_championship_player_511499,13,mpg_championship_match_2645324,Tottenham,,0,0,,0,0,0,,,blesse
+mathys_tel__tottenham,mpg_championship_player_511499,14,mpg_championship_match_2645334,Tottenham,,0,0,,0,0,0,,,non_convoque
 ellis_simms__coventry_city,mpg_championship_player_218997,1,mpg_championship_match_2645195,Coventry City,3.5,1,1,95,0,0,0,,,
 ellis_simms__coventry_city,mpg_championship_player_218997,2,mpg_championship_match_2645208,Coventry City,,0,0,,0,0,0,,,non_entre
 ellis_simms__coventry_city,mpg_championship_player_218997,3,mpg_championship_match_2645222,Coventry City,4.5,1,0,25,0,0,0,,,
@@ -2547,3 +2742,4 @@ ellis_simms__coventry_city,mpg_championship_player_218997,10,mpg_championship_ma
 ellis_simms__coventry_city,mpg_championship_player_218997,11,mpg_championship_match_2645299,Coventry City,,0,0,,0,0,0,,,non_entre
 ellis_simms__coventry_city,mpg_championship_player_218997,12,mpg_championship_match_2645311,Coventry City,4.5,1,0,30,0,0,0,,,
 ellis_simms__coventry_city,mpg_championship_player_218997,13,mpg_championship_match_2645319,Coventry City,,0,0,,0,0,0,,,non_entre
+ellis_simms__coventry_city,mpg_championship_player_218997,14,mpg_championship_match_2645331,Coventry City,,0,0,,0,0,0,,,non_entre

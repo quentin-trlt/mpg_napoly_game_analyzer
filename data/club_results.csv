@@ -129,16 +129,16 @@ mpg_championship_match_2645316,13,2026-12-02T20:15:00.000Z,Aston Villa,Everton,A
 mpg_championship_match_2645317,13,2026-12-02T20:15:00.000Z,Brentford,Arsenal,BRE,ARS,1,1,joue
 mpg_championship_match_2645323,13,2026-12-02T20:15:00.000Z,Newcastle,Man. United,NEW,MUN,2,1,joue
 mpg_championship_match_2645324,13,2026-12-03T20:00:00.000Z,Tottenham,Fulham,TOT,FUL,1,1,joue
-mpg_championship_match_2645328,14,2026-12-05T12:30:00.000Z,Chelsea,Liverpool,CHE,LIV,,,a_venir
-mpg_championship_match_2645325,14,2026-12-05T15:00:00.000Z,Bournemouth,Hull City,BOU,HUL,,,a_venir
-mpg_championship_match_2645326,14,2026-12-05T15:00:00.000Z,Aston Villa,Crystal Palace,AVL,CRY,,,a_venir
-mpg_championship_match_2645330,14,2026-12-05T15:00:00.000Z,Leeds,Ipswich Town,LEE,IPS,,,a_venir
-mpg_championship_match_2645331,14,2026-12-05T15:00:00.000Z,Man. United,Coventry City,MUN,COV,,,a_venir
-mpg_championship_match_2645333,14,2026-12-05T17:30:00.000Z,Nottingham Forest,Brighton,NFO,BHA,,,a_venir
-mpg_championship_match_2645327,14,2026-12-05T20:00:00.000Z,Brentford,Man. City,BRE,MCI,,,a_venir
-mpg_championship_match_2645329,14,2026-12-06T14:00:00.000Z,Everton,Fulham,EVE,FUL,,,a_venir
-mpg_championship_match_2645332,14,2026-12-06T14:00:00.000Z,Newcastle,Sunderland,NEW,SUN,,,a_venir
-mpg_championship_match_2645334,14,2026-12-06T16:30:00.000Z,Tottenham,Arsenal,TOT,ARS,,,a_venir
+mpg_championship_match_2645328,14,2026-12-05T12:30:00.000Z,Chelsea,Liverpool,CHE,LIV,3,0,joue
+mpg_championship_match_2645325,14,2026-12-05T15:00:00.000Z,Bournemouth,Hull City,BOU,HUL,0,2,joue
+mpg_championship_match_2645326,14,2026-12-05T15:00:00.000Z,Aston Villa,Crystal Palace,AVL,CRY,3,3,joue
+mpg_championship_match_2645330,14,2026-12-05T15:00:00.000Z,Leeds,Ipswich Town,LEE,IPS,2,1,joue
+mpg_championship_match_2645331,14,2026-12-05T16:35:00.000Z,Man. United,Coventry City,MUN,COV,3,1,joue
+mpg_championship_match_2645333,14,2026-12-05T17:30:00.000Z,Nottingham Forest,Brighton,NFO,BHA,0,0,joue
+mpg_championship_match_2645327,14,2026-12-05T20:00:00.000Z,Brentford,Man. City,BRE,MCI,1,1,joue
+mpg_championship_match_2645329,14,2026-12-06T14:00:00.000Z,Everton,Fulham,EVE,FUL,2,2,joue
+mpg_championship_match_2645332,14,2026-12-06T14:00:00.000Z,Newcastle,Sunderland,NEW,SUN,0,1,joue
+mpg_championship_match_2645334,14,2026-12-06T16:30:00.000Z,Tottenham,Arsenal,TOT,ARS,1,1,joue
 mpg_championship_match_2645339,15,2026-12-12T15:00:00.000Z,Fulham,Brentford,FUL,BRE,,,a_venir
 mpg_championship_match_2645341,15,2026-12-12T15:00:00.000Z,Ipswich Town,Newcastle,IPS,NEW,,,a_venir
 mpg_championship_match_2645342,15,2026-12-12T15:00:00.000Z,Liverpool,Leeds,LIV,LEE,,,a_venir

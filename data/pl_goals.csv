@@ -374,3 +374,32 @@ mpg_championship_match_2645323,13,2026-12-02T20:15:00.000Z,Newcastle,dom,but,30'
 mpg_championship_match_2645323,13,2026-12-02T20:15:00.000Z,Man. United,ext,but,88',mpg_championship_player_106760,Shaw,mpg_championship_player_446008,Mbeumo,luke_shaw__man_united,bryan_mbeumo__man_united
 mpg_championship_match_2645324,13,2026-12-03T20:00:00.000Z,Tottenham,dom,but,60',mpg_championship_player_570526,Bergvall,mpg_championship_player_438234,Omar Marmoush,,omar_marmoush__tottenham
 mpg_championship_match_2645324,13,2026-12-03T20:00:00.000Z,Fulham,ext,but,21',mpg_championship_player_244042,Rodrigo Muniz,mpg_championship_player_169528,Robinson,,antonee_robinson__fulham
+mpg_championship_match_2645328,14,2026-12-05T12:30:00.000Z,Chelsea,dom,but,87',mpg_championship_player_624773,Estêvão,mpg_championship_player_486672,Caicedo,,
+mpg_championship_match_2645328,14,2026-12-05T12:30:00.000Z,Chelsea,dom,but,82',mpg_championship_player_503037,Emegha,,,,
+mpg_championship_match_2645328,14,2026-12-05T12:30:00.000Z,Chelsea,dom,but,17',mpg_championship_player_486672,Caicedo,mpg_championship_player_247632,Pedro Neto,,pedro_neto__chelsea
+mpg_championship_match_2645325,14,2026-12-05T15:00:00.000Z,Bournemouth,dom,annule_var,87',mpg_championship_player_489888,Adli,,,,
+mpg_championship_match_2645325,14,2026-12-05T15:00:00.000Z,Bournemouth,dom,annule_var,81',mpg_championship_player_222683,Kluivert,,,justin_kluivert__bournemouth,
+mpg_championship_match_2645325,14,2026-12-05T15:00:00.000Z,Hull City,ext,but,67',mpg_championship_player_540324,Belloumi,,,mohamed_belloumi__hull_city,
+mpg_championship_match_2645325,14,2026-12-05T15:00:00.000Z,Hull City,ext,but,29',mpg_championship_player_469266,Gourna-Douath,,,,
+mpg_championship_match_2645326,14,2026-12-05T15:00:00.000Z,Aston Villa,dom,but,90' +5,mpg_championship_player_638987,Mbaye,,,ibrahim_mbaye__aston_villa,
+mpg_championship_match_2645326,14,2026-12-05T15:00:00.000Z,Aston Villa,dom,but,84',mpg_championship_player_690838,Madjo,mpg_championship_player_638987,Mbaye,brian_madjo__aston_villa,ibrahim_mbaye__aston_villa
+mpg_championship_match_2645326,14,2026-12-05T15:00:00.000Z,Aston Villa,dom,but,79',mpg_championship_player_653481,Alysson,,,,
+mpg_championship_match_2645326,14,2026-12-05T15:00:00.000Z,Crystal Palace,ext,but,42',mpg_championship_player_231747,Mateta,mpg_championship_player_488024,Pino,jean_philippe_mateta__crystal_palace,yeremy_pino__crystal_palace
+mpg_championship_match_2645326,14,2026-12-05T15:00:00.000Z,Crystal Palace,ext,but,35',mpg_championship_player_488024,Pino,mpg_championship_player_533646,Osorio,yeremy_pino__crystal_palace,
+mpg_championship_match_2645326,14,2026-12-05T15:00:00.000Z,Crystal Palace,ext,but,13',mpg_championship_player_231747,Mateta,mpg_championship_player_220362,Disasi,jean_philippe_mateta__crystal_palace,
+mpg_championship_match_2645330,14,2026-12-05T15:00:00.000Z,Leeds,dom,but,90' +1,mpg_championship_player_177815,Calvert-Lewin,mpg_championship_player_174594,Nmecha,dominic_calvert_lewin__leeds,
+mpg_championship_match_2645330,14,2026-12-05T15:00:00.000Z,Leeds,dom,but,4',mpg_championship_player_177815,Calvert-Lewin,mpg_championship_player_173774,Elvedi,dominic_calvert_lewin__leeds,
+mpg_championship_match_2645330,14,2026-12-05T15:00:00.000Z,Ipswich Town,ext,but,68',mpg_championship_player_216055,Florentino,mpg_championship_player_443261,Clarke,florentino__ipswich_town,
+mpg_championship_match_2645331,14,2026-12-05T16:35:00.000Z,Man. United,dom,but,30',mpg_championship_player_141746,Bruno Fernandes,mpg_championship_player_216051,Diogo Dalot,bruno_fernandes__man_united,
+mpg_championship_match_2645331,14,2026-12-05T16:35:00.000Z,Man. United,dom,but,10',mpg_championship_player_430871,Matheus Cunha,mpg_championship_player_141746,Bruno Fernandes,matheus_cunha__man_united,bruno_fernandes__man_united
+mpg_championship_match_2645331,14,2026-12-05T16:35:00.000Z,Man. United,dom,but,8',mpg_championship_player_430871,Matheus Cunha,mpg_championship_player_141746,Bruno Fernandes,matheus_cunha__man_united,bruno_fernandes__man_united
+mpg_championship_match_2645331,14,2026-12-05T16:35:00.000Z,Coventry City,ext,penalty,53',mpg_championship_player_480457,Rudoni,,,,
+mpg_championship_match_2645327,14,2026-12-05T20:00:00.000Z,Brentford,dom,but,88',mpg_championship_player_502500,Igor Thiago,,,igor_thiago__brentford,
+mpg_championship_match_2645327,14,2026-12-05T20:00:00.000Z,Man. City,ext,penalty,45',mpg_championship_player_223094,Haaland,,,erling_haaland__man_city,
+mpg_championship_match_2645329,14,2026-12-06T14:00:00.000Z,Everton,dom,but,68',mpg_championship_player_215413,Dewsbury-Hall,,,kiernan_dewsbury_hall__everton,
+mpg_championship_match_2645329,14,2026-12-06T14:00:00.000Z,Everton,dom,but,19',mpg_championship_player_586309,Barry,,,thierno_barry__everton,
+mpg_championship_match_2645329,14,2026-12-06T14:00:00.000Z,Fulham,ext,but,82',mpg_championship_player_167074,Tete,mpg_championship_player_463210,Charles,,
+mpg_championship_match_2645329,14,2026-12-06T14:00:00.000Z,Fulham,ext,but,22',mpg_championship_player_551050,Larsson,mpg_championship_player_244042,Rodrigo Muniz,,
+mpg_championship_match_2645332,14,2026-12-06T14:00:00.000Z,Sunderland,ext,penalty,45' +5,mpg_championship_player_487676,Hume,,,trai_hume__sunderland,
+mpg_championship_match_2645334,14,2026-12-06T16:30:00.000Z,Tottenham,dom,but,37',mpg_championship_player_460842,Kudus,mpg_championship_player_122798,Robertson,,andy_robertson__tottenham
+mpg_championship_match_2645334,14,2026-12-06T16:30:00.000Z,Arsenal,ext,but,74',mpg_championship_player_226597,Gabriel Magalhães,mpg_championship_player_204480,Rice,gabriel_magalhaes__arsenal,declan_rice__arsenal

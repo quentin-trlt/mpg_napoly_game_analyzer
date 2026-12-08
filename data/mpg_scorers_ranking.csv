@@ -1,77 +1,82 @@
 rang,joueur,club,poste,equipe_abrev,buts_reels,buts_mpg,buts_total,team_id,player_key
-1,Erling Haaland,Man. City,A,FCP,6,0,6,4,erling_haaland__man_city
+1,Erling Haaland,Man. City,A,FCP,7,0,7,4,erling_haaland__man_city
 2,Nicolas Jackson,Aston Villa,A,LSN,5,0,5,1,nicolas_jackson__aston_villa
-3,Oliver McBurnie,Hull City,A,UPL,5,0,5,9,oliver_mcburnie__hull_city
-4,Evanilson,Bournemouth,A,PFC,4,1,5,3,evanilson__bournemouth
-5,Thierno Barry,Everton,A,UPL,4,0,4,9,thierno_barry__everton
-6,Harvey Barnes,Newcastle,MO,FCP,4,0,4,4,harvey_barnes__newcastle
-7,Marcus Tavernier,Bournemouth,MO,FCR,3,1,4,0,marcus_tavernier__bournemouth
-8,Cole Palmer,Chelsea,MO,SOU,1,3,4,2,cole_palmer__chelsea
-9,Dominic Calvert-Lewin,Leeds,A,FCP,3,0,3,4,dominic_calvert_lewin__leeds
-10,Alexander Isak,Liverpool,A,SOU,3,0,3,2,alexander_isak__liverpool
-11,Keane Lewis-Potter,Brentford,DL,FCP,3,0,3,4,keane_lewis_potter__brentford
-12,Noah Okafor,Leeds,A,L69,2,1,3,6,noah_okafor__leeds
-13,Diego Gómez,Brighton,MO,UPL,2,1,3,9,diego_gomez__brighton
-14,Pedro Neto,Chelsea,MO,SOU,2,1,3,2,pedro_neto__chelsea
-15,Morgan Rogers,Chelsea,MO,EDF,2,1,3,7,morgan_rogers__chelsea
-16,Bradley Barcola,Liverpool,A,TFS,1,2,3,8,bradley_barcola__liverpool
-17,Dango Ouattara,Brentford,MO,SOU,1,2,3,2,dango_ouattara__brentford
-18,Kai Havertz,Arsenal,A,LSN,2,0,2,1,kai_havertz__arsenal
-19,João Pedro,Chelsea,A,LSN,2,0,2,1,joao_pedro__chelsea
-20,Yéremy Pino,Crystal Palace,A,PFC,2,0,2,3,yeremy_pino__crystal_palace
-21,Jørgen Strand Larsen,Crystal Palace,A,EDF,2,0,2,7,j_rgen_strand_larsen__crystal_palace
-22,Bryan Mbeumo,Man. United,A,FCR,2,0,2,0,bryan_mbeumo__man_united
-23,Liam Delap,Nottingham Forest,A,EDF,2,0,2,7,liam_delap__nottingham_forest
-24,Eberechi Eze,Arsenal,MO,SOU,2,0,2,2,eberechi_eze__arsenal
-25,John McGinn,Aston Villa,MO,FCR,2,0,2,0,john_mcginn__aston_villa
-26,Justin Kluivert,Bournemouth,MO,FCP,2,0,2,4,justin_kluivert__bournemouth
-27,Yasin Ayari,Brighton,MO,L69,2,0,2,6,yasin_ayari__brighton
-28,Kiernan Dewsbury-Hall,Everton,MO,TFS,2,0,2,8,kiernan_dewsbury_hall__everton
-29,Florian Wirtz,Liverpool,MO,TFS,2,0,2,8,florian_wirtz__liverpool
-30,Morgan Gibbs-White,Nottingham Forest,MO,LSN,2,0,2,1,morgan_gibbs_white__nottingham_forest
-31,Enzo Fernández,Man. City,MD,EDF,2,0,2,7,enzo_fernandez__man_city
-32,Igor Thiago,Brentford,A,L69,1,1,2,6,igor_thiago__brentford
-33,Kevin Schade,Brentford,A,FCR,1,1,2,0,kevin_schade__brentford
-34,Dominic Solanke,Tottenham,A,SOU,1,1,2,2,dominic_solanke__tottenham
-35,Johan Manzambi,Aston Villa,MO,TFS,1,1,2,8,johan_manzambi__aston_villa
-36,Fabio Fábio Carvalho,Brentford,MO,EDF,1,1,2,7,fabio_fabio_carvalho__brentford
-37,Mohamed Belloumi,Hull City,MO,UPL,1,1,2,9,mohamed_belloumi__hull_city
-38,Dominik Szoboszlai,Liverpool,MO,PFC,1,1,2,3,dominik_szoboszlai__liverpool
-39,Jérémy Doku,Man. City,MO,PFC,1,1,2,3,jeremy_doku__man_city
-40,Vitaly Janelt,Brentford,MD,UPL,1,1,2,9,vitaly_janelt__brentford
-41,Maxim De Cuyper,Brighton,DL,FCR,1,1,2,0,maxim_de_cuyper__brighton
-42,James Justin,Leeds,DL,L69,1,1,2,6,james_justin__leeds
-43,Josh King,Fulham,MO,L69,0,2,2,6,josh_king__fulham
-44,Charalampos Kostoulas,Brighton,A,FCP,1,0,1,4,charalampos_kostoulas__brighton
-45,Emersonn,Ipswich Town,A,L69,1,0,1,6,emersonn__ipswich_town
-46,William Osula,Newcastle,A,TFS,1,0,1,8,william_osula__newcastle
-47,Martin Ødegaard,Arsenal,MO,LSN,1,0,1,1,martin_degaard__arsenal
-48,Rayan,Bournemouth,MO,LSN,1,0,1,1,rayan__bournemouth
-49,Pascal Groß,Brighton,MO,FCR,1,0,1,0,pascal_gro__brighton
-50,Jack Hinshelwood,Brighton,MO,TFS,1,0,1,8,jack_hinshelwood__brighton
-51,Daichi Kamada,Crystal Palace,MO,FCP,1,0,1,4,daichi_kamada__crystal_palace
-52,Oscar Bobb,Fulham,MO,PFC,1,0,1,3,oscar_bobb__fulham
-53,Alex Iwobi,Fulham,MO,LSN,1,0,1,1,alex_iwobi__fulham
-54,Rayan Cherki,Man. City,MO,UPL,1,0,1,9,rayan_cherki__man_city
-55,Bruno Fernandes,Man. United,MO,FCR,1,0,1,0,bruno_fernandes__man_united
-56,Enzo Le Fée,Sunderland,MO,PFC,1,0,1,3,enzo_le_fee__sunderland
-57,Leon Goretzka,Aston Villa,MD,LSN,1,0,1,1,leon_goretzka__aston_villa
-58,Elliot Anderson,Man. City,MD,UPL,1,0,1,9,elliot_anderson__man_city
-59,Riccardo Calafiori,Arsenal,DL,LSN,1,0,1,1,riccardo_calafiori__arsenal
-60,Gabriel Magalhães,Arsenal,DC,TFS,1,0,1,8,gabriel_magalhaes__arsenal
-61,Ezri Konsa,Arsenal,DC,LSN,1,0,1,1,ezri_konsa__arsenal
-62,Sven Botman,Newcastle,DC,PFC,1,0,1,3,sven_botman__newcastle
-63,Jan Paul van Hecke,Tottenham,DC,EDF,1,0,1,7,jan_paul_van_hecke__tottenham
-64,Viktor Gyökeres,Arsenal,A,SOU,0,1,1,2,viktor_gyokeres__arsenal
-65,Junior Kroupi,Bournemouth,A,EDF,0,1,1,7,junior_kroupi__bournemouth
-66,Christos Tzolis,Arsenal,MO,LSN,0,1,1,1,christos_tzolis__arsenal
-67,Malick Yalcouyé,Brighton,MO,SOU,0,1,1,2,malick_yalcouye__brighton
-68,Alexis Mac Allister,Liverpool,MO,EDF,0,1,1,7,alexis_mac_allister__liverpool
-69,Iliman Ndiaye,Man. City,MO,IOO,0,1,1,5,iliman_ndiaye__man_city
-70,Jacob Ramsey,Newcastle,MO,IOO,0,1,1,5,jacob_ramsey__newcastle
-71,Nilson Angulo,Sunderland,MO,L69,0,1,1,6,nilson_angulo__sunderland
-72,Granit Xhaka,Sunderland,MD,L69,0,1,1,6,granit_xhaka__sunderland
-73,Michael Kayode,Brentford,DL,UPL,0,1,1,9,michael_kayode__brentford
-74,Tyrick Mitchell,Crystal Palace,DL,PFC,0,1,1,3,tyrick_mitchell__crystal_palace
-75,Andy Robertson,Tottenham,DL,SOU,0,1,1,2,andy_robertson__tottenham
-76,Tarik Muharemovic,Leeds,DC,IOO,0,1,1,5,tarik_muharemovic__leeds
+3,Thierno Barry,Everton,A,UPL,5,0,5,9,thierno_barry__everton
+4,Oliver McBurnie,Hull City,A,UPL,5,0,5,9,oliver_mcburnie__hull_city
+5,Dominic Calvert-Lewin,Leeds,A,FCP,5,0,5,4,dominic_calvert_lewin__leeds
+6,Evanilson,Bournemouth,A,PFC,4,1,5,3,evanilson__bournemouth
+7,Harvey Barnes,Newcastle,MO,FCP,4,0,4,4,harvey_barnes__newcastle
+8,Marcus Tavernier,Bournemouth,MO,FCR,3,1,4,0,marcus_tavernier__bournemouth
+9,Cole Palmer,Chelsea,MO,SOU,1,3,4,2,cole_palmer__chelsea
+10,Yéremy Pino,Crystal Palace,A,PFC,3,0,3,3,yeremy_pino__crystal_palace
+11,Alexander Isak,Liverpool,A,SOU,3,0,3,2,alexander_isak__liverpool
+12,Kiernan Dewsbury-Hall,Everton,MO,TFS,3,0,3,8,kiernan_dewsbury_hall__everton
+13,Keane Lewis-Potter,Brentford,DL,FCP,3,0,3,4,keane_lewis_potter__brentford
+14,Igor Thiago,Brentford,A,L69,2,1,3,6,igor_thiago__brentford
+15,Noah Okafor,Leeds,A,L69,2,1,3,6,noah_okafor__leeds
+16,Diego Gómez,Brighton,MO,UPL,2,1,3,9,diego_gomez__brighton
+17,Pedro Neto,Chelsea,MO,SOU,2,1,3,2,pedro_neto__chelsea
+18,Morgan Rogers,Chelsea,MO,EDF,2,1,3,7,morgan_rogers__chelsea
+19,Mohamed Belloumi,Hull City,MO,UPL,2,1,3,9,mohamed_belloumi__hull_city
+20,Bradley Barcola,Liverpool,A,TFS,1,2,3,8,bradley_barcola__liverpool
+21,Dango Ouattara,Brentford,MO,SOU,1,2,3,2,dango_ouattara__brentford
+22,Kai Havertz,Arsenal,A,LSN,2,0,2,1,kai_havertz__arsenal
+23,João Pedro,Chelsea,A,LSN,2,0,2,1,joao_pedro__chelsea
+24,Jean-Philippe Mateta,Crystal Palace,A,TFS,2,0,2,8,jean_philippe_mateta__crystal_palace
+25,Jørgen Strand Larsen,Crystal Palace,A,EDF,2,0,2,7,j_rgen_strand_larsen__crystal_palace
+26,Bryan Mbeumo,Man. United,A,FCR,2,0,2,0,bryan_mbeumo__man_united
+27,Liam Delap,Nottingham Forest,A,EDF,2,0,2,7,liam_delap__nottingham_forest
+28,Eberechi Eze,Arsenal,MO,SOU,2,0,2,2,eberechi_eze__arsenal
+29,John McGinn,Aston Villa,MO,FCR,2,0,2,0,john_mcginn__aston_villa
+30,Justin Kluivert,Bournemouth,MO,FCP,2,0,2,4,justin_kluivert__bournemouth
+31,Yasin Ayari,Brighton,MO,L69,2,0,2,6,yasin_ayari__brighton
+32,Florian Wirtz,Liverpool,MO,TFS,2,0,2,8,florian_wirtz__liverpool
+33,Bruno Fernandes,Man. United,MO,FCR,2,0,2,0,bruno_fernandes__man_united
+34,Matheus Cunha,Man. United,MO,FCP,2,0,2,4,matheus_cunha__man_united
+35,Morgan Gibbs-White,Nottingham Forest,MO,LSN,2,0,2,1,morgan_gibbs_white__nottingham_forest
+36,Enzo Fernández,Man. City,MD,EDF,2,0,2,7,enzo_fernandez__man_city
+37,Gabriel Magalhães,Arsenal,DC,TFS,2,0,2,8,gabriel_magalhaes__arsenal
+38,Kevin Schade,Brentford,A,FCR,1,1,2,0,kevin_schade__brentford
+39,Dominic Solanke,Tottenham,A,SOU,1,1,2,2,dominic_solanke__tottenham
+40,Johan Manzambi,Aston Villa,MO,TFS,1,1,2,8,johan_manzambi__aston_villa
+41,Fabio Fábio Carvalho,Brentford,MO,EDF,1,1,2,7,fabio_fabio_carvalho__brentford
+42,Dominik Szoboszlai,Liverpool,MO,PFC,1,1,2,3,dominik_szoboszlai__liverpool
+43,Jérémy Doku,Man. City,MO,PFC,1,1,2,3,jeremy_doku__man_city
+44,Vitaly Janelt,Brentford,MD,UPL,1,1,2,9,vitaly_janelt__brentford
+45,Maxim De Cuyper,Brighton,DL,FCR,1,1,2,0,maxim_de_cuyper__brighton
+46,James Justin,Leeds,DL,L69,1,1,2,6,james_justin__leeds
+47,Josh King,Fulham,MO,L69,0,2,2,6,josh_king__fulham
+48,Brian Madjo,Aston Villa,A,FCR,1,0,1,0,brian_madjo__aston_villa
+49,Charalampos Kostoulas,Brighton,A,FCP,1,0,1,4,charalampos_kostoulas__brighton
+50,Emersonn,Ipswich Town,A,L69,1,0,1,6,emersonn__ipswich_town
+51,William Osula,Newcastle,A,TFS,1,0,1,8,william_osula__newcastle
+52,Martin Ødegaard,Arsenal,MO,LSN,1,0,1,1,martin_degaard__arsenal
+53,Rayan,Bournemouth,MO,LSN,1,0,1,1,rayan__bournemouth
+54,Pascal Groß,Brighton,MO,FCR,1,0,1,0,pascal_gro__brighton
+55,Jack Hinshelwood,Brighton,MO,TFS,1,0,1,8,jack_hinshelwood__brighton
+56,Daichi Kamada,Crystal Palace,MO,FCP,1,0,1,4,daichi_kamada__crystal_palace
+57,Oscar Bobb,Fulham,MO,PFC,1,0,1,3,oscar_bobb__fulham
+58,Alex Iwobi,Fulham,MO,LSN,1,0,1,1,alex_iwobi__fulham
+59,Rayan Cherki,Man. City,MO,UPL,1,0,1,9,rayan_cherki__man_city
+60,Enzo Le Fée,Sunderland,MO,PFC,1,0,1,3,enzo_le_fee__sunderland
+61,Leon Goretzka,Aston Villa,MD,LSN,1,0,1,1,leon_goretzka__aston_villa
+62,Elliot Anderson,Man. City,MD,UPL,1,0,1,9,elliot_anderson__man_city
+63,Riccardo Calafiori,Arsenal,DL,LSN,1,0,1,1,riccardo_calafiori__arsenal
+64,Trai Hume,Sunderland,DL,SOU,1,0,1,2,trai_hume__sunderland
+65,Ezri Konsa,Arsenal,DC,LSN,1,0,1,1,ezri_konsa__arsenal
+66,Sven Botman,Newcastle,DC,PFC,1,0,1,3,sven_botman__newcastle
+67,Jan Paul van Hecke,Tottenham,DC,EDF,1,0,1,7,jan_paul_van_hecke__tottenham
+68,Viktor Gyökeres,Arsenal,A,SOU,0,1,1,2,viktor_gyokeres__arsenal
+69,Junior Kroupi,Bournemouth,A,EDF,0,1,1,7,junior_kroupi__bournemouth
+70,Anthony Elanga,Newcastle,A,FCR,0,1,1,0,anthony_elanga__newcastle
+71,Christos Tzolis,Arsenal,MO,LSN,0,1,1,1,christos_tzolis__arsenal
+72,Malick Yalcouyé,Brighton,MO,SOU,0,1,1,2,malick_yalcouye__brighton
+73,Alexis Mac Allister,Liverpool,MO,EDF,0,1,1,7,alexis_mac_allister__liverpool
+74,Iliman Ndiaye,Man. City,MO,IOO,0,1,1,5,iliman_ndiaye__man_city
+75,Jacob Ramsey,Newcastle,MO,IOO,0,1,1,5,jacob_ramsey__newcastle
+76,Nilson Angulo,Sunderland,MO,L69,0,1,1,6,nilson_angulo__sunderland
+77,Granit Xhaka,Sunderland,MD,L69,0,1,1,6,granit_xhaka__sunderland
+78,Michael Kayode,Brentford,DL,UPL,0,1,1,9,michael_kayode__brentford
+79,Tyrick Mitchell,Crystal Palace,DL,PFC,0,1,1,3,tyrick_mitchell__crystal_palace
+80,Andy Robertson,Tottenham,DL,SOU,0,1,1,2,andy_robertson__tottenham
+81,Tarik Muharemovic,Leeds,DC,IOO,0,1,1,5,tarik_muharemovic__leeds
